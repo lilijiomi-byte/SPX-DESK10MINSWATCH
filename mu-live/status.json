@@ -1,17 +1,17 @@
 {
- "updated_et": "2026-12-01 09:45 ET",
+ "updated_et": "2026-12-01 09:50 ET",
  "alert": null,
  "watch": null,
  "spot": 699.64,
- "total_gex_m": -6.5,
+ "total_gex_m": -5.1,
  "flip": null,
  "call_wall": 702.5,
  "put_wall": 697.5,
  "king_strike": 702.5,
- "king_gex_m": 2.1,
+ "king_gex_m": 2.5,
  "regime": "负 Gamma",
  "targets": {
-  "up": 707.5,
+  "up": 715,
   "flat": 702.5,
   "down": 702.5
  },
@@ -40,8 +40,8 @@
   },
   {
    "name": "VWAP",
-   "value": 700.38,
-   "dist": 0.7,
+   "value": 700.71,
+   "dist": 1.1,
    "side": "上方",
    "state": "at",
    "tier": "primary",
@@ -73,8 +73,8 @@
   },
   {
    "name": "EMA250",
-   "value": 658.08,
-   "dist": -41.6,
+   "value": 658.44,
+   "dist": -41.2,
    "side": "下方",
    "state": "normal",
    "tier": "primary",
@@ -192,7 +192,7 @@
   "band_up": {
    "lo": 715,
    "hi": 720,
-   "gex_m": 2,
+   "gex_m": 3,
    "delta_m": 0
   },
   "support": {
@@ -202,6 +202,8 @@
    "building": false,
    "overlap": [
     "昨日高",
+    "开盘价",
+    "VWAP",
     "本周高"
    ]
   }
@@ -221,13 +223,13 @@
   },
   {
    "strike": 722.5,
-   "gex_m": -0.8,
+   "gex_m": -0.7,
    "dist": 22.9,
    "roles": []
   },
   {
    "strike": 720,
-   "gex_m": 1.5,
+   "gex_m": 1.7,
    "dist": 20.4,
    "roles": [
     "🧲 上方主带"
@@ -243,19 +245,25 @@
   },
   {
    "strike": 710,
-   "gex_m": -0.9,
+   "gex_m": -0.7,
    "dist": 10.4,
    "roles": []
   },
   {
    "strike": 707.5,
-   "gex_m": 0.6,
+   "gex_m": 0.5,
    "dist": 7.9,
    "roles": []
   },
   {
+   "strike": 705,
+   "gex_m": 0.6,
+   "dist": 5.4,
+   "roles": []
+  },
+  {
    "strike": 702.5,
-   "gex_m": 2.1,
+   "gex_m": 2.5,
    "dist": 2.9,
    "roles": [
     "👑 King",
@@ -264,7 +272,7 @@
   },
   {
    "strike": 697.5,
-   "gex_m": 0.5,
+   "gex_m": 0.7,
    "dist": -2.1,
    "roles": [
     "Put Wall",
@@ -273,14 +281,20 @@
   },
   {
    "strike": 695,
-   "gex_m": -2.3,
+   "gex_m": -1.1,
    "dist": -4.6,
    "roles": []
   },
   {
    "strike": 690,
-   "gex_m": -4.0,
+   "gex_m": -4.1,
    "dist": -9.6,
+   "roles": []
+  },
+  {
+   "strike": 685,
+   "gex_m": 0.5,
+   "dist": -14.6,
    "roles": []
   },
   {
@@ -290,19 +304,13 @@
    "roles": []
   },
   {
-   "strike": 662.5,
-   "gex_m": 0.3,
-   "dist": -37.1,
-   "roles": []
-  },
-  {
    "strike": 660,
-   "gex_m": -1.9,
+   "gex_m": -1.8,
    "dist": -39.6,
    "roles": []
   }
  ],
- "ladder_max_m": 4.0,
+ "ladder_max_m": 4.1,
  "decision_line": {
   "spot": 699.64,
   "king": 702.5,
@@ -312,11 +320,11 @@
  },
  "range": {
   "brief": {
-   "low": 667.1349975585938,
-   "high": 747.9849975585937,
-   "center": 707.56,
-   "pos_pct": 40.2,
-   "center_dist": -7.9,
+   "low": 662.3912231445313,
+   "high": 743.2412231445312,
+   "center": 702.82,
+   "pos_pct": 46.1,
+   "center_dist": -3.2,
    "consumed_pct": 20.7
   },
   "official": null,
@@ -326,33 +334,33 @@
   }
  },
  "flow": {
-  "as_of": "09:49 ET",
+  "as_of": "09:55 ET",
   "bull": {
-   "premium": 960465,
-   "count": 9,
-   "max_premium": 223875,
-   "max_strike": 680,
+   "premium": 815995,
+   "count": 6,
+   "max_premium": 286670,
+   "max_strike": 695,
    "top": [
     [
-     680,
+     695,
      "P",
-     312165
+     286670
+    ],
+    [
+     685,
+     "P",
+     159120
     ],
     [
      722.5,
      "P",
      150975
-    ],
-    [
-     695,
-     "C",
-     147900
     ]
    ]
   },
   "bear": {
-   "premium": 1281220,
-   "count": 9,
+   "premium": 1044205,
+   "count": 7,
    "max_premium": 266250,
    "max_strike": 700,
    "top": [
@@ -362,9 +370,9 @@
      377790
     ],
     [
-     680,
-     "P",
-     205000
+     715,
+     "C",
+     216000
     ],
     [
      722.5,
@@ -378,7 +386,7 @@
  "surge": null,
  "delta": null,
  "frame_quality": {
-  "latest_complete_et": "09:45",
+  "latest_complete_et": "09:50",
   "degraded": false
  },
  "changes": [
@@ -430,8 +438,8 @@
  "max_pain": {
   "expiry": "2026-12-02",
   "value": 685,
-  "frame_spot": 704.47,
-  "dist": 19.5,
+  "frame_spot": 704.29,
+  "dist": 19.3,
   "oi_as_of": "2026-11-30T11:30:00.665Z"
  },
  "premarket": {
