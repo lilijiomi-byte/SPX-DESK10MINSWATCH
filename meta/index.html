@@ -51,7 +51,8 @@
 <h1 style="margin:0 0 4px">META 日内报告</h1>
 <p class="data-note">历史数据库：每日收盘后追加当日报告，历史日期永久保留。</p>
 <nav class="day-tabs" role="tablist" aria-label="日期">
-<a class="day-tab" role="tab" data-target="day-1201" aria-selected="true" href="#day-1201">12/1 周二 <span class="tab-move up">20.76</span></a>
+<a class="day-tab" role="tab" data-target="day-1202" aria-selected="true" href="#day-1202">12/2 周三 <span class="tab-move down">18.04</span></a>
+<a class="day-tab" role="tab" data-target="day-1201" aria-selected="false" href="#day-1201">12/1 周二 <span class="tab-move up">20.76</span></a>
 <a class="day-tab" role="tab" data-target="day-1130" aria-selected="false" href="#day-1130">11/30 周一 <span class="tab-move up">20.02</span></a>
 <a class="day-tab" role="tab" data-target="day-1127" aria-selected="false" href="#day-1127">11/27 周五 <span class="tab-move up">15.82</span></a>
 <a class="day-tab" role="tab" data-target="day-1125" aria-selected="false" href="#day-1125">11/25 周三 <span class="tab-move up">43.30</span></a>
@@ -137,10 +138,95 @@
 <a class="day-tab" role="tab" data-target="day-0804" aria-selected="false" href="#day-0804">8/4 周二 <span class="tab-move up">11.75</span></a>
 <a class="day-tab" role="tab" data-target="day-0803" aria-selected="false" href="#day-0803">8/3 周一 <span class="tab-move up">23.61</span></a>
 </nav>
-<button class="tabs-toggle" type="button">展开全部 85 个日期 ▾</button>
-<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=85;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
+<button class="tabs-toggle" type="button">展开全部 86 个日期 ▾</button>
+<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=86;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
 <script>(function(){var tabs=document.querySelectorAll('.day-tab');if(!tabs.length)return;function show(id){document.querySelectorAll('.day-panel').forEach(function(p){p.hidden=(p.id!==id);});tabs.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('data-target')===id?'true':'false');});var nav=document.querySelector('.day-tabs'),btn=document.querySelector('.tabs-toggle');if(nav)nav.classList.add('collapsed');if(btn)btn.innerHTML='展开全部 '+tabs.length+' 个日期 \u25be';var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'instant',block:'start'});}tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();show(t.getAttribute('data-target'));history.replaceState(null,'','#'+t.getAttribute('data-target'));});});var h=location.hash.slice(1);if(h&&document.getElementById(h))show(h);})();</script>
-<article class="day-panel" id="day-1201" role="tabpanel">
+<article class="day-panel" id="day-1202" role="tabpanel">
+<header class="mast"><div>
+<h1>META 日内报告</h1>
+<p class="date">2026年12月2日 · 周三 · 日内报告</p>
+</div><div class="tape">
+<strong>646.52 <span class="down">-0.24%</span></strong>
+<span>开 651.74 · 高 655.75 · 低 637.71</span>
+</div></header>
+<aside class="event">
+<div class="event-tag quiet">正常日</div>
+<div>
+<h2>正常日</h2>
+<p>lib.EVENT_DAYS 无 2026-12-02 条目；META Q3 财报已于 10-29 盘后发布，非财报日。按体例（lib.EVENT_DAYS 为准）为正常日。本日 08:30 有 PCE、二季度 GDP 二次估值、初请失业金、耐用品订单集中发布，属盘前宏观数据日，不改变体例判定（周三数据密集日的事件日定性仍待用户定夺，报告不自行升级）。常规时段 09:30–16:00 ET，78 根 5m bar（09:30–15:55；16:00 收盘 bar 不在 Yahoo 5m 序列内，属正常缺口）。</p>
+</div></aside>
+<section aria-label="早盘分析">
+<div class="section-head"><h2>早盘分析</h2><div class="source">
+<p>（Junk-man 早盘简报未抓取到，留空待补）</p>
+</div></div>
+<div class="brief"><p>（待补充 Junk-man 当日 #junkman-analysis 原文）</p></div>
+</section>
+<section aria-label="K线与heatmap">
+<div class="section-head"><h2>5 分钟 K 线＋0DTE dealer-GEX heatmap</h2><div class="source">
+<p>0DTE（2026-12-02 到期）dealer-GEX heatmap，78 档 5 分钟快照（09:30–15:55 ET）；墙位为 Junk-man 简报口径（本日缺席记 null），算法墙见正文。</p>
+</div></div>
+<figure class="chart-shell"><img src="charts/meta_2026-12-02.png" alt="META 2026-12-02 5分钟K线＋0DTE dealer-GEX heatmap" loading="lazy"></figure>
+<div class="gex-intro">
+<h3>heatmap解读（0DTE 2026-12-02 到期链，78 档）</h3>
+<p>0DTE（2026-12-02 到期）链 78 档 5 分钟快照齐全（09:30–15:55 ET，无缺档），但量级与平时完全不同：全天总 gamma 在 -46.3M～+1118.7M 之间，4 次翻号——上限是到期日最后半小时 645 的 gamma 爆炸拉上去的，不是全天常态。首帧现货 652.45，总 gamma -9.4M，King 650（+12.5M）；10:00 总 gamma +15.1M，10:30 +1.6M，11:00 +22.2M，11:30 +41.7M，12:00 -26.2M，12:30 -20.6M，13:00 -35.5M，13:30 -17.5M，14:00 +10.3M，14:30 +55.1M，15:00 +1.9M，15:30 +142.2M，15:50 +1118.7M，15:55 -0.1M（仅 2 个 cell，链已到期失效）。650 开盘是 King（+12.5M @09:30 → +19.1M @10:00 峰值），10:55 首根翻负，此后一路为负（-41.1M @12:45、-45.2M @12:40 最大），到 15:50 归零——开盘的磁铁中午变成了上方的负 gamma 盖子。645 全天一路增厚：+6.7M @09:30 → +14.7M @11:00 → +31.1M @12:00 → +42.4M @14:00 → +48.1M @15:00 → 15:15 首破 +100M（+153.0M）→ +219.4M @15:30 → +256.4M @15:45 → +1117.8M @15:50（现货 645.09 几乎贴在 645 上），15:55 到期归零——典型的 0DTE 到期 pin：价格全天向 645 收敛，收盘 646.52 落在 pin 上方 1.52 点。640 全天为正且增厚（+1.4M @09:30 → +22.6M @14:00 → +57.2M @14:35 最大 → 15:50 归零）；632.5 全天维持正值（+3.2M @09:30 → +14.1M @10:35 → +6.7M @14:55），是开盘即定的下方承接。642.5 全天为负且越压越深（-2.6M @09:30 → -28.1M @12:45 → -47.4M @14:55 → -52.6M @13:35 最大）；647.5 同向为负（-1.0M @09:30 → -25.2M @12:45 → -72.5M @15:40 最大），是 645 pin 上方的紧贴负簇。660 开盘 -16.8M，午后迅速衰减至约 0——日高 655.75 未触及 660，全天无上行压制来自 660。收盘帧（15:55）已失效：仅 647.5（-0.1M）与 645（~0）两个 cell，总 gamma -0.1M；收盘结构以 15:50 最后一帧完整帧为准：645 +1117.8M / 642.5 +1.0M 为正，其余全约 0。</p>
+<ul>
+<li>开盘 651.74（YHS 日线官方开盘；首根 5m bar 开 651.38；较周二收 648.06 高开 +3.68 / +0.57%），盘前高 652.50 / 低 640.58，09:25 盘前价 650.76；盘前区间 11.92 点、日波幅 18.04 点——盘前区间占全天波幅的 66%</li>
+<li>首根 5m 即日高 655.75（09:30 bar，收 651.88，唯一一根收上 650 的 bar）→ 09:35 收 646.83（首根收破首帧 Put 墙 650）→ 09:55 收 642.38（首根收破 645）→ 一路下探，10:55 日低 637.71（收 638.23）→ 午后缓慢爬回：11:45 首根收回 645（645.63）→ 午后区间 639.73–647.50，41 根收盘价落在 640–645 之间</li>
+<li>15:55 终根收 646.52（开 645.03、高 646.80、低 643.45），收在 645 pin 上方 1.52 点、650 下方 3.48 点；全天仅 1 根收盘价 ≥650、27 根 ≥645、51 根 &lt;645——价格全天大部时间在 645 下方磨</li>
+<li>全天是高开冲高回落、日内 V 形后贴着 645 pin 收尾的到期日：日高 655.75 比前日高 652.55 高 3.20 点，日低 637.71 比前日低 631.79 高 5.92 点，收盘 646.52 站在前日收 648.06 下方 1.54 点；收盘在 VWAP 644.61 上方 1.91 点、EMA250 643.86 上方 2.66 点</li>
+<li>收盘位置：646.52，夹在 645 pin（15:50 帧 +1117.8M）上方 1.52 点与 647.5 负簇（-72.5M @15:40）下方 1 点之间；下方 642.5（15:50 帧 +1.0M）/ 640（~0）已随到期归零——0DTE 链收盘即失效，明日结构看 12-04 链</li>
+</ul>
+</div>
+<div class="top5-wrap"><h3>全天最大节点 TOP5</h3><div class="top5">
+<article class="node">
+<span class="node-rank">① · 15:50</span>
+<strong>645</strong>
+<span class="metric">+0.0M</span>
+</article>
+<article class="node">
+<span class="node-rank">② · 15:40</span>
+<strong>647.5</strong>
+<span class="metric">+0.0M</span>
+</article>
+<article class="node">
+<span class="node-rank">③ · 14:35</span>
+<strong>640</strong>
+<span class="metric">+0.0M</span>
+</article>
+<article class="node">
+<span class="node-rank">④ · 13:35</span>
+<strong>642.5</strong>
+<span class="metric">+0.0M</span>
+</article>
+<article class="node">
+<span class="node-rank">⑤ · 12:40</span>
+<strong>650</strong>
+<span class="metric">+0.0M</span>
+</article>
+</div></div>
+<div class="method"><p>全天 78 档快照内各 strike 的最大 |GEX|，与图表红框一致。注意：① 645 的 +1117.8M（@15:50）是 0DTE 到期 pin 的 gamma 爆炸——现货 15:50 报 645.09、几乎贴在 645 上，ATM gamma 在到期前最后一刻急剧放大，15:55 到期即归零；量级约为昨日全天最大 17.3M 的 65 倍，不可与平时 TOP5 直接比大小；② 除 645 外其余四档 45–73M，约为昨日 3–4 倍，到期日 gamma 整体放大；③ 650 的 -45.2M（@12:40）是开盘 King 翻负后的最大负值，价格当日再未收回 650 上方；④ 647.5 的 -72.5M（@15:40）是 pin 上方的紧贴负簇，收盘 646.52 夹在 645 pin 与 647.5 负簇之间。</p></div>
+<div class="flow-summary">
+<h3>资金流（口径 premium≥$20万｜size≥50｜DTE≤1｜side=at_ask/at_bid；mid单列、绝不计入主动买卖）</h3>
+<p>（当日无符合筛子的 flow 记录，或数据未拉取到）</p>
+<p class="verdict">DTE≤1 口径下全天 0 笔大单。这是 11-27、11-30 两个零大单日之后、12-01 短暂出现 4 笔后的再度归零——近四个交易日三日零大单。0 笔即 0 笔，不补、不猜方向。</p>
+</div>
+</section>
+<section aria-label="分析总结">
+<div class="section-head">
+<h2>分析总结</h2>
+<p>价格行为 × 全天 GEX 结构复盘</p>
+</div>
+<div class="summary-list">
+<article class="summary-item"><p>① 开盘 651.74（YHS 日线官方开盘；较周二收 648.06 高开 +3.68 / +0.57%），全天 637.71–655.75，收 646.52（-0.24% vs 周二收；收开差 -5.22 / -0.80%）。盘前高 652.50 / 低 640.58，09:25 盘前价 650.76。按体例为正常日（lib.EVENT_DAYS 无本日条目；财报已于 10-29 盘后发布；08:30 数据密集属盘前宏观，不改变判定）。</p></article>
+<article class="summary-item"><p>② 白点轨迹（K 线）：09:30 首根即日高 655.75（收 651.88，全天唯一收上 650 的一根）→ 09:35 收破首帧 Put 墙 650（646.83）→ 09:55 收破 645（642.38）→ 10:55 日低 637.71 → 11:45 首根收回 645（645.63）→ 午后 639.73–647.50 横盘磨（41 根收盘价落在 640–645 之间）→ 终根收 646.52（VWAP 上方 1.91、EMA250 上方 2.66），贴在 645 pin 上方。</p></article>
+<article class="summary-item"><p>③ 结构（78 档全天）：首帧算法墙 Put 650（+12.5M，King）/ Call 无——开盘价 651.74 落在 Put 墙上方 1.74 点，09:35 首根收破 650 后全天再未收回。650 中午翻负（10:55 首根 -1.1M → -45.2M @12:40），开盘磁铁变成上方盖子；645 全天一路增厚（+6.7M @09:30 → +48.1M @15:00 → 15:15 首破 +100M → +1117.8M @15:50），是 0DTE 到期 pin，价格向其收敛；642.5（-52.6M @13:35）与 647.5（-72.5M @15:40）为 pin 两侧负簇。15:55 收盘帧仅 2 个 cell、总 gamma -0.1M，链已到期失效。</p></article>
+<article class="summary-item"><p>④ Junk-man 简报已核实缺席（见 junkman 字段）：按 2026-11-05 用户指令不再查 Discord，本地无用户当日粘贴/上传的简报文件，墙位记 null；首帧算法墙见上文，非简报墙。过夜墙迁移按体例不做简报墙对比；算法墙同链对照见 today_forecast：周二收盘 CW 650（+8.9M）/ PW 632.5（+5.5M），今日首帧 650（+12.5M）随现货高开落到现货下方转为 Put 墙，节点守住且增厚。</p></article>
+<article class="summary-item"><p>⑤ 资金流：DTE≤1 口径下全天 0 笔大单——近四个交易日第三个零大单日，不作方向解读。</p></article>
+</div></section>
+<p class="data-note">K线=Yahoo Finance 5分钟；heatmap=夜航社 dealer-GEX 5分钟快照（0DTE 2026-12-02 到期链，78 档）。</p>
+<p class="data-note">收盘后的静态快照；页面不在打开时更新行情。报告沿用历日惯例取最后一根常规 5m bar（15:55）收盘价 646.52；Yahoo 官方收盘参考 regularMarketPrice 646.30，与 15:55 bar 收 646.52 差 0.22。另：Yahoo meta 的 chartPreviousClose 显示 606.73，与 5m bar 算出的上一交易日收盘 648.06 不符，报告以前一日 5m bar 为准，不采纳该 meta 值。采集脚本 16:29 ET 首次拉 straddle 时返回 None（链未就绪），报告用分析脚本 16:14 ET 重拉的新鲜快照。</p>
+</article>
+<article class="day-panel" hidden id="day-1201" role="tabpanel">
 <header class="mast"><div>
 <h1>META 日内报告</h1>
 <p class="date">2026年12月1日 · 周二 · 日内报告</p>
