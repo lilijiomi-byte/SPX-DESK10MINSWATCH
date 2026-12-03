@@ -52,7 +52,8 @@
 <h1 style="margin:0 0 4px">SPX 日内报告</h1>
 <p class="data-note">历史数据库：每日收盘后追加当日报告，历史日期永久保留。</p>
 <nav class="day-tabs" role="tablist" aria-label="日期">
-<a class="day-tab" role="tab" data-target="day-1202" aria-selected="true" href="#day-1202">12/2 周三 <span class="tab-move down">45.61</span></a>
+<a class="day-tab" role="tab" data-target="day-1203" aria-selected="true" href="#day-1203">12/3 周四 <span class="tab-move up">76.31</span></a>
+<a class="day-tab" role="tab" data-target="day-1202" aria-selected="false" href="#day-1202">12/2 周三 <span class="tab-move down">45.61</span></a>
 <a class="day-tab" role="tab" data-target="day-1201" aria-selected="false" href="#day-1201">12/1 周二 <span class="tab-move up">67.13</span></a>
 <a class="day-tab" role="tab" data-target="day-1130" aria-selected="false" href="#day-1130">11/30 周一 <span class="tab-move up">67.76</span></a>
 <a class="day-tab" role="tab" data-target="day-1127" aria-selected="false" href="#day-1127">11/27 周五 <span class="tab-move up">92.64</span></a>
@@ -147,10 +148,106 @@
 <a class="day-tab" role="tab" data-target="day-0723" aria-selected="false" href="#day-0723">7/23 周四 <span class="tab-move down">74.50</span></a>
 <a class="day-tab" role="tab" data-target="day-0722" aria-selected="false" href="#day-0722">7/22 周三 <span class="tab-solar">大暑</span> <span class="tab-move up">38.25</span></a>
 </nav>
-<button class="tabs-toggle" type="button">展开全部 94 个日期 ▾</button>
-<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=94;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
+<button class="tabs-toggle" type="button">展开全部 95 个日期 ▾</button>
+<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=95;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
 <script>(function(){var tabs=document.querySelectorAll('.day-tab');if(!tabs.length)return;function show(id){document.querySelectorAll('.day-panel').forEach(function(p){p.hidden=(p.id!==id);});tabs.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('data-target')===id?'true':'false');});var nav=document.querySelector('.day-tabs'),btn=document.querySelector('.tabs-toggle');if(nav)nav.classList.add('collapsed');if(btn)btn.innerHTML='展开全部 '+tabs.length+' 个日期 \u25be';var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'instant',block:'start'});}tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();show(t.getAttribute('data-target'));history.replaceState(null,'','#'+t.getAttribute('data-target'));});});var h=location.hash.slice(1);if(h&&document.getElementById(h))show(h);})();</script>
-<article class="day-panel" id="day-1202" role="tabpanel">
+<article class="day-panel" id="day-1203" role="tabpanel">
+<header class="mast"><div>
+<h1>SPX 日内报告</h1>
+<p class="date">2026年12月3日 · 周四 · 日内报告</p>
+</div><div class="tape">
+<strong>7,406.41 <span class="up">+0.07%</span></strong>
+<span>开 7,356.76 · 高 7,421.78 · 低 7,345.47</span>
+</div></header>
+<aside class="event">
+<div class="event-tag quiet">非事件日</div>
+<div>
+<h2>非事件日</h2>
+</div></aside>
+<section aria-label="早盘分析">
+<div class="section-head"><h2>早盘分析</h2><div class="source">
+<p>（Junk-man 早盘简报未抓取到，留空待补）</p>
+</div></div>
+<div class="brief"><p>（待补充 Junk-man 当日 #junkman-analysis 原文）</p></div>
+</section>
+<section aria-label="K线与heatmap">
+<div class="section-head"><h2>5 分钟 K 线 × 0DTE heatmap</h2><div class="source">
+<p>0DTE，夜航社 78 档 5 分钟快照；白点为每档现货位置</p>
+</div></div>
+<figure class="chart-shell"><img src="charts/spx_2026-12-03.png" alt="SPX 2026-12-03 5分钟K线与0DTE dealer-GEX heatmap" loading="lazy"></figure>
+<div class="gex-intro">
+<h3>heatmap解读（0DTE，夜航社 78 档 5 分钟快照）</h3>
+<ul>
+<li>尾盘无显著金色带</li>
+<li>紫色带在 7405(-5M)</li>
+<li>白点轨迹: 开 7356.76→高 7421.78→低 7345.47→收 7406.41（0.07%）；收盘在 call wall 7420 下方，put wall 7320 上方</li>
+<li>尾盘节点变化: 前三节点迁移 [7385, 7400, 7410]→[7405, 7410]；7405 减弱 -101%（423M→-5M）；7410 减弱 -100%（1848M→-0M）</li>
+</ul>
+</div>
+<div class="top5-wrap"><h3>全天最大节点 TOP5</h3><div class="top5">
+<article class="node">
+<span class="node-rank">① · 15:50</span>
+<strong>7400</strong>
+<span class="metric">+48188.2M</span>
+</article>
+<article class="node">
+<span class="node-rank">② · 15:20</span>
+<strong>7410</strong>
+<span class="metric">+3538.4M</span>
+</article>
+<article class="node purple">
+<span class="node-rank">③ · 15:50</span>
+<strong>7395</strong>
+<span class="metric">-3300.0M</span>
+</article>
+<article class="node purple">
+<span class="node-rank">④ · 14:55</span>
+<strong>7385</strong>
+<span class="metric">-3151.7M</span>
+</article>
+<article class="node purple">
+<span class="node-rank">⑤ · 13:00</span>
+<strong>7425</strong>
+<span class="metric">-2647.6M</span>
+</article>
+</div></div>
+<div class="method"><p>亮度口径：p99 截断；红框 = 全天该 strike 最大 |GEX| 时刻。</p></div>
+<div class="flow-summary">
+<h3>资金流（0DTE SPXW，全天0笔；premium≥$10万｜size≥50｜0DTE｜side=B/M/A）</h3>
+<ul>
+<li>{&#x27;t_et&#x27;: &#x27;09:30&#x27;, &#x27;call_ask&#x27;: 2.411, &#x27;call_bid&#x27;: 2.332, &#x27;call_mid&#x27;: 0.0, &#x27;put_ask&#x27;: 0.534, &#x27;put_bid&#x27;: 1.944, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 8, &#x27;call_bid_n&#x27;: 8, &#x27;call_mid_n&#x27;: 0, &#x27;put_ask_n&#x27;: 1, &#x27;put_bid_n&#x27;: 6, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;10:00&#x27;, &#x27;call_ask&#x27;: 0.928, &#x27;call_bid&#x27;: 0.451, &#x27;call_mid&#x27;: 0.0, &#x27;put_ask&#x27;: 0.372, &#x27;put_bid&#x27;: 0.389, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 3, &#x27;call_bid_n&#x27;: 2, &#x27;call_mid_n&#x27;: 0, &#x27;put_ask_n&#x27;: 1, &#x27;put_bid_n&#x27;: 1, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;10:30&#x27;, &#x27;call_ask&#x27;: 0.0, &#x27;call_bid&#x27;: 0.205, &#x27;call_mid&#x27;: 0.0, &#x27;put_ask&#x27;: 0.0, &#x27;put_bid&#x27;: 0.0, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 0, &#x27;call_bid_n&#x27;: 1, &#x27;call_mid_n&#x27;: 0, &#x27;put_ask_n&#x27;: 0, &#x27;put_bid_n&#x27;: 0, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;11:00&#x27;, &#x27;call_ask&#x27;: 1.993, &#x27;call_bid&#x27;: 0.959, &#x27;call_mid&#x27;: 0.244, &#x27;put_ask&#x27;: 0.289, &#x27;put_bid&#x27;: 0.216, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 8, &#x27;call_bid_n&#x27;: 3, &#x27;call_mid_n&#x27;: 1, &#x27;put_ask_n&#x27;: 1, &#x27;put_bid_n&#x27;: 1, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;11:30&#x27;, &#x27;call_ask&#x27;: 0.243, &#x27;call_bid&#x27;: 0.0, &#x27;call_mid&#x27;: 0.0, &#x27;put_ask&#x27;: 0.74, &#x27;put_bid&#x27;: 0.0, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 1, &#x27;call_bid_n&#x27;: 0, &#x27;call_mid_n&#x27;: 0, &#x27;put_ask_n&#x27;: 2, &#x27;put_bid_n&#x27;: 0, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;12:00&#x27;, &#x27;call_ask&#x27;: 1.607, &#x27;call_bid&#x27;: 1.578, &#x27;call_mid&#x27;: 0.0, &#x27;put_ask&#x27;: 0.25, &#x27;put_bid&#x27;: 0.27, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 6, &#x27;call_bid_n&#x27;: 6, &#x27;call_mid_n&#x27;: 0, &#x27;put_ask_n&#x27;: 1, &#x27;put_bid_n&#x27;: 1, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;12:30&#x27;, &#x27;call_ask&#x27;: 1.035, &#x27;call_bid&#x27;: 0.576, &#x27;call_mid&#x27;: 0.0, &#x27;put_ask&#x27;: 0.0, &#x27;put_bid&#x27;: 0.42, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 4, &#x27;call_bid_n&#x27;: 2, &#x27;call_mid_n&#x27;: 0, &#x27;put_ask_n&#x27;: 0, &#x27;put_bid_n&#x27;: 2, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;13:00&#x27;, &#x27;call_ask&#x27;: 0.224, &#x27;call_bid&#x27;: 0.936, &#x27;call_mid&#x27;: 0.229, &#x27;put_ask&#x27;: 0.0, &#x27;put_bid&#x27;: 0.239, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 1, &#x27;call_bid_n&#x27;: 4, &#x27;call_mid_n&#x27;: 1, &#x27;put_ask_n&#x27;: 0, &#x27;put_bid_n&#x27;: 1, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;13:30&#x27;, &#x27;call_ask&#x27;: 0.0, &#x27;call_bid&#x27;: 0.98, &#x27;call_mid&#x27;: 0.336, &#x27;put_ask&#x27;: 0.0, &#x27;put_bid&#x27;: 0.0, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 0, &#x27;call_bid_n&#x27;: 3, &#x27;call_mid_n&#x27;: 1, &#x27;put_ask_n&#x27;: 0, &#x27;put_bid_n&#x27;: 0, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;14:00&#x27;, &#x27;call_ask&#x27;: 0.214, &#x27;call_bid&#x27;: 0.445, &#x27;call_mid&#x27;: 0.224, &#x27;put_ask&#x27;: 0.0, &#x27;put_bid&#x27;: 0.0, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 1, &#x27;call_bid_n&#x27;: 2, &#x27;call_mid_n&#x27;: 1, &#x27;put_ask_n&#x27;: 0, &#x27;put_bid_n&#x27;: 0, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;14:30&#x27;, &#x27;call_ask&#x27;: 0.53, &#x27;call_bid&#x27;: 1.074, &#x27;call_mid&#x27;: 0.254, &#x27;put_ask&#x27;: 0.0, &#x27;put_bid&#x27;: 0.206, &#x27;put_mid&#x27;: 0.265, &#x27;call_ask_n&#x27;: 2, &#x27;call_bid_n&#x27;: 4, &#x27;call_mid_n&#x27;: 1, &#x27;put_ask_n&#x27;: 0, &#x27;put_bid_n&#x27;: 1, &#x27;put_mid_n&#x27;: 1}</li>
+<li>{&#x27;t_et&#x27;: &#x27;15:00&#x27;, &#x27;call_ask&#x27;: 0.0, &#x27;call_bid&#x27;: 0.0, &#x27;call_mid&#x27;: 0.0, &#x27;put_ask&#x27;: 0.263, &#x27;put_bid&#x27;: 0.207, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 0, &#x27;call_bid_n&#x27;: 0, &#x27;call_mid_n&#x27;: 0, &#x27;put_ask_n&#x27;: 1, &#x27;put_bid_n&#x27;: 1, &#x27;put_mid_n&#x27;: 0}</li>
+<li>{&#x27;t_et&#x27;: &#x27;15:30&#x27;, &#x27;call_ask&#x27;: 0.225, &#x27;call_bid&#x27;: 8.189, &#x27;call_mid&#x27;: 0.0, &#x27;put_ask&#x27;: 0.526, &#x27;put_bid&#x27;: 1.33, &#x27;put_mid&#x27;: 0.0, &#x27;call_ask_n&#x27;: 1, &#x27;call_bid_n&#x27;: 3, &#x27;call_mid_n&#x27;: 0, &#x27;put_ask_n&#x27;: 2, &#x27;put_bid_n&#x27;: 4, &#x27;put_mid_n&#x27;: 0}</li>
+</ul>
+<p class="verdict">主动资金-0.172（中性）：主动买入 $14.63M，主动卖出 $20.70M，mid $1.55M（不计入主动买卖）。</p>
+</div>
+</section>
+<section aria-label="分析总结">
+<div class="section-head">
+<h2>分析总结</h2>
+<p>价格行为 × 0DTE GEX 结构复盘</p>
+</div>
+<div class="summary-list">
+<article class="summary-item"><p>①开盘 7356.76，相对 call wall 7420 位置：墙下；put wall 7320。</p></article>
+<article class="summary-item"><p>②白点轨迹: 开 7356.76→高 7421.78→低 7345.47→收 7406.41（0.07%）；收盘在 call wall 7420 下方，put wall 7320 上方</p></article>
+<article class="summary-item"><p>③尾盘节点变化: 前三节点迁移 [7385, 7400, 7410]→[7405, 7410]；7405 减弱 -101%（423M→-5M）；7410 减弱 -100%（1848M→-0M）</p></article>
+<article class="summary-item"><p>④flow 印证：中性（bull 14.63M / bear 20.7M）；最大簇 7000C 7.75M（ITM，spot≈7406.4；ask 0.0M / bid 7.75M / mid 0.0M）。</p></article>
+<article class="summary-item"><p>⑤收盘 7406.41（0.07%），VWAP 7389.91，EMA250 7379.44；非事件日</p></article>
+</div></section>
+<p class="data-note">heatmap 亮度=平方根连续渐变（p99 裁剪）；K线=Yahoo ^GSPC 5分钟＋ES成交量动态basis换算VWAP；heatmap=夜航社 dealer-GEX 5分钟快照。</p>
+<p class="data-note">收盘后的静态快照；页面不在打开时更新行情。</p>
+</article>
+<article class="day-panel" hidden id="day-1202" role="tabpanel">
 <header class="mast"><div>
 <h1>SPX 日内报告</h1>
 <p class="date">2026年12月2日 · 周三 · 日内报告</p>
