@@ -51,7 +51,8 @@
 <h1 style="margin:0 0 4px">TSLA 日内报告</h1>
 <p class="data-note">历史数据库：每日收盘后追加当日报告，历史日期永久保留。</p>
 <nav class="day-tabs" role="tablist" aria-label="日期">
-<a class="day-tab" role="tab" data-target="day-1204" aria-selected="true" href="#day-1204">12/4 周五 <span class="tab-move down">16.21</span></a>
+<a class="day-tab" role="tab" data-target="day-1207" aria-selected="true" href="#day-1207">12/7 周一 <span class="tab-solar">大雪</span> <span class="tab-move down">13.91</span></a>
+<a class="day-tab" role="tab" data-target="day-1204" aria-selected="false" href="#day-1204">12/4 周五 <span class="tab-move down">16.21</span></a>
 <a class="day-tab" role="tab" data-target="day-1203" aria-selected="false" href="#day-1203">12/3 周四 <span class="tab-move up">12.42</span></a>
 <a class="day-tab" role="tab" data-target="day-1202" aria-selected="false" href="#day-1202">12/2 周三 <span class="tab-move up">12.38</span></a>
 <a class="day-tab" role="tab" data-target="day-1201" aria-selected="false" href="#day-1201">12/1 周二 <span class="tab-move up">12.53</span></a>
@@ -139,10 +140,136 @@
 <a class="day-tab" role="tab" data-target="day-0804" aria-selected="false" href="#day-0804">8/4 周二 <span class="tab-move up">7.34</span></a>
 <a class="day-tab" role="tab" data-target="day-0803" aria-selected="false" href="#day-0803">8/3 周一 <span class="tab-move up">9.50</span></a>
 </nav>
-<button class="tabs-toggle" type="button">展开全部 87 个日期 ▾</button>
-<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=87;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
+<button class="tabs-toggle" type="button">展开全部 88 个日期 ▾</button>
+<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=88;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
 <script>(function(){var tabs=document.querySelectorAll('.day-tab');if(!tabs.length)return;function show(id){document.querySelectorAll('.day-panel').forEach(function(p){p.hidden=(p.id!==id);});tabs.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('data-target')===id?'true':'false');});var nav=document.querySelector('.day-tabs'),btn=document.querySelector('.tabs-toggle');if(nav)nav.classList.add('collapsed');if(btn)btn.innerHTML='展开全部 '+tabs.length+' 个日期 \u25be';var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'instant',block:'start'});}tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();show(t.getAttribute('data-target'));history.replaceState(null,'','#'+t.getAttribute('data-target'));});});var h=location.hash.slice(1);if(h&&document.getElementById(h))show(h);})();</script>
-<article class="day-panel" id="day-1204" role="tabpanel">
+<article class="day-panel" id="day-1207" role="tabpanel">
+<header class="mast"><div>
+<h1>TSLA 日内报告</h1>
+<p class="date">2026年12月7日 · 周一 · 日内报告</p>
+</div><div class="tape">
+<strong>369.12 <span class="down">-0.43%</span></strong>
+<span>开 370.70 · 高 371.60 · 低 357.69</span>
+</div></header>
+<aside class="event">
+<div class="event-tag quiet">非事件日</div>
+<div>
+<h2>非事件日</h2>
+</div></aside>
+<section aria-label="早盘分析">
+<div class="section-head"><h2>早盘分析</h2><div class="source">
+<p>（Junk-man 早盘简报未抓取到，留空待补）</p>
+</div></div>
+<div class="brief"><p>（待补充 Junk-man 当日 #junkman-analysis 原文）</p></div>
+</section>
+<section aria-label="K线与heatmap">
+<div class="section-head"><h2>5 分钟 K 线 × 0DTE heatmap</h2><div class="source">
+<p>0DTE，夜航社 78 档 5 分钟快照；白点为每档现货位置</p>
+</div></div>
+<figure class="chart-shell"><img src="charts/tsla_2026-12-07.png" alt="TSLA 2026-12-07 5分钟K线与0DTE dealer-GEX heatmap" loading="lazy"></figure>
+<div class="gex-intro">
+<h3>heatmap解读（0DTE，夜航社 78 档 5 分钟快照）</h3>
+<p>0DTE全天78档5分钟快照（09:30–15:55 ET）。开盘 370.7，收 369.12（-0.43%），盘前高/低 411.48/361.69。</p>
+<ul>
+<li>早盘(09:30) 现价 361.70：上方强节点 362.5(+1.0M), 365(+1.0M), 370(+0.9M), 380(+2.4M), 382.5(+0.8M), 387.5(+0.9M), 390(+0.8M), 410(+0.8M)；下方强节点 345(+0.9M), 350(+2.2M)；负gamma带 340(-4.1M)。</li>
+<li>节点强度大变化（首→末）：370 +0.9M→+70.5M（+7968%）；365 +1.0M→-4.2M（-532%）；340 -4.1M→+0.0M（+100%）；380 +2.4M→+0.0M（-100%）；350 +2.2M→+0.0M（-100%）；362.5 +1.0M→+0.0M（-96%）。</li>
+<li>尾盘(15:45) 现价 367.82：强正节点 367.5(+144.7M), 370(+70.5M)；负gamma带 365(-4.2M)。</li>
+<li>大单流（premium≥200k/size≥50/DTE≤1，共38笔）：call主动买 2.17M / 主动卖 3.49M；put主动买 3.49M / 主动卖 8.10M。call买=看多、put买=看空/对冲、put卖=看多/收保费。</li>
+</ul>
+</div>
+<div class="top5-wrap"><h3>全天最大节点 TOP5</h3><div class="top5">
+<article class="node">
+<span class="node-rank">① · 15:35</span>
+<strong>370</strong>
+<span class="metric">+221.7M</span>
+<p class="node-analysis">一、370（正 gamma 墙/地板，峰值 +221.7M）：全天变化——从 +0.9M 到 +221.7M（约254倍）；影响时段——15:35 ET 达到峰值，当时现货约 369.51；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。</p>
+</article>
+<article class="node">
+<span class="node-rank">② · 15:45</span>
+<strong>367.5</strong>
+<span class="metric">+144.7M</span>
+<p class="node-analysis">二、367.5（正 gamma 墙/地板，峰值 +202.0M）：全天变化——由 -0.7M 翻转为 +202.0M；影响时段——15:50 ET 达到峰值，当时现货约 367.95；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。</p>
+</article>
+<article class="node purple">
+<span class="node-rank">③ · 14:55</span>
+<strong>365</strong>
+<span class="metric">-68.3M</span>
+<p class="node-analysis">三、365（负 gamma 加速带，峰值 -68.3M）：全天变化——由 +1.0M 翻转为 -68.3M；影响时段——14:55 ET 达到峰值，当时现货约 366.27；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。</p>
+</article>
+<article class="node purple">
+<span class="node-rank">④ · 15:15</span>
+<strong>375</strong>
+<span class="metric">-13.9M</span>
+<p class="node-analysis">四、375（负 gamma 加速带，峰值 -13.9M）：全天变化——从 -0.2M 到 -13.9M（约13,866,081倍）；影响时段——15:15 ET 达到峰值，当时现货约 369.79；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。</p>
+</article>
+<article class="node purple">
+<span class="node-rank">⑤ · 14:45</span>
+<strong>357.5</strong>
+<span class="metric">-12.8M</span>
+<p class="node-analysis">五、357.5（负 gamma 加速带，峰值 -12.8M）：全天变化——从 -0.3M 到 -12.8M（约12,821,497倍）；影响时段——14:45 ET 达到峰值，当时现货约 365.70；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。</p>
+</article>
+</div></div>
+<div class="method"><p>亮度口径：p99 截断 59.9M；红框 = 全天该 strike 最大 |GEX| 时刻。</p></div>
+<div class="flow-summary">
+<h3>资金流（0DTE，全天37笔；premium≥$20万｜size≥50｜DTE≤1｜side=B/M/A）</h3>
+<div class="flow-table-wrap"><table class="flow-table">
+<thead><tr><th>时间</th><th>Strike</th><th>C/P</th><th>DTE</th><th>Fill</th><th>Bid/Ask</th><th>Side</th><th>Size</th><th>Prem</th><th>Vol</th><th>OI</th></tr></thead><tbody>
+<tr class="tr-put"><td>09:30:01</td><td><b>400.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$30.00</td><td>29.95 / 30.00</td><td><span class="side-pill">ASK</span></td><td>125</td><td><b>$0.375M</b></td><td>619</td><td>4527</td></tr>
+<tr class="tr-call"><td>09:30:04</td><td><b>260.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$108.70</td><td>108.70 / 113.25</td><td><span class="side-pill">BID</span></td><td>152</td><td><b>$1.652M</b></td><td>154</td><td>0</td></tr>
+<tr class="tr-put"><td>09:30:05</td><td><b>470.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$101.60</td><td>96.90 / 101.60</td><td><span class="side-pill">ASK</span></td><td>83</td><td><b>$0.843M</b></td><td>84</td><td>0</td></tr>
+<tr class="tr-put"><td>09:30:05</td><td><b>480.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$111.60</td><td>107.05 / 111.60</td><td><span class="side-pill">ASK</span></td><td>62</td><td><b>$0.692M</b></td><td>63</td><td>0</td></tr>
+<tr class="tr-put"><td>09:32:06</td><td><b>412.5</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$51.60</td><td>48.80 / 51.60</td><td><span class="side-pill">ASK</span></td><td>60</td><td><b>$0.310M</b></td><td>190</td><td>541</td></tr>
+<tr class="tr-put"><td>09:32:06</td><td><b>412.5</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$51.65</td><td>51.65 / 53.05</td><td><span class="side-pill">BID</span></td><td>60</td><td><b>$0.310M</b></td><td>193</td><td>541</td></tr>
+<tr class="tr-call"><td>09:32:11</td><td><b>345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.00</td><td>17.00 / 18.05</td><td><span class="side-pill">BID</span></td><td>125</td><td><b>$0.212M</b></td><td>233</td><td>2</td></tr>
+<tr class="tr-call"><td>09:32:11</td><td><b>345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.60</td><td>17.00 / 17.60</td><td><span class="side-pill">ASK</span></td><td>125</td><td><b>$0.220M</b></td><td>358</td><td>2</td></tr>
+<tr class="tr-call"><td>09:32:17</td><td><b>345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$16.62</td><td>16.75 / 18.35</td><td><span class="side-pill">BID</span></td><td>128</td><td><b>$0.213M</b></td><td>545</td><td>2</td></tr>
+<tr class="tr-call"><td>09:32:17</td><td><b>345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.06</td><td>16.70 / 17.00</td><td><span class="side-pill">ASK</span></td><td>128</td><td><b>$0.218M</b></td><td>553</td><td>2</td></tr>
+<tr class="tr-call"><td>09:32:18</td><td><b>342.5</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$18.50</td><td>18.50 / 19.70</td><td><span class="side-pill">BID</span></td><td>125</td><td><b>$0.231M</b></td><td>441</td><td>1</td></tr>
+<tr class="tr-call"><td>09:32:18</td><td><b>342.5</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$18.95</td><td>18.50 / 18.95</td><td><span class="side-pill">ASK</span></td><td>125</td><td><b>$0.237M</b></td><td>566</td><td>1</td></tr>
+<tr class="tr-put"><td>09:36:56</td><td><b>410.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$47.75</td><td>47.75 / 49.25</td><td><span class="side-pill">BID</span></td><td>241</td><td><b>$1.151M</b></td><td>1071</td><td>3073</td></tr>
+<tr class="tr-call"><td>09:42:00</td><td><b>270.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$91.65</td><td>91.65 / 92.45</td><td><span class="side-pill">BID</span></td><td>52</td><td><b>$0.477M</b></td><td>146</td><td>11</td></tr>
+<tr class="tr-put"><td>09:44:03</td><td><b>410.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$46.70</td><td>46.70 / 48.35</td><td><span class="side-pill">BID</span></td><td>470</td><td><b>$2.195M</b></td><td>1534</td><td>3073</td></tr>
+<tr class="tr-put"><td>09:46:59</td><td><b>410.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$46.35</td><td>45.25 / 46.35</td><td><span class="side-pill">ASK</span></td><td>57</td><td><b>$0.264M</b></td><td>1684</td><td>3073</td></tr>
+<tr class="tr-put"><td>09:48:26</td><td><b>407.5</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$43.45</td><td>43.45 / 44.85</td><td><span class="side-pill">BID</span></td><td>57</td><td><b>$0.248M</b></td><td>435</td><td>1330</td></tr>
+<tr class="tr-put"><td>09:49:07</td><td><b>425.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$61.10</td><td>61.10 / 62.80</td><td><span class="side-pill">BID</span></td><td>204</td><td><b>$1.246M</b></td><td>250</td><td>792</td></tr>
+<tr class="tr-put"><td>09:50:15</td><td><b>407.5</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$43.15</td><td>43.15 / 44.75</td><td><span class="side-pill">BID</span></td><td>77</td><td><b>$0.332M</b></td><td>512</td><td>1330</td></tr>
+<tr class="tr-put"><td>09:50:46</td><td><b>410.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$46.65</td><td>46.65 / 47.30</td><td><span class="side-pill">BID</span></td><td>92</td><td><b>$0.429M</b></td><td>1857</td><td>3073</td></tr>
+<tr class="tr-put"><td>09:51:02</td><td><b>415.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$51.20</td><td>51.20 / 52.30</td><td><span class="side-pill">BID</span></td><td>67</td><td><b>$0.343M</b></td><td>297</td><td>2311</td></tr>
+<tr class="tr-put"><td>09:52:38</td><td><b>395.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$32.65</td><td>32.65 / 33.50</td><td><span class="side-pill">BID</span></td><td>105</td><td><b>$0.343M</b></td><td>596</td><td>1640</td></tr>
+<tr class="tr-put"><td>09:55:43</td><td><b>415.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$52.15</td><td>52.15 / 52.70</td><td><span class="side-pill">BID</span></td><td>69</td><td><b>$0.360M</b></td><td>378</td><td>2311</td></tr>
+<tr class="tr-put"><td>09:56:58</td><td><b>395.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$33.70</td><td>32.50 / 33.70</td><td><span class="side-pill">ASK</span></td><td>72</td><td><b>$0.243M</b></td><td>717</td><td>1640</td></tr>
+<tr class="tr-put"><td>09:58:56</td><td><b>395.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$34.45</td><td>34.45 / 34.90</td><td><span class="side-pill">BID</span></td><td>72</td><td><b>$0.248M</b></td><td>808</td><td>1640</td></tr>
+<tr class="tr-call"><td>10:08:09</td><td><b>335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$28.00</td><td>28.00 / 31.80</td><td><span class="side-pill">BID</span></td><td>77</td><td><b>$0.216M</b></td><td>104</td><td>11</td></tr>
+<tr class="tr-call"><td>10:12:13</td><td><b>365.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$2.50</td><td>2.45 / 2.48</td><td><span class="side-pill">BID</span></td><td>1000</td><td><b>$0.250M</b></td><td>21752</td><td>35</td></tr>
+<tr class="tr-call"><td>10:31:32</td><td><b>365.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.00</td><td>4.95 / 5.00</td><td><span class="side-pill">ASK</span></td><td>1097</td><td><b>$0.548M</b></td><td>36312</td><td>35</td></tr>
+<tr class="tr-put"><td>10:52:58</td><td><b>370.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$4.70</td><td>4.55 / 4.70</td><td><span class="side-pill">ASK</span></td><td>450</td><td><b>$0.211M</b></td><td>6874</td><td>2960</td></tr>
+<tr class="tr-put"><td>10:53:21</td><td><b>370.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$4.60</td><td>4.60 / 4.70</td><td><span class="side-pill">BID</span></td><td>450</td><td><b>$0.207M</b></td><td>6897</td><td>2960</td></tr>
+<tr class="tr-put"><td>10:53:53</td><td><b>370.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$4.90</td><td>4.90 / 5.00</td><td><span class="side-pill">BID</span></td><td>450</td><td><b>$0.221M</b></td><td>7796</td><td>2960</td></tr>
+<tr class="tr-put"><td>10:54:16</td><td><b>370.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$4.50</td><td>4.50 / 4.55</td><td><span class="side-pill">BID</span></td><td>450</td><td><b>$0.203M</b></td><td>8259</td><td>2960</td></tr>
+<tr class="tr-put"><td>10:55:48</td><td><b>412.5</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$44.27</td><td>44.30 / 45.15</td><td><span class="side-pill">BID</span></td><td>60</td><td><b>$0.266M</b></td><td>450</td><td>541</td></tr>
+<tr class="tr-call"><td>12:13:46</td><td><b>365.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$3.10</td><td>3.00 / 3.10</td><td><span class="side-pill">ASK</span></td><td>2206</td><td><b>$0.684M</b></td><td>53345</td><td>35</td></tr>
+<tr class="tr-put"><td>15:08:02</td><td><b>370.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$2.20</td><td>2.19 / 2.21</td><td><span class="side-pill">ASK</span></td><td>1502</td><td><b>$0.330M</b></td><td>22865</td><td>2960</td></tr>
+<tr class="tr-call"><td>15:30:09</td><td><b>365.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.25</td><td>5.15 / 5.25</td><td><span class="side-pill">ASK</span></td><td>501</td><td><b>$0.263M</b></td><td>73553</td><td>35</td></tr>
+<tr class="tr-call"><td>15:33:49</td><td><b>340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$29.90</td><td>29.90 / 30.75</td><td><span class="side-pill">BID</span></td><td>80</td><td><b>$0.239M</b></td><td>279</td><td>3</td></tr>
+</tbody></table></div>
+<div class="footnote">筛选：09:30–16:00 ET ｜ premium ≥ $20万 ｜ size ≥ 50 ｜ DTE≤1 ｜ TSLA ｜ 单腿 ｜ side=B/M/A ｜ kind=order ｜ YHS /v1/flow/trades。ask=主动买（call买看多/put买看空），bid=主动卖（call卖看空/put卖看多）。mid 单独列示，不计入主动买卖。</div>
+<p class="verdict">全天38笔：call ask $2.17M / call bid $3.49M，put ask $3.49M / put bid $8.10M，mid $0.00M（不计入主动买卖）；主动资金偏多。 主动买前列：09:30 put ask 470ITM $0.84M×83; 09:30 put ask 480ITM $0.69M×62; 12:13 call ask 365ATM $0.68M×2206。 主动卖前列：09:44 put bid 410ITM $2.19M×470; 09:30 call bid 260ITM $1.65M×152; 09:49 put bid 425ITM $1.25M×204。</p>
+</div>
+</section>
+<section aria-label="分析总结">
+<div class="section-head">
+<h2>分析总结</h2>
+</div>
+<div class="summary-list">
+<article class="summary-item"><p>① ；全天 371.60–357.69，收 369.12（-0.43%）。</p></article>
+<article class="summary-item"><p>② 白点轨迹：开 370.70 → 高 371.60 → 低 357.69 → 收 369.12。</p></article>
+<article class="summary-item"><p>③ 早盘(09:30) 现价 361.70：上方强节点 362.5(+1.0M), 365(+1.0M), 370(+0.9M), 380(+2.4M), 382.5(+0.8M), 387.5(+0.9M), 390(+0.8M), 410(+0.8M)；下方强节点 345(+0.9M), 350(+2.2M)；负gamma带 340(-4.1M)。</p></article>
+<article class="summary-item"><p>④ 资金流：全天38笔：call ask $2.17M / call bid $3.49M，put ask $3.49M / put bid $8.10M，mid $0.00M（不计入主动买卖）；主动资金偏多。 主动买前列：09:30 put ask 470ITM $0.84M×83; 09:30 put ask 480ITM $0.69M×62; 12:13 call ask 365ATM $0.68M×2206。 主动卖前列：09:44 put bid 410ITM $2.19M×470; 09:30 call bid 260ITM $1.65M×152; 09:49 put bid 425ITM $1.25M×204。</p></article>
+</div></section>
+<p class="data-note">heatmap 亮度=平方根连续渐变（p99 裁剪）；K线=Yahoo Finance 5分钟；heatmap=夜航社 dealer-GEX 5分钟快照；页面为收盘后静态快照，不实时更新行情。</p>
+<p class="data-note">收盘后的静态快照；页面不在打开时更新行情。</p>
+</article>
+<article class="day-panel" hidden id="day-1204" role="tabpanel">
 <header class="mast"><div>
 <h1>TSLA 日内报告</h1>
 <p class="date">2026年12月4日 · 周五 · 日内报告</p>
