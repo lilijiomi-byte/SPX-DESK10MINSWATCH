@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
-<title>尾盘观察桌 · SPX 0DTE 2026-12-04</title>
+<title>尾盘观察桌 · SPX 0DTE 2026-12-07</title>
 <style>
 :root{--bg:#0a1120; --panel:#0f1a30; --line:#22314f; --ink:#dbe4f0; --muted:#8a97ad;
  --gold:#ffc400; --purple:#a855f7; --blue:#4db2ff; --yellow:#ffd23f; --orange:#ff9f1c;
@@ -80,29 +80,29 @@ td:first-child, th:first-child{text-align:left;}
 <div class="hero">
 <div class="lab">CALL / PUT 主导 · 最近 600 秒带内主动权利金</div>
 <div class="big flat">均衡</div>
-<div class="sub">净占比 +3.9%（多 Call 主动权利金 − Put 主动权利金）<br>窗口 15:50–16:00（600 秒）· 现货 ±1% 带内 · 4,026 张 · 方向已知 98.0%</div>
+<div class="sub">净占比 +7.7%（多 Call 主动权利金 − Put 主动权利金）<br>窗口 15:20–15:30（600 秒）· 现货 ±1% 带内 · 2,297 张 · 方向已知 93.5%</div>
 <div class="note">主导 = 最近 600 秒带内多空主动权利金占比 ≥15%；结论另需 5 分钟 ATM 流同向（见 Playbook）。</div>
 </div>
 <header>
 <h1>尾盘观察桌 · SPX 0DTE<span class="tag">仅观察 · 非建议</span></h1>
-<div class="upd">2026-12-04（周五） · 生成 16:00:10 ET · 距收盘 0 分钟</div>
-<div class="spot">SPX 7300.3 <small>heatmap live 矩阵现货 · 15:59:05 ET</small></div>
-<div class="upd">Flow 最新成交 15:59:45 ET · 方向已知占比 93.6%（当日窗内）· flow 覆盖完整性未测</div>
+<div class="upd">2026-12-07（周一） · 生成 15:30:13 ET · 距收盘 29 分钟</div>
+<div class="spot">SPX 7209.53 <small>heatmap live 矩阵现货 · 15:30:07 ET</small></div>
+<div class="upd">Flow 最新成交 15:30:02 ET · 方向已知占比 100.0%（当日窗内）· flow 覆盖完整性未测</div>
 </header>
-<div class='warn'>GEX：live 矩阵无 2026-12-04 到期日（首到期 2026-12-07）</div>
+
 <section>
 <h2>Playbook · 成交流倾向（flow-only）<small>仅观察 · 非建议</small></h2>
 <div class="verdict flat">中性</div>
-<div class="verdict-sub">strike_bias 占比 +3.9% 未达 ±15% 阈值</div>
+<div class="verdict-sub">strike_bias 占比 +7.7% 未达 ±15% 阈值</div>
 <div class="ev">
-<div class="row"><span class="l">strike_bias（40 分）</span><span class="r">+3.9%（阈值 ±15%）· 4,026 张</span></div>
-<div class="row"><span class="l">atm_flow_5m（0 分，仅展示）</span><span class="r">Call 占比差 +69.6%（阈值 ±10%）· 1,604 张</span></div>
+<div class="row"><span class="l">strike_bias（40 分）</span><span class="r">+7.7%（阈值 ±15%）· 2,297 张</span></div>
+<div class="row"><span class="l">atm_flow_5m（0 分，仅展示）</span><span class="r">Call 占比差 -40.6%（阈值 ±10%）· 1,265 张</span></div>
 <div class="row"><span class="l">skew_rr25（10 分，仅参考）</span><span class="r">未算出：链 IV 暂无（atm-chains 未返回有效链）</span></div>
 <div class="row"><span class="l">charm_hedge_flow（20 分）</span><span class="r">弃权：v1 未计算 Charm（需链 IV + 前日 OI）</span></div>
 <div class="row"><span class="l">key_level（15 分）</span><span class="r">弃权：需实时现货确认节点穿越，live 矩阵 5 分钟一新，未达标准</span></div>
 <div class="row"><span class="l">breakout_integrity（15 分）</span><span class="r">弃权：需实时现货确认穿越 ≥3 点后打回</span></div>
 <div class="row"><span class="l">rejection_reversal（15+10+10 分）</span><span class="r">弃权：仅 15:50–16:00 且需 180 秒内实时现货行为</span></div>
-<div class="row"><span class="l">gex_regime（15 分）</span><span class="r">不选边，仅展示状态：—</span></div>
+<div class="row"><span class="l">gex_regime（15 分）</span><span class="r">不选边，仅展示状态：负 Gamma（总净 $-650.44M）</span></div>
 </div>
 <p class="muted" style="font-size:12px;margin-top:8px">裁决（用户 11-18 晚定，选项 A 规则 ①）：
 strike_bias 达标且 atm_flow_5m 同向 → CALL/PUT，否则中性；
@@ -110,15 +110,33 @@ skew_rr25 只作 supporting，不能单独定方向。</p>
 </section>
 <section>
 <h2>Feed · 成交异动<small>YHS flow · 近实时（11-17 实测中位 −1.1 秒）</small></h2>
-<div class='sig'><span class='t'>15:59:45 7300P 大单主动买</span> · 逐笔 · 61 张 · $24.4K · 价 $4.00 · 主动买 100%</div><div class='sig'><span class='t'>15:58:48 7305C 大单主动买</span> · 逐笔 · 203 张 · $24.3K · 价 $1.20 · 主动买 100%</div><div class='sig'><span class='t'>15:57:23 7300C 大单主动买</span> · 逐笔 · 59 张 · $23.6K · 价 $4.00 · 主动买 100%</div><div class='sig'><span class='t'>15:55:01 7300C 大单主动买</span> · 逐笔 · 162 张 · $53.4K · 价 $3.00 · 主动买 100%</div><div class='sig'><span class='t'>15:52:19 7290P 大单主动买</span> · 逐笔 · 118 张 · $22.4K · 价 $1.90 · 主动买 100%</div><div class='sig'><span class='t'>15:52:10 7295P 大单主动买</span> · 逐笔 · 102 张 · $36.7K · 价 $3.60 · 主动买 100%</div><div class='sig'><span class='t'>15:50:33 7305C 大单主动买</span> · 逐笔 · 69 张 · $23.9K · 价 $3.50 · 主动买 100%</div><div class='sig'><span class='t'>15:47:50 7275P 大单主动买</span> · 逐笔 · 225 张 · $29.7K · 价 $1.35 · 主动买 100%</div><div class='sig'><span class='t'>15:47:42 7285P 大单主动买</span> · 逐笔 · 100 张 · $28.0K · 价 $2.80 · 主动买 100%</div><div class='sig'><span class='t'>15:47:37 7300C 大单主动买</span> · 逐笔 · 118 张 · $42.9K · 价 $3.60 · 主动买 100%</div><div class='sig'><span class='t'>15:45:50 7275P 大单主动买</span> · 逐笔 · 183 张 · $32.7K · 价 $1.80 · 主动买 100%</div><div class='sig'><span class='t'>15:41:20 7295C 大单主动买</span> · 逐笔 · 87 张 · $33.1K · 价 $3.80 · 主动买 100%</div><div class='sig'><span class='t'>15:41:04 7305C 大单主动买</span> · 逐笔 · 154 张 · $21.0K · 价 $1.40 · 主动买 100%</div><div class='sig'><span class='t'>15:39:39 7300C 大单主动买</span> · 逐笔 · 69 张 · $20.7K · 价 $3.00 · 主动买 100%</div><div class='sig'><span class='t'>15:39:31 7305C 大单主动买</span> · 逐笔 · 245 张 · $36.8K · 价 $1.50 · 主动买 100%</div><div class='sig'><span class='t'>15:38:07 7295C 大单主动买</span> · 逐笔 · 52 张 · $20.8K · 价 $4.00 · 主动买 100%</div><div class='sig'><span class='t'>15:34:17 7250P 大单主动买</span> · 逐笔 · 251 张 · $31.4K · 价 $1.30 · 主动买 100%</div><div class='sig'><span class='t'>15:34:15 7265P 大单主动买</span> · 逐笔 · 100 张 · $28.0K · 价 $2.80 · 主动买 100%</div><div class='sig'><span class='t'>15:34:00 7300P 量异动</span> · 1分钟 · 270 张 · $467.5K · 价 $4.00 · 6.4× · 主动买 79%</div><div class='sig'><span class='t'>15:34:00 7300P 权利金异动</span> · 1分钟 · 270 张 · $467.5K · 价 $4.00 · 5.8× · 主动买 79%</div>
+<p class='muted'>本窗内无符合条件的信号（价格过滤：最新成交价 $0.05–$4.00 代理卖价；倍数阈值 5×）。</p>
 </section>
 <section>
 <h2>Strike Leader · 行权价领跑<small>按当日权利金排序</small></h2>
-<table><tr><th>行权价</th><th>5分钟权利金</th><th>当日权利金</th><th>5分钟净主动</th><th>最新成交价</th><th>距现货</th></tr><tr><td><b>7300P</b></td><td>$24.4K</td><td>$1.66M</td><td class='purp'>$-24.4K</td><td>$4.00</td><td>-0</td></tr><tr><td><b>7290C</b></td><td>$71.9K</td><td>$1.62M</td><td class='gold'>$19.1K</td><td>$13.20</td><td>-10</td></tr><tr><td><b>7290P</b></td><td>$0</td><td>$1.49M</td><td class=''>$0</td><td>$1.90</td><td>-10</td></tr><tr><td><b>7280C</b></td><td>$171.3K</td><td>$1.36M</td><td class='purp'>$-171.3K</td><td>$23.30</td><td>-20</td></tr><tr><td><b>7250C</b></td><td>$0</td><td>$1.24M</td><td class=''>$0</td><td>$44.50</td><td>-50</td></tr><tr><td><b>7400P</b></td><td>$0</td><td>$1.20M</td><td class=''>$0</td><td>$120.00</td><td>+100</td></tr><tr><td><b>7285C</b></td><td>$0</td><td>$1.16M</td><td class=''>$0</td><td>$16.40</td><td>-15</td></tr><tr><td><b>7275P</b></td><td>$0</td><td>$1.12M</td><td class=''>$0</td><td>$1.35</td><td>-25</td></tr><tr><td><b>7270C</b></td><td>$0</td><td>$1.06M</td><td class=''>$0</td><td>$29.10</td><td>-30</td></tr><tr><td><b>7300C</b></td><td>$459.5K</td><td>$1.03M</td><td class='purp'>$-36.7K</td><td>$5.60</td><td>-0</td></tr></table><p class='muted' style='font-size:12px;margin-top:6px'>窗口 15:30–16:00；净主动 = 多头权利金 − 空头权利金（call 买/put 卖为多，put 买/call 卖为空）；共 35 个行权价有成交。</p>
+<table><tr><th>行权价</th><th>5分钟权利金</th><th>当日权利金</th><th>5分钟净主动</th><th>最新成交价</th><th>距现货</th></tr><tr><td><b>7210C</b></td><td>$0</td><td>$802.6K</td><td class=''>$0</td><td>$5.70</td><td>+0</td></tr><tr><td><b>7210P</b></td><td>$75.7K</td><td>$743.5K</td><td class='purp'>$-13.4K</td><td>$5.00</td><td>+0</td></tr><tr><td><b>7215C</b></td><td>$0</td><td>$393.9K</td><td class=''>$0</td><td>$5.10</td><td>+5</td></tr><tr><td><b>7205P</b></td><td>$178.3K</td><td>$274.9K</td><td class='gold'>$123.7K</td><td>$3.20</td><td>-5</td></tr><tr><td><b>7235P</b></td><td>$176.1K</td><td>$258.9K</td><td class='gold'>$176.1K</td><td>$24.80</td><td>+25</td></tr><tr><td><b>7205C</b></td><td>$106.0K</td><td>$202.1K</td><td class='purp'>$-66.0K</td><td>$8.00</td><td>-5</td></tr><tr><td><b>7215P</b></td><td>$27.7K</td><td>$190.0K</td><td class='gold'>$27.7K</td><td>$7.30</td><td>+5</td></tr><tr><td><b>7220P</b></td><td>$42.0K</td><td>$110.5K</td><td class='purp'>$-42.0K</td><td>$11.70</td><td>+10</td></tr><tr><td><b>7225C</b></td><td>$0</td><td>$80.1K</td><td class=''>$0</td><td>$1.60</td><td>+15</td></tr><tr><td><b>7200C</b></td><td>$0</td><td>$74.7K</td><td class=''>$0</td><td>$13.80</td><td>-10</td></tr></table><p class='muted' style='font-size:12px;margin-top:6px'>窗口 15:30–15:30；净主动 = 多头权利金 − 空头权利金（call 买/put 卖为多，put 买/call 卖为空）；共 17 个行权价有成交。</p>
 </section>
-<section class="grey">
-<h2>GEX · Gamma 敞口<small>不可用</small></h2>
-<p class='muted'>GEX 不可用：无有效 GEX 数据。</p>
+<section class="">
+<h2>GEX · Gamma 敞口<small>heatmap live 全矩阵</small></h2>
+
+<div class='kv'>
+<span>King <b class='gold'>7200（$2049.48M）</b></span>
+<span>最负节点 <b class='purp'>7195（$-3152.39M）</b></span>
+<span>总净 GEX <b>$-650.44M</b></span>
+<span>状态 <b>负 Gamma</b></span>
+<span>覆盖率 <b>92%</b></span>
+</div>
+<div class='kv' style='margin-top:4px'>
+<span>Flip <b>7210.643251559023</b></span>
+<span>Call 墙 <b>7220</b></span>
+<span>Put 墙 <b>7190</b></span>
+<span class='muted'>dealer 快照 15:30</span>
+</div>
+<div class='ladder' style='margin-top:8px'><div class='lrow'><span class='st'>7245</span><span class='bar'><i style='width:1%;background:var(--gold)'></i></span><span class='v'>$20.91M</span></div><div class='lrow'><span class='st'>7240</span><span class='bar'><i style='width:1%;background:var(--purple)'></i></span><span class='v'>$-23.39M</span></div><div class='lrow'><span class='st'>7235</span><span class='bar'><i style='width:4%;background:var(--purple)'></i></span><span class='v'>$-121.82M</span></div><div class='lrow'><span class='st'>7230</span><span class='bar'><i style='width:4%;background:var(--purple)'></i></span><span class='v'>$-141.08M</span></div><div class='lrow'><span class='st'>7225</span><span class='bar'><i style='width:34%;background:var(--purple)'></i></span><span class='v'>$-1064.83M</span></div><div class='lrow'><span class='st'>7220</span><span class='bar'><i style='width:19%;background:var(--purple)'></i></span><span class='v'>$-592.66M</span></div><div class='lrow'><span class='st'>7215</span><span class='bar'><i style='width:1%;background:var(--gold)'></i></span><span class='v'>$27.47M</span></div><div class='lrow'><span class='st'>7210</span><span class='bar'><i style='width:47%;background:var(--gold)'></i></span><span class='v'>$1489.84M</span></div><div class='lrow spotrow'><span class='st'>现价 7209.53</span><span class='bar'></span><span class='v muted'>帧 15:30</span></div><div class='lrow'><span class='st'>7205</span><span class='bar'><i style='width:21%;background:var(--purple)'></i></span><span class='v'>$-654.51M</span></div><div class='lrow king'><span class='st'>7200 👑King</span><span class='bar'><i style='width:65%;background:var(--gold)'></i></span><span class='v'>$2049.48M</span></div><div class='lrow'><span class='st'>7195 最负</span><span class='bar'><i style='width:100%;background:var(--purple)'></i></span><span class='v'>$-3152.39M</span></div><div class='lrow'><span class='st'>7190</span><span class='bar'><i style='width:44%;background:var(--gold)'></i></span><span class='v'>$1384.02M</span></div><div class='lrow'><span class='st'>7185</span><span class='bar'><i style='width:6%;background:var(--purple)'></i></span><span class='v'>$-204.86M</span></div><div class='lrow'><span class='st'>7180</span><span class='bar'><i style='width:7%;background:var(--gold)'></i></span><span class='v'>$232.77M</span></div><div class='lrow'><span class='st'>7175</span><span class='bar'><i style='width:3%;background:var(--gold)'></i></span><span class='v'>$96.28M</span></div><div class='lrow'><span class='st'>7170</span><span class='bar'><i style='width:0%;background:var(--purple)'></i></span><span class='v'>$-1.07M</span></div></div>
+<p class='muted' style='font-size:12px;margin-top:6px'>
+GEX 来源：heatmap live 全矩阵 · 帧时间 15:30:07 ET
+（金色正 Gamma、紫色负 Gamma；符号约定"做市商持 Call 多头、Put 空头"为假设）
+dealer 墙/flip 为快照口径，与 heatmap 帧逐 strike 净值口径不同，两路数字不直接可比。</p>
 </section>
 <section>
 <h2>Junk-man 参考<small>只作参考，不投票，不计分</small></h2>
@@ -151,7 +169,7 @@ A+ 纪律无新帖；他本人 0 次提"跳板结构"。</p>
 （关键词搜索）；多张教学图为缩略图未全读；11-10 长帖第 4 部分未见正文。</p>
 </div>
 <h3>五种高胜率结构 A–D（2026-11-01 教学块，round 12）</h3>
-<div class='chk'><span class='nm'>A｜Gamma 前移突破</span><span class='vd muted'>未确认</span><ul><li><span class='m'>—</span>现价距当日高点 ≤0.5 ATR</li><li><span class='m'>—</span>30 分钟上方正 GEX 占比 +&gt;5pp 且下方 −&gt;5pp</li></ul></div><div class='chk'><span class='nm'>B｜目标节点+负 Gamma 加速带</span><span class='vd muted'>未确认</span><ul><li><span class='m'>—</span>上方 2–10 ATR 内强正节点占比 ≥20%</li><li><span class='m'>—</span>4 ATR 内负节点占比 ≤−10%</li></ul></div><div class='chk'><span class='nm'>C｜King 在前+负 Gamma 扩张</span><span class='vd muted'>未确认</span><ul><li><span class='m'>—</span>King 为正且在现价上方 1 ATR 内（King 未知；ATR 未接入）</li><li><span class='m'>—</span>30 分钟上方负 GEX +&gt;5pp</li></ul></div><div class='chk'><span class='nm'>D｜负 Gamma 动量加速</span><span class='vd muted'>未确认</span><ul><li><span class='m'>—</span>30 分钟已涨 &gt;1.5 ATR</li><li><span class='m'>—</span>King 为负且在上方 &gt;1 ATR</li><li><span class='m'>—</span>近价净 gamma 30 分钟 −&gt;10pp</li></ul></div>
+<div class='chk'><span class='nm'>A｜Gamma 前移突破</span><span class='vd red'>不成立</span><ul><li><span class='m'>—</span>现价距当日高点 ≤0.5 ATR</li><li><span class='m'>✗</span>30 分钟上方正 GEX 占比 +&gt;5pp 且下方 −&gt;5pp</li></ul></div><div class='chk'><span class='nm'>B｜目标节点+负 Gamma 加速带</span><span class='vd muted'>未确认</span><ul><li><span class='m'>—</span>上方 2–10 ATR 内强正节点占比 ≥20%</li><li><span class='m'>—</span>4 ATR 内负节点占比 ≤−10%</li></ul></div><div class='chk'><span class='nm'>C｜King 在前+负 Gamma 扩张</span><span class='vd muted'>未确认</span><ul><li><span class='m'>—</span>King 为正且在现价上方 1 ATR 内（King 7200，+2049M，距现价 -10 点；ATR 未接入）</li><li><span class='m'>✓</span>30 分钟上方负 GEX +&gt;5pp</li></ul></div><div class='chk'><span class='nm'>D｜负 Gamma 动量加速</span><span class='vd red'>不成立</span><ul><li><span class='m'>—</span>30 分钟已涨 &gt;1.5 ATR</li><li><span class='m'>—</span>King 为负且在上方 &gt;1 ATR</li><li><span class='m'>✗</span>近价净 gamma 30 分钟 −&gt;10pp</li></ul></div>
 <p class="muted" style="font-size:13px;line-height:1.8">
 E｜开盘重心前移为晨间结构（9:35–10:30），不在 15:30–16:00 窗口内，只作背景，不上桌。
 他列的是五个（A–E），用户同日分享的是六个（A–F），是否同一套、F 是否存在未核实，不混用。
@@ -168,11 +186,11 @@ ATR 未接入（YHS 1 分钟 K 线新鲜度待核实），带 ATR 的项标 —�
 </section>
 <div class="foot">
 <p>数据源：YHS /v1/flow/trades（SPXW 0DTE）· heatmap live 全矩阵
-（—）· dealer-gex live 快照 · atm-chains 链 IV。
+（heatmap live 全矩阵）· dealer-gex live 快照 · atm-chains 链 IV。
 只读，无下单、无持久化行情、无回测。</p>
 <p>局限：无实时买卖盘（报价规则判方向不可用；方向来自 YHS side 字段）；
 flow 覆盖完整性未测；GEX live 矩阵 5 分钟一新（文档口径），新鲜度待 11-19 盘中实测确认；
 链 IV 形状待首次 live 运行核实；Feed 价格过滤用最新成交价代理卖价（待用户确认）。</p>
-<p>生成时间 16:00:10 ET · v1 · 尾盘观察桌（YHS-only 降级版）</p>
+<p>生成时间 15:30:13 ET · v1 · 尾盘观察桌（YHS-only 降级版）</p>
 </div>
 </div></body></html>
