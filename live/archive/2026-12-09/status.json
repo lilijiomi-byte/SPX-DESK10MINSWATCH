@@ -3,12 +3,12 @@
  "alert": null,
  "watch": null,
  "spot": 7223.3,
- "total_gex_m": -66.6,
- "flip": 7232.4,
+ "total_gex_m": -116.5,
+ "flip": 7240.1,
  "call_wall": 7245,
- "put_wall": 7235,
+ "put_wall": 7250,
  "king_strike": 7245,
- "king_gex_m": -39.1,
+ "king_gex_m": -60.6,
  "regime": "负 Gamma",
  "targets": {
   "up": 7285,
@@ -393,19 +393,19 @@
    },
    {
     "slot": "15:55",
-    "bull": 78920,
+    "bull": 316760,
     "bear": 0
    }
   ],
-  "bull_total": 29035750,
+  "bull_total": 29273590,
   "bear_total": 28839680,
-  "net": 196070
+  "net": 433910
  },
  "data_status": {
   "frames": 77,
   "last_frame_et": "15:50",
   "degraded": true,
-  "closed": false
+  "closed": true
  },
  "levels": [
   {
@@ -436,8 +436,8 @@
   },
   {
    "name": "EMA250",
-   "value": 7254.53,
-   "dist": 31.2,
+   "value": 7254.56,
+   "dist": 31.3,
    "side": "上方",
    "state": "crossed_down",
    "tier": "primary",
@@ -449,8 +449,8 @@
   },
   {
    "name": "VWAP",
-   "value": 7229.46,
-   "dist": 6.2,
+   "value": 7247.83,
+   "dist": 24.5,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -463,7 +463,8 @@
     "↓穿过",
     "↑被拒",
     "↑上破",
-    "↓穿过"
+    "↓穿过",
+    "↑被拒"
    ],
    "flip_role": "支撑变压力"
   },
@@ -685,7 +686,9 @@
    "strike": 7250,
    "gex_m": -9.2,
    "dist": 26.7,
-   "roles": []
+   "roles": [
+    "Put Wall"
+   ]
   },
   {
    "strike": 7245,
@@ -701,7 +704,8 @@
    "gex_m": -99.2,
    "dist": 16.7,
    "roles": [
-    "⛽ 负曝光簇"
+    "⛽ 负曝光簇",
+    "Flip 线"
    ]
   },
   {
@@ -709,8 +713,7 @@
    "gex_m": -701.0,
    "dist": 11.7,
    "roles": [
-    "⛽ 负曝光簇",
-    "Put Wall"
+    "⛽ 负曝光簇"
    ]
   },
   {
@@ -718,8 +721,7 @@
    "gex_m": -1754.7,
    "dist": 6.7,
    "roles": [
-    "⛽ 负曝光簇",
-    "Flip 线"
+    "⛽ 负曝光簇"
    ]
   },
   {
@@ -775,8 +777,8 @@
   "spot": 7223.3,
   "king": 7220,
   "king_dist": -3.3,
-  "flip": 7232.4,
-  "invalidation_text": "站上 7232.4 失效"
+  "flip": 7240.1,
+  "invalidation_text": "站上 7240.1 失效"
  },
  "range": {
   "brief": {
@@ -801,61 +803,56 @@
   }
  },
  "flow": {
-  "as_of": "15:55 ET",
+  "as_of": "15:58 ET",
   "bull": {
-   "premium": 1287940,
-   "count": 13,
+   "premium": 1137240,
+   "count": 12,
    "max_premium": 275600,
    "max_strike": 7200,
    "top": [
     [
      7200,
      "C",
-     363830
+     275600
     ],
     [
-     7220,
+     7240,
      "C",
-     164450
+     205800
     ],
     [
-     7215,
+     7250,
      "C",
-     154900
+     194960
     ]
    ]
   },
   "bear": {
-   "premium": 407680,
-   "count": 7,
-   "max_premium": 63940,
-   "max_strike": 7220,
+   "premium": 112060,
+   "count": 2,
+   "max_premium": 59740,
+   "max_strike": 7230,
    "top": [
-    [
-     7220,
-     "C",
-     176720
-    ],
-    [
-     7225,
-     "P",
-     61700
-    ],
     [
      7230,
      "C",
      59740
+    ],
+    [
+     7235,
+     "C",
+     52320
     ]
    ]
   },
   "level": "mid",
   "signed5m": {
-   "bull_prem": 411270,
-   "bear_prem": 112060,
+   "bull_prem": 400760,
+   "bear_prem": 0,
    "bull_n": 5,
-   "bear_n": 2,
-   "call_prem": 449890,
-   "put_prem": 73440
+   "bear_n": 0,
+   "call_prem": 400760,
+   "put_prem": 0
   }
  },
  "surge": null,
@@ -899,7 +896,7 @@
   "below_pos_d": 1373,
   "neg_above_d": -780,
   "neg_below_d": 2694,
-  "flip_dist": -9.1,
+  "flip_dist": -16.8,
   "read": "7200 -899M 衰减（全场最大）；7220 +1.3B 新垒；增厚最大 7210 +1.5B、7220 +1.3B；衰减最大 7200 -899M、7230 -633M；现价上方拆带、下方垒承接；正 GEX 重心上移 10 点（7209→7219）；现价附近曝光无单边缺口，对冲放大不明显。"
  },
  "frame_quality": {
@@ -907,6 +904,22 @@
   "degraded": true
  },
  "changes": [
+  {
+   "t": "15:50 ET",
+   "text": "👀 注意（15:50+15:55 两窗）：近10分钟主动成交单边集中，净 $2,071,640（占比68%·强档）｜call ask $3,207,570＋put bid $757,815｜现价 7223.3，总Gamma -116.5M，Flip 7240.1（现价在Flip下方），King 7245｜未来5–10分钟值得看，结合 gamma 结构判断，不是方向信号"
+  },
+  {
+   "t": "15:50 ET",
+   "text": "⚡ 总 Gamma -67M→-117M（Δ-50M）"
+  },
+  {
+   "t": "15:50 ET",
+   "text": "🧲 King@7245 GEX -39M→-61M（-55%）"
+  },
+  {
+   "t": "15:50 ET",
+   "text": "🧱 Put Wall 7235→7250 上移"
+  },
   {
    "t": "15:50 ET",
    "text": "⚡ 总 Gamma -3M→-67M（Δ-64M）"
