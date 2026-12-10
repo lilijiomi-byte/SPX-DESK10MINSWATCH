@@ -1,18 +1,18 @@
 {
- "updated_et": "2026-12-10 10:30 ET",
+ "updated_et": "2026-12-10 10:35 ET",
  "alert": null,
  "watch": null,
  "spot": 748.0,
- "total_gex_m": 1.8,
+ "total_gex_m": 6.6,
  "flip": null,
  "call_wall": 750,
  "put_wall": 720,
  "king_strike": 700,
- "king_gex_m": 9.8,
- "regime": "混合 Gamma",
+ "king_gex_m": 13.4,
+ "regime": "正 Gamma",
  "targets": {
   "up": 750,
-  "flat": 745,
+  "flat": 750,
   "down": 720
  },
  "levels": [
@@ -31,8 +31,8 @@
   },
   {
    "name": "VWAP",
-   "value": 757.16,
-   "dist": 9.2,
+   "value": 754.88,
+   "dist": 6.9,
    "side": "上方",
    "state": "crossed_down",
    "tier": "primary",
@@ -82,8 +82,8 @@
   },
   {
    "name": "EMA250",
-   "value": 712.35,
-   "dist": -35.7,
+   "value": 712.62,
+   "dist": -35.4,
    "side": "下方",
    "state": "normal",
    "tier": "primary",
@@ -192,18 +192,18 @@
  "nodes": {
   "king": {
    "strike": 700,
-   "gex_m": 10,
+   "gex_m": 13,
    "delta_m": 5
   },
   "band_up": {
    "lo": 750,
    "hi": 760,
-   "gex_m": 8,
+   "gex_m": 10,
    "delta_m": 0
   },
   "support": {
    "strike": 700,
-   "gex_m": 10,
+   "gex_m": 13,
    "delta_m": 5,
    "building": true,
    "overlap": []
@@ -212,25 +212,19 @@
  "ladder": [
   {
    "strike": 780,
-   "gex_m": 1.9,
+   "gex_m": 2.0,
    "dist": 32.0,
    "roles": []
   },
   {
-   "strike": 775,
-   "gex_m": 0.7,
-   "dist": 27.0,
-   "roles": []
-  },
-  {
    "strike": 770,
-   "gex_m": -1.9,
+   "gex_m": -2.1,
    "dist": 22.0,
    "roles": []
   },
   {
    "strike": 760,
-   "gex_m": 2.0,
+   "gex_m": 2.1,
    "dist": 12.0,
    "roles": [
     "🧲 上方主带"
@@ -238,7 +232,7 @@
   },
   {
    "strike": 755,
-   "gex_m": 0.6,
+   "gex_m": 0.9,
    "dist": 7.0,
    "roles": [
     "🧲 上方主带"
@@ -246,7 +240,7 @@
   },
   {
    "strike": 750,
-   "gex_m": 4.9,
+   "gex_m": 7.1,
    "dist": 2.0,
    "roles": [
     "🧲 上方主带",
@@ -256,13 +250,13 @@
   },
   {
    "strike": 745,
-   "gex_m": -1.8,
+   "gex_m": -1.9,
    "dist": -3.0,
    "roles": []
   },
   {
    "strike": 740,
-   "gex_m": -2.6,
+   "gex_m": -2.8,
    "dist": -8.0,
    "roles": []
   },
@@ -274,19 +268,25 @@
   },
   {
    "strike": 727.5,
-   "gex_m": 0.8,
+   "gex_m": 1.0,
    "dist": -20.5,
    "roles": []
   },
   {
    "strike": 725,
-   "gex_m": -3.9,
+   "gex_m": -3.8,
    "dist": -23.0,
    "roles": []
   },
   {
+   "strike": 722.5,
+   "gex_m": 0.5,
+   "dist": -25.5,
+   "roles": []
+  },
+  {
    "strike": 720,
-   "gex_m": 9.2,
+   "gex_m": 8.9,
    "dist": -28.0,
    "roles": [
     "Put Wall"
@@ -294,12 +294,12 @@
   },
   {
    "strike": 710,
-   "gex_m": -2.4,
+   "gex_m": -2.3,
    "dist": -38.0,
    "roles": []
   }
  ],
- "ladder_max_m": 9.8,
+ "ladder_max_m": 13.4,
  "decision_line": {
   "spot": 748.0,
   "king": 700,
@@ -323,45 +323,45 @@
   }
  },
  "flow": {
-  "as_of": "10:35 ET",
+  "as_of": "10:39 ET",
   "bull": {
-   "premium": 416520,
+   "premium": 580350,
    "count": 3,
-   "max_premium": 221340,
-   "max_strike": 725,
+   "max_premium": 311600,
+   "max_strike": 750,
    "top": [
-    [
-     725,
-     "P",
-     221340
-    ],
     [
      750,
      "C",
-     136110
+     311600
     ],
     [
-     815,
+     745,
      "C",
-     59070
+     202000
+    ],
+    [
+     775,
+     "C",
+     66750
     ]
    ]
   },
   "bear": {
-   "premium": 9084385,
+   "premium": 10376620,
    "count": 8,
-   "max_premium": 7664640,
+   "max_premium": 8718050,
    "max_strike": 700,
    "top": [
     [
      700,
      "C",
-     7664640
+     8718050
     ],
     [
      750,
      "C",
-     717195
+     1121320
     ],
     [
      727.5,
@@ -417,10 +417,26 @@
   "read": "本片无 ≥8M 的单边结构变化；增厚最大 700 +5M；正 GEX 重心下移 6 点（737→731）；现价被正曝光包覆且在增厚，波动被对冲吸收。"
  },
  "frame_quality": {
-  "latest_complete_et": "10:30",
+  "latest_complete_et": "10:35",
   "degraded": false
  },
  "changes": [
+  {
+   "t": "10:35 ET",
+   "text": "⚡ 总 Gamma +2M→+7M（Δ+5M）"
+  },
+  {
+   "t": "10:35 ET",
+   "text": "🟢 新增强节点 700：正 GEX 达 13M（原 10M）"
+  },
+  {
+   "t": "10:35 ET",
+   "text": "🧲 最强正节点 700 GEX 10M→13M（+37%）"
+  },
+  {
+   "t": "10:35 ET",
+   "text": "🧲 King@700 GEX +10M→+13M（+37%）"
+  },
   {
    "t": "10:30 ET",
    "text": "图11 · 🎯 10:26 1分钟低 741.6 到达昨日高·昨收·本周高 739.8"
@@ -537,8 +553,8 @@
  "max_pain": {
   "expiry": "2026-12-11",
   "value": 685,
-  "frame_spot": 743.09,
-  "dist": 58.1,
+  "frame_spot": 747.73,
+  "dist": 62.7,
   "oi_as_of": "2026-12-09T11:30:00.625Z"
  },
  "premarket": {
