@@ -200,6 +200,8 @@
 
   <div class="cards">
     <div class="decline" id="decline" style="display:none"></div>
+    <div class="decline" id="openzg" style="display:none"></div>
+    <div class="decline" id="resonance" style="display:none"></div>
     <div class="card"><div class="k">总 Gamma（standard GEX）</div><div class="v" id="total">—</div><div class="s" id="regime">—</div></div>
     <div class="card"><div class="k">Gamma Flip</div><div class="v" id="flip">—</div><div class="s" id="fliprel">—</div></div>
     <div class="card"><div class="k">Call Wall</div><div class="v pos" id="cw">—</div><div class="s">上方最近强正节点（dealer 口径）</div></div>
@@ -355,6 +357,22 @@ function load(){
           "）｜失效：" + D.invalidation_text;
         dcEl.style.display = "block";
       } else { dcEl.style.display = "none"; }
+    }
+    var ozEl = document.getElementById("openzg");
+    if (ozEl){
+      if (s.open_zg){
+        var Z = s.open_zg;
+        ozEl.textContent = "开盘 ZG 体制：" + Z.label + "｜开盘 " + fmtPx(Z.open) +
+          "｜Flip(ZG) " + fmtPx(Z.flip);
+        ozEl.style.display = "block";
+      } else { ozEl.style.display = "none"; }
+    }
+    var rsEl = document.getElementById("resonance");
+    if (rsEl){
+      if (s.resonance && s.resonance.note){
+        rsEl.textContent = s.resonance.note;
+        rsEl.style.display = "block";
+      } else { rsEl.style.display = "none"; }
     }
     var ladEl = document.getElementById("ladder");
     if (ladEl){
