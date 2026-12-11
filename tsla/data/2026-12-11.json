@@ -1,0 +1,302 @@
+{
+ "ticker": "TSLA",
+ "date": "2026-12-11",
+ "mmdd": "1211",
+ "weekday": "周五",
+ "date_str": "2026年12月11日 · 周五 · 日内报告",
+ "tape": {
+  "close": 349.64,
+  "chg_pct": 1.05,
+  "open": 346,
+  "high": 352.95,
+  "low": 343.6
+ },
+ "event": {
+  "is_event": false,
+  "tag": "非事件日",
+  "detail": "",
+  "bias": "利多"
+ },
+ "junkman": {
+  "status": "pending",
+  "meta": "",
+  "full_text": ""
+ },
+ "chart": {
+  "rel": "charts/tsla_2026-12-11.png",
+  "alt": "TSLA 2026-12-11 5分钟K线与0DTE dealer-GEX heatmap",
+  "caption": "0DTE，夜航社 78 档 5 分钟快照；白点为每档现货位置"
+ },
+ "chart_title": "5 分钟 K 线 × 0DTE heatmap",
+ "heatmap_title": "heatmap解读（0DTE，夜航社 78 档 5 分钟快照）",
+ "heatmap_intro": "0DTE全天78档5分钟快照（09:30–15:55 ET）。开盘 346，收 349.64（+1.05%），盘前高/低 349.22/340.0。",
+ "key_reads": [
+  "早盘(09:30) 现价 351.46：上方强节点 357.5(+11.6M), 360(+28.8M)；下方强节点 347.5(+12.3M), 350(+11.6M)；负gamma带 352.5(-21.6M)。",
+  "节点强度大变化（首→末）：360 +28.8M→+0.0M（-100%）；352.5 -21.6M→-0.1M（+100%）；350 +11.6M→-7.4M（-163%）；357.5 +11.6M→+0.0M（-100%）；345 +7.1M→+0.0M（-100%）；372.5 +6.9M→+0.0M（-100%）。",
+  "尾盘(15:50) 现价 348.67：强正节点 347.5(+15.2M)；负gamma带 350(-7.4M)。",
+  "大单流（premium≥200k/size≥50/DTE≤1，共8笔）：call主动买 0.61M / 主动卖 0.39M；put主动买 1.10M / 主动卖 0.75M。call买=看多、put买=看空/对冲、put卖=看多/收保费。"
+ ],
+ "top5": [
+  {
+   "rank": 1,
+   "strike": 347.5,
+   "gex_m": 80.2,
+   "et": "13:30",
+   "pos": true,
+   "analysis": "一、347.5（正 gamma 墙/地板，峰值 +80.2M）：全天变化——从 +12.3M 到 +80.2M（约7倍）；影响时段——13:30 ET 达到峰值，当时现货约 347.64；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。"
+  },
+  {
+   "rank": 2,
+   "strike": 350,
+   "gex_m": -67.6,
+   "et": "14:20",
+   "pos": false,
+   "analysis": "二、350（负 gamma 加速带，峰值 -67.6M）：全天变化——由 +11.6M 翻转为 -67.6M；影响时段——14:20 ET 达到峰值，当时现货约 350.00；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。"
+  },
+  {
+   "rank": 3,
+   "strike": 352.5,
+   "gex_m": -42.5,
+   "et": "14:10",
+   "pos": false,
+   "analysis": "三、352.5（负 gamma 加速带，峰值 -42.5M）：全天变化——从 -21.6M 到 -42.5M（约42,493,334倍）；影响时段——14:10 ET 达到峰值，当时现货约 351.48；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。"
+  },
+  {
+   "rank": 4,
+   "strike": 342.5,
+   "gex_m": -31.9,
+   "et": "13:00",
+   "pos": false,
+   "analysis": "四、342.5（负 gamma 加速带，峰值 -31.9M）：全天变化——从 -0.9M 到 -31.9M（约31,905,549倍）；影响时段——13:00 ET 达到峰值，当时现货约 345.17；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。"
+  },
+  {
+   "rank": 5,
+   "strike": 360,
+   "gex_m": 28.8,
+   "et": "09:30",
+   "pos": true,
+   "analysis": "五、360（正 gamma 墙/地板，峰值 +28.8M）：全天变化——从 +28.8M 到 +28.8M（约1倍）；影响时段——09:30 ET 达到峰值，当时现货约 351.46；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。"
+  }
+ ],
+ "top5_method": "亮度口径：p99 截断 54.3M；红框 = 全天该 strike 最大 |GEX| 时刻。",
+ "flow_title": "资金流（0DTE，全天8笔；premium≥$20万｜size≥50｜DTE≤1｜side=B/M/A）",
+ "flow_items": {
+  "09:30": {
+   "call_ask": 0,
+   "call_bid": 0,
+   "call_mid": 0,
+   "put_ask": 671750,
+   "put_bid": 339750,
+   "put_mid": 0,
+   "n": 3
+  },
+  "10:00": {
+   "call_ask": 0,
+   "call_bid": 389270,
+   "call_mid": 0,
+   "put_ask": 0,
+   "put_bid": 0,
+   "put_mid": 0,
+   "n": 1
+  },
+  "11:00": {
+   "call_ask": 0,
+   "call_bid": 0,
+   "call_mid": 0,
+   "put_ask": 0,
+   "put_bid": 409500,
+   "put_mid": 0,
+   "n": 1
+  },
+  "11:30": {
+   "call_ask": 0,
+   "call_bid": 0,
+   "call_mid": 0,
+   "put_ask": 424200,
+   "put_bid": 0,
+   "put_mid": 0,
+   "n": 1
+  },
+  "13:00": {
+   "call_ask": 304500,
+   "call_bid": 0,
+   "call_mid": 0,
+   "put_ask": 0,
+   "put_bid": 0,
+   "put_mid": 0,
+   "n": 1
+  },
+  "14:30": {
+   "call_ask": 306000,
+   "call_bid": 0,
+   "call_mid": 0,
+   "put_ask": 0,
+   "put_bid": 0,
+   "put_mid": 0,
+   "n": 1
+  }
+ },
+ "flow_trade_list": [
+  {
+   "t": "09:33:49",
+   "strike": 357.5,
+   "right": "Put",
+   "dte": 0,
+   "fill": 7.55,
+   "bid": 7.55,
+   "ask": 8.05,
+   "side": "BID",
+   "size": 450,
+   "prem_m": 0.34,
+   "net_m": null,
+   "vol": 691,
+   "oi": 4751,
+   "spot": 351.2,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "09:35:29",
+   "strike": 357.5,
+   "right": "Put",
+   "dte": 0,
+   "fill": 7.9,
+   "bid": 7.6,
+   "ask": 7.9,
+   "side": "ASK",
+   "size": 450,
+   "prem_m": 0.355,
+   "net_m": null,
+   "vol": 1157,
+   "oi": 4751,
+   "spot": 350.3,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "09:59:14",
+   "strike": 350.0,
+   "right": "Put",
+   "dte": 0,
+   "fill": 5.75,
+   "bid": 5.7,
+   "ask": 5.75,
+   "side": "ASK",
+   "size": 550,
+   "prem_m": 0.316,
+   "net_m": null,
+   "vol": 8489,
+   "oi": 6878,
+   "spot": 345.3,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "10:18:33",
+   "strike": 340.0,
+   "right": "Call",
+   "dte": 0,
+   "fill": 6.7,
+   "bid": 6.7,
+   "ask": 7.05,
+   "side": "BID",
+   "size": 581,
+   "prem_m": 0.389,
+   "net_m": null,
+   "vol": 1277,
+   "oi": 331,
+   "spot": 346.4,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "11:22:03",
+   "strike": 355.0,
+   "right": "Put",
+   "dte": 0,
+   "fill": 9.75,
+   "bid": 9.75,
+   "ask": 10.05,
+   "side": "BID",
+   "size": 420,
+   "prem_m": 0.409,
+   "net_m": null,
+   "vol": 1457,
+   "oi": 4755,
+   "spot": 345.3,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "11:46:06",
+   "strike": 355.0,
+   "right": "Put",
+   "dte": 0,
+   "fill": 10.1,
+   "bid": 9.3,
+   "ask": 10.1,
+   "side": "ASK",
+   "size": 420,
+   "prem_m": 0.424,
+   "net_m": null,
+   "vol": 2233,
+   "oi": 4755,
+   "spot": 345.0,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "13:18:30",
+   "strike": 342.5,
+   "right": "Call",
+   "dte": 0,
+   "fill": 5.0,
+   "bid": 4.9,
+   "ask": 5.0,
+   "side": "ASK",
+   "size": 609,
+   "prem_m": 0.304,
+   "net_m": null,
+   "vol": 5097,
+   "oi": 528,
+   "spot": 347.3,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "14:46:15",
+   "strike": 345.0,
+   "right": "Call",
+   "dte": 0,
+   "fill": 6.0,
+   "bid": 5.5,
+   "ask": 6.0,
+   "side": "ASK",
+   "size": 510,
+   "prem_m": 0.306,
+   "net_m": null,
+   "vol": 42122,
+   "oi": 1311,
+   "spot": 350.9,
+   "sweep": false,
+   "moneyness": "ITM"
+  }
+ ],
+ "flow_verdict": "全天8笔：call ask $0.61M / call bid $0.39M，put ask $1.10M / put bid $0.75M，mid $0.00M（不计入主动买卖）；主动资金中性。 主动买前列：11:46 put ask 355ITM $0.42M×420; 09:35 put ask 358ITM $0.36M×450; 09:59 put ask 350ITM $0.32M×550。 主动卖前列：11:22 put bid 355ITM $0.41M×420; 10:18 call bid 340ITM $0.39M×581; 09:33 put bid 358ITM $0.34M×450。",
+ "summary": [
+  "① ；全天 352.95–343.60，收 349.64（+1.05%）。",
+  "② 白点轨迹：开 346.00 → 高 352.95 → 低 343.60 → 收 349.64。",
+  "③ 早盘(09:30) 现价 351.46：上方强节点 357.5(+11.6M), 360(+28.8M)；下方强节点 347.5(+12.3M), 350(+11.6M)；负gamma带 352.5(-21.6M)。",
+  "④ 资金流：全天8笔：call ask $0.61M / call bid $0.39M，put ask $1.10M / put bid $0.75M，mid $0.00M（不计入主动买卖）；主动资金中性。 主动买前列：11:46 put ask 355ITM $0.42M×420; 09:35 put ask 358ITM $0.36M×450; 09:59 put ask 350ITM $0.32M×550。 主动卖前列：11:22 put bid 355ITM $0.41M×420; 10:18 call bid 340ITM $0.39M×581; 09:33 put bid 358ITM $0.34M×450。"
+ ],
+ "summary_title": "分析总结",
+ "summary_sub": "",
+ "method_note": "heatmap 亮度=平方根连续渐变（p99 裁剪）；K线=Yahoo Finance 5分钟；heatmap=夜航社 dealer-GEX 5分钟快照；页面为收盘后静态快照，不实时更新行情。",
+ "data_note": "收盘后的静态快照；页面不在打开时更新行情。",
+ "gex": {
+  "status": "pending",
+  "meta": "",
+  "full_text": ""
+ },
+ "chart_file": "charts/tsla_2026-12-11.png"
+}
