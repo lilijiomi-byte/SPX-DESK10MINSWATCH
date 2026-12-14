@@ -75,6 +75,14 @@
   .sitenav a.on{background:#101b2d; color:#fff; font-weight:700;}
   footer{margin-top:24px; font-size:12px; color:var(--muted); line-height:1.8;
     border-top:1px solid var(--line); padding-top:12px;}
+  details.cover summary{font-size:16px; font-weight:800; letter-spacing:1px; cursor:pointer;}
+  details.cover summary .tag{font-size:11px; font-weight:400; color:var(--muted); margin-left:8px;}
+  .cover h3{font-size:14px; margin:16px 0 6px; color:var(--ink);}
+  .cover ul{list-style:none;}
+  .cover li{padding:5px 0 5px 14px; position:relative; font-size:14px; border-bottom:1px dashed var(--line);}
+  .cover li:last-child{border-bottom:none;}
+  .cover li::before{content:"·"; position:absolute; left:2px; font-weight:800;}
+  .cover .stat{font-weight:800;}
 </style>
 </head>
 <body>
@@ -90,6 +98,61 @@
   <h1>SPX 尾盘10分钟</h1>
   <p>每个交易日收盘后自动更新 · 覆盖 15:40–16:00 ET · 全部时间为美东时间 (ET)</p>
 </header>
+<details class="card cover" open>
+  <summary>封面 · 尾盘规律与前提条件<span class="tag">讨论沉淀 · 更新 2026-12-14 · 点标题可收起</span></summary>
+
+  <h3>总原则</h3>
+  <ul>
+    <li>方向不确认就不做，空仓是合法选项；尾盘只做快进快出，吃到方向和利润就走，不以拿到收盘为目标。</li>
+    <li>进场前先问 wall：Call Wall / Put Wall / Magnet 在哪、墙在增厚还是减弱；失效位和止损在进场前写死，期权 -50% 硬止损，不向亏损加仓。</li>
+    <li>flow 和尾盘观察台都是注意力信号，没有验证过的优势，不能单独翻方向，必须和价格、VWAP、墙位交叉验证。</li>
+  </ul>
+
+  <h3>规律一 · 大跌无反弹 → 最后 10 分钟续跌（Junk-man）</h3>
+  <ul>
+    <li>前提条件：15:30 时已从盘中高点跌 <span class="stat">≥100 点</span>，且 15:30 价距盘中低点 <span class="stat">≤15 点</span>，即没有反弹往上。</li>
+    <li>回测（网站 5 分钟样本 73 天，满足条件 6 天，含 2026-12-14）：最后 10 分钟（15:50–16:00）继续下跌收盘 <span class="stat">5/6 = 83%</span>，最后 10 分钟内出 LOD <span class="stat">4/6 = 67%</span>（平常日子只有 11%），平均再跌 15.9 点。</li>
+    <li>时间很关键：这 6 天 15:30–15:50 平均反而涨 2.0 点，抛售集中在最后 10 分钟。操作窗口是 15:50 进，不是 15:30 进了磨 20 分钟。</li>
+    <li>失效条件一：15:30 前已经反弹超过 15 点，规律不成立。样本里这种 3 天最后 10 分钟继续下跌 0/3，平均反弹 16.5 点，不要再用续跌逻辑抄底做空。</li>
+    <li>失效条件二：低点提前被墙接住。2026-11-16 数字满足条件，但低点 7400.15 在 14:45 就做完、反弹过一次，之后贴着 7400 Put Wall（正 GEX +4002M）磨了快一小时不破，最后 10 分钟反而拉高 9.6 点。进场前看下方紧贴的 Put Wall 和低点是否已被反复测试筑底。</li>
+    <li>长样本提醒：Yahoo 小时线 2 年 494 天里，大跌无反弹尾盘半小时出新低 68%，但收盘续跌只有 58%，2025 与 2026 分年不稳定。所以预期是先扫新低，吃扫低那一段就走或推保护，不把 put 盲目拿到收盘。</li>
+  </ul>
+
+  <h3>规律二 · 大涨无回调，尾盘版弱得多</h3>
+  <ul>
+    <li>对称条件（涨 ≥100 点、15:30 贴着高点 15 点内）在 2 年样本 12 天里：尾盘出新高 58%，但收盘续涨只有 42%，尾盘平均回落 8.4 点。</li>
+    <li>上涨版经常先扫新高再收回，不追 call 拿到收盘；下跌版的续势明显强于上涨版，不要默认对称。</li>
+  </ul>
+
+  <h3>flow 怎么读</h3>
+  <ul>
+    <li>口径：看多 = Call ASK + Put BID，看空 = Put ASK + Call BID，MID 不计。Put BID 多不等于看空，那是有人在卖 put。</li>
+    <li>先剔除一两笔巨单再看方向。2026-12-10 两笔深实值 7140 Put BID 合计 $1.53M，占了 put BID 大部分，更像平仓离场而不是新开看空；剔除后多空其实接近。</li>
+    <li>flow 结论和价格矛盾时以价格为准：收盘在 VWAP / EMA250 下方而 flow 显示偏多，先按弱结构处理，flow 只作提醒。</li>
+    <li>本页 flow 筛选：15:50–16:00 ET，单笔 premium ≥ $1万，size ≥ 50，0DTE SPXW 单腿。</li>
+  </ul>
+
+  <h3>尾盘实时观察台怎么读</h3>
+  <ul>
+    <li>窗口 15:30–16:00 ET，复核点 15:50 / 15:52 / 15:55 / 15:57；方向分差要到 21 分才给方向，价格形态占 25 分是主票，量能异动只作确认不投票。</li>
+    <li>复核点来回翻（观察 → 偏空 → 偏多 → 偏空）就是没有干净趋势。2026-12-11 全程翻面、最后一秒才变 CALL，那不是强看多信号，结论是方向未确认、只观察。</li>
+    <li>收盘空间带（K ± W）变窄只是跨式价格随时间衰减，不是方向确认；带内收盘靠近哪一侧才有参考意义。</li>
+    <li>观察台候选合约多为虚值彩票单，要和网站 flow 主腿 strike、VWAP/EMA 位置、墙位对上才值得看，对不上就放过。</li>
+  </ul>
+
+  <h3>每日页怎么读</h3>
+  <ul>
+    <li>① K线看最后 20 分钟形态和 LOD/HOD 出现时间；② 明细表看最后 10 分钟逐分钟是加速还是收回；③ heatmap 看墙和磁铁位置；④ flow 看主动买卖和主腿；⑤ 策略判断是辅助、非入场指令；⑥ 实盘分析只记录当天复盘观点。</li>
+    <li>判断尾盘强弱先看三件事：收盘相对 VWAP 和 5 分钟 EMA250 的位置、最后 10 分钟有没有出新极值、flow 主腿和价格方向是否一致。三件不一致，方向就是未确认。</li>
+  </ul>
+
+  <h3>样本与更新</h3>
+  <ul>
+    <li>本站每日数据自 2026-09-01 起积累；上面百分比样本还小（关键条件只有 6 天），只作注意力信号，未批准进生产规则。</li>
+    <li>新讨论出的普遍规律或前提条件，验证后补进本封面，并注明样本和日期；单日现象只进当日 ⑥ 实盘分析，不直接升级成规律。</li>
+  </ul>
+</details>
+
 <div id="tabs"></div>
 
 <div class="card">
@@ -117,7 +180,7 @@
   </table></div>
   <div class="mid-line" id="midline"></div>
   <div class="verdict" id="flowverdict"></div>
-  <div class="footnote">筛选：15:50–16:00 ET ｜ premium ≥ $2万 ｜ size ≥ 50 ｜ 0DTE ｜ SPXW ｜ 单腿 ｜ side=B/M/A ｜ kind=order ｜ YHS /v1/flow/trades。ask=主动买（call买看多/put买看空），bid=主动卖（call卖看空/put卖看多）。</div>
+  <div class="footnote">筛选：15:50–16:00 ET ｜ premium ≥ $1万 ｜ size ≥ 50 ｜ 0DTE ｜ SPXW ｜ 单腿 ｜ side=B/M/A ｜ kind=order ｜ YHS /v1/flow/trades。ask=主动买（call买看多/put买看空），bid=主动卖（call卖看空/put卖看多）。</div>
 </div>
 
 <div class="card">
