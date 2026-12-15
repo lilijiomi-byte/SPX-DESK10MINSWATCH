@@ -1,18 +1,18 @@
 {
- "updated_et": "2026-12-15 09:45 ET",
+ "updated_et": "2026-12-15 09:50 ET",
  "alert": null,
  "watch": null,
  "spot": 771.09,
- "total_gex_m": 19.0,
+ "total_gex_m": 18.9,
  "flip": null,
  "call_wall": 800,
- "put_wall": 770,
+ "put_wall": 720,
  "king_strike": 800,
- "king_gex_m": 12.0,
+ "king_gex_m": 13.6,
  "regime": "正 Gamma",
  "targets": {
-  "up": 770,
-  "flat": 760,
+  "up": 800,
+  "flat": 765,
   "down": 720
  },
  "levels": [
@@ -28,18 +28,7 @@
    "flip_role": null
   },
   {
-   "name": "VWAP",
-   "value": 766.83,
-   "dist": -4.3,
-   "side": "下方",
-   "state": "normal",
-   "tier": "primary",
-   "merged": false,
-   "today_events": [],
-   "flip_role": null
-  },
-  {
-   "name": "盘前高·前日高·昨开",
+   "name": "盘前高·前日高·昨开·VWAP",
    "value": 764.9,
    "dist": -6.2,
    "side": "下方",
@@ -51,8 +40,8 @@
   },
   {
    "name": "EMA250",
-   "value": 751.71,
-   "dist": -19.4,
+   "value": 751.82,
+   "dist": -19.3,
    "side": "下方",
    "state": "normal",
    "tier": "primary",
@@ -152,13 +141,13 @@
  "nodes": {
   "king": {
    "strike": 800,
-   "gex_m": 12,
+   "gex_m": 14,
    "delta_m": 0
   },
   "band_up": {
    "lo": 800,
    "hi": 800,
-   "gex_m": 12,
+   "gex_m": 14,
    "delta_m": 0
   },
   "support": {
@@ -174,7 +163,7 @@
  "ladder": [
   {
    "strike": 800,
-   "gex_m": 12.0,
+   "gex_m": 13.6,
    "dist": 28.9,
    "roles": [
     "👑 King",
@@ -183,54 +172,35 @@
    ]
   },
   {
-   "strike": 790,
-   "gex_m": 0.8,
-   "dist": 18.9,
-   "roles": []
-  },
-  {
-   "strike": 785,
-   "gex_m": 0.8,
-   "dist": 13.9,
+   "strike": 775,
+   "gex_m": -0.8,
+   "dist": 3.9,
    "roles": []
   },
   {
    "strike": 770,
-   "gex_m": 3.1,
+   "gex_m": 2.2,
    "dist": -1.1,
    "roles": [
-    "Put Wall",
     "Flip 线"
    ]
   },
   {
    "strike": 765,
-   "gex_m": -1.4,
+   "gex_m": -1.6,
    "dist": -6.1,
    "roles": []
   },
   {
    "strike": 760,
-   "gex_m": 2.0,
+   "gex_m": 2.1,
    "dist": -11.1,
    "roles": []
   },
   {
-   "strike": 755,
-   "gex_m": -0.3,
-   "dist": -16.1,
-   "roles": []
-  },
-  {
    "strike": 750,
-   "gex_m": -2.1,
+   "gex_m": -1.4,
    "dist": -21.1,
-   "roles": []
-  },
-  {
-   "strike": 745,
-   "gex_m": -0.4,
-   "dist": -26.1,
    "roles": []
   },
   {
@@ -241,12 +211,12 @@
   },
   {
    "strike": 740,
-   "gex_m": -0.9,
+   "gex_m": -0.8,
    "dist": -31.1,
    "roles": []
   }
  ],
- "ladder_max_m": 12.0,
+ "ladder_max_m": 13.6,
  "decision_line": {
   "spot": 771.09,
   "king": 800,
@@ -270,50 +240,45 @@
   }
  },
  "flow": {
-  "as_of": "09:50 ET",
+  "as_of": "09:54 ET",
   "bull": {
-   "premium": 954210,
-   "count": 4,
-   "max_premium": 660500,
-   "max_strike": 700,
+   "premium": 601150,
+   "count": 6,
+   "max_premium": 170100,
+   "max_strike": 750,
    "top": [
     [
-     700,
-     "C",
-     660500
-    ],
-    [
-     760,
+     750,
      "P",
-     238210
+     170100
     ],
     [
-     800,
+     775,
      "C",
-     55500
+     123000
+    ],
+    [
+     785,
+     "C",
+     84000
     ]
    ]
   },
   "bear": {
-   "premium": 334550,
-   "count": 4,
+   "premium": 202050,
+   "count": 2,
    "max_premium": 108000,
    "max_strike": 710,
    "top": [
-    [
-     800,
-     "C",
-     147550
-    ],
     [
      710,
      "P",
      108000
     ],
     [
-     755,
-     "P",
-     79000
+     800,
+     "C",
+     94050
     ]
    ]
   },
@@ -322,10 +287,14 @@
  "surge": null,
  "delta": null,
  "frame_quality": {
-  "latest_complete_et": "09:45",
+  "latest_complete_et": "09:50",
   "degraded": false
  },
  "changes": [
+  {
+   "t": "09:50 ET",
+   "text": "图8 · 🧱 Put Wall 770→720 下移"
+  },
   {
    "t": "09:45 ET",
    "text": "图7 · 🧱 Put Wall 720→770 上移"
@@ -370,8 +339,8 @@
  "max_pain": {
   "expiry": "2026-12-16",
   "value": 750,
-  "frame_spot": 761.52,
-  "dist": 11.5,
+  "frame_spot": 764.83,
+  "dist": 14.8,
   "oi_as_of": "2026-12-14T11:30:00.668Z"
  },
  "premarket": {
