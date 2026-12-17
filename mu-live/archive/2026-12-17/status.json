@@ -1,14 +1,14 @@
 {
- "updated_et": "2026-12-17 09:45 ET",
+ "updated_et": "2026-12-17 09:50 ET",
  "alert": null,
  "watch": null,
  "spot": 824.74,
- "total_gex_m": -23.4,
+ "total_gex_m": -24.5,
  "flip": null,
  "call_wall": null,
  "put_wall": 815,
- "king_strike": 780,
- "king_gex_m": 8.9,
+ "king_strike": 790,
+ "king_gex_m": 8.8,
  "regime": "负 Gamma",
  "targets": {
   "up": 835,
@@ -29,10 +29,10 @@
   },
   {
    "name": "VWAP",
-   "value": 821.65,
-   "dist": -3.1,
+   "value": 819.91,
+   "dist": -4.8,
    "side": "下方",
-   "state": "near",
+   "state": "normal",
    "tier": "primary",
    "merged": false,
    "today_events": [],
@@ -160,7 +160,7 @@
  ],
  "nodes": {
   "king": {
-   "strike": 780,
+   "strike": 790,
    "gex_m": 9,
    "delta_m": 0
   },
@@ -171,17 +171,19 @@
    "delta_m": 0
   },
   "support": {
-   "strike": 780,
+   "strike": 790,
    "gex_m": 9,
    "delta_m": 0,
    "building": false,
-   "overlap": []
+   "overlap": [
+    "昨开"
+   ]
   }
  },
  "ladder": [
   {
    "strike": 860,
-   "gex_m": -4.0,
+   "gex_m": -4.1,
    "dist": 35.3,
    "roles": []
   },
@@ -201,7 +203,7 @@
   },
   {
    "strike": 830,
-   "gex_m": -7.1,
+   "gex_m": -7.2,
    "dist": 5.3,
    "roles": []
   },
@@ -221,13 +223,13 @@
   },
   {
    "strike": 805,
-   "gex_m": 2.8,
+   "gex_m": 2.6,
    "dist": -19.7,
    "roles": []
   },
   {
    "strike": 800,
-   "gex_m": -16.1,
+   "gex_m": -16.0,
    "dist": -24.7,
    "roles": [
     "⚡ 负GEX"
@@ -235,16 +237,19 @@
   },
   {
    "strike": 790,
-   "gex_m": 8.9,
+   "gex_m": 8.8,
    "dist": -34.7,
-   "roles": []
+   "roles": [
+    "👑 King",
+    "🛡 下方承接"
+   ]
   }
  ],
- "ladder_max_m": 16.1,
+ "ladder_max_m": 16.0,
  "decision_line": {
   "spot": 824.74,
-  "king": 780,
-  "king_dist": -44.7,
+  "king": 790,
+  "king_dist": -34.7,
   "flip": null,
   "invalidation_text": "Flip 暂不可用（dealer 快照与帧现价偏离 >$10，flip 已弃用）"
  },
@@ -316,10 +321,14 @@
  "surge": null,
  "delta": null,
  "frame_quality": {
-  "latest_complete_et": "09:45",
+  "latest_complete_et": "09:50",
   "degraded": false
  },
  "changes": [
+  {
+   "t": "09:50 ET",
+   "text": "🧲 King 节点 780→790"
+  },
   {
    "t": "09:45 ET",
    "text": "图6 · ⚡ 快速下跌：826.7→814.5（−12 点/10分钟）｜下方承接梯：① VWAP 822（距现价 −3） ② 开盘价 816（距现价 −8） ③ 昨日高·本周高·月高 811 ★重合·权重最大（距现价 −14） ④ 盘前低·昨收 803 ★重合·权重最大（距现价 −22）— ★重合带权重最大，可能止跌或出新方向"
@@ -364,8 +373,8 @@
  "max_pain": {
   "expiry": "2026-12-18",
   "value": 720,
-  "frame_spot": 817.93,
-  "dist": 97.9,
+  "frame_spot": 819.67,
+  "dist": 99.7,
   "oi_as_of": "2026-12-16T11:30:00.640Z"
  },
  "premarket": {
