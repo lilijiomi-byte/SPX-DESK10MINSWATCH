@@ -1,19 +1,19 @@
 {
- "updated_et": "2026-12-17 09:35 ET",
+ "updated_et": "2026-12-17 09:40 ET",
  "alert": null,
  "watch": null,
  "spot": 824.74,
- "total_gex_m": -27.4,
+ "total_gex_m": -23.1,
  "flip": null,
  "call_wall": null,
- "put_wall": 790,
- "king_strike": 790,
- "king_gex_m": 8.7,
+ "put_wall": 815,
+ "king_strike": 780,
+ "king_gex_m": 9.0,
  "regime": "负 Gamma",
  "targets": {
   "up": 835,
-  "flat": 820,
-  "down": 790
+  "flat": 815,
+  "down": 815
  },
  "levels": [
   {
@@ -29,8 +29,8 @@
   },
   {
    "name": "VWAP",
-   "value": 821.52,
-   "dist": -3.2,
+   "value": 820.39,
+   "dist": -4.3,
    "side": "下方",
    "state": "normal",
    "tier": "primary",
@@ -160,7 +160,7 @@
  ],
  "nodes": {
   "king": {
-   "strike": 790,
+   "strike": 780,
    "gex_m": 9,
    "delta_m": 0
   },
@@ -171,31 +171,29 @@
    "delta_m": 0
   },
   "support": {
-   "strike": 790,
+   "strike": 780,
    "gex_m": 9,
    "delta_m": 0,
    "building": false,
-   "overlap": [
-    "昨开"
-   ]
+   "overlap": []
   }
  },
  "ladder": [
   {
    "strike": 860,
-   "gex_m": -4.0,
+   "gex_m": -3.9,
    "dist": 35.3,
    "roles": []
   },
   {
    "strike": 840,
-   "gex_m": -2.1,
+   "gex_m": -2.3,
    "dist": 15.3,
    "roles": []
   },
   {
    "strike": 835,
-   "gex_m": 1.3,
+   "gex_m": 1.4,
    "dist": 10.3,
    "roles": [
     "🧲 上方主带"
@@ -203,31 +201,33 @@
   },
   {
    "strike": 830,
-   "gex_m": -7.3,
+   "gex_m": -7.2,
    "dist": 5.3,
    "roles": []
   },
   {
    "strike": 820,
-   "gex_m": -6.1,
+   "gex_m": -6.3,
    "dist": -4.7,
    "roles": []
   },
   {
    "strike": 815,
-   "gex_m": 2.0,
+   "gex_m": 2.6,
    "dist": -9.7,
-   "roles": []
+   "roles": [
+    "Put Wall"
+   ]
   },
   {
    "strike": 805,
-   "gex_m": 1.3,
+   "gex_m": 2.9,
    "dist": -19.7,
    "roles": []
   },
   {
    "strike": 800,
-   "gex_m": -15.8,
+   "gex_m": -16.0,
    "dist": -24.7,
    "roles": [
     "⚡ 负GEX"
@@ -235,20 +235,16 @@
   },
   {
    "strike": 790,
-   "gex_m": 8.7,
+   "gex_m": 8.9,
    "dist": -34.7,
-   "roles": [
-    "👑 King",
-    "🛡 下方承接",
-    "Put Wall"
-   ]
+   "roles": []
   }
  ],
- "ladder_max_m": 15.8,
+ "ladder_max_m": 16.0,
  "decision_line": {
   "spot": 824.74,
-  "king": 790,
-  "king_dist": -34.7,
+  "king": 780,
+  "king_dist": -44.7,
   "flip": null,
   "invalidation_text": "Flip 暂不可用（dealer 快照与帧现价偏离 >$10，flip 已弃用）"
  },
@@ -259,59 +255,59 @@
    "center": 816.3,
    "pos_pct": 56.6,
    "center_dist": 8.4,
-   "consumed_pct": 12.0
+   "consumed_pct": 13.6
   },
   "official": null,
   "realized": {
    "high": 829.08,
-   "low": 813.8
+   "low": 811.67
   }
  },
  "flow": {
-  "as_of": "09:40 ET",
+  "as_of": "09:45 ET",
   "bull": {
-   "premium": 2776450,
-   "count": 14,
-   "max_premium": 412000,
-   "max_strike": 850,
+   "premium": 2594235,
+   "count": 17,
+   "max_premium": 291330,
+   "max_strike": 900,
    "top": [
     [
-     850,
-     "C",
-     412000
-    ],
-    [
-     770,
-     "C",
-     400325
+     750,
+     "P",
+     691115
     ],
     [
      900,
      "C",
-     360930
+     633300
+    ],
+    [
+     815,
+     "P",
+     337995
     ]
    ]
   },
   "bear": {
-   "premium": 3819320,
-   "count": 22,
-   "max_premium": 431000,
-   "max_strike": 840,
+   "premium": 3750765,
+   "count": 15,
+   "max_premium": 1571500,
+   "max_strike": 805,
    "top": [
+    [
+     805,
+     "C",
+     1571500
+    ],
     [
      900,
      "C",
-     624500
+     750965
     ],
     [
      840,
      "C",
      431000
-    ],
-    [
-     900,
-     "P",
-     420000
     ]
    ]
   },
@@ -320,10 +316,18 @@
  "surge": null,
  "delta": null,
  "frame_quality": {
-  "latest_complete_et": "09:35",
+  "latest_complete_et": "09:40",
   "degraded": false
  },
  "changes": [
+  {
+   "t": "09:40 ET",
+   "text": "⚡ 总 Gamma -27M→-23M（Δ+4M）"
+  },
+  {
+   "t": "09:40 ET",
+   "text": "🧲 King 节点 790→780"
+  },
   {
    "t": "09:35 ET",
    "text": "🧲 King 节点 780→790"
@@ -352,8 +356,8 @@
  "max_pain": {
   "expiry": "2026-12-18",
   "value": 720,
-  "frame_spot": 820.04,
-  "dist": 100.0,
+  "frame_spot": 816.31,
+  "dist": 96.3,
   "oi_as_of": "2026-12-16T11:30:00.640Z"
  },
  "premarket": {
