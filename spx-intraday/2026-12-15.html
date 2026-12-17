@@ -62,12 +62,30 @@
 <div>
 <h2>非事件日</h2>
 </div></aside>
-<section aria-label="早盘分析">
-<div class="section-head"><h2>早盘分析</h2><div class="source">
-<p>（Junk-man 早盘简报未抓取到，留空待补）</p>
-</div></div>
-<div class="brief"><p>（待补充 Junk-man 当日 #junkman-analysis 原文）</p></div>
-</section>
+<section aria-label="盘前GEX对照">
+<style>.gc-track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:6px}.gc-slide{flex:0 0 100%;scroll-snap-align:start;margin:0}.gc-slide img{width:100%;height:auto;display:block;border:1px solid var(--line)}.gc-slide figcaption{font-size:.85rem;color:var(--muted);padding:6px 2px}.gc-slide figcaption b{color:var(--ink)}.gc-hint{font-size:.8rem;color:var(--muted);text-align:center;margin:2px 0 8px}.gc-text h3{margin:14px 0 6px;font-size:1rem}.gc-text p{margin:0 0 8px}.gc-text ul{margin:0;padding-left:1.25rem}.gc-text li+li{margin-top:6px}</style>
+<div class="section-head"><h2>盘前 GEX 对照（Junk-man vs Muse）</h2><div class="source">
+<p>Junk 图为盘前 07:30 ET+ 版（用户提供）；Muse 图为 09:20 ET SPX 链版（旧 vendor gamma 口径，净值量级偏大）</p></div></div>
+<div class="gc-track">
+<figure class="gc-slide">
+<img src="gex-compare/junk-2026-12-15.png" alt="Junk-man 盘前 GEX" loading="lazy">
+<figcaption><b>Junk-man 盘前 GEX</b>｜净 -723M｜最大正墙 7050（+383M）｜Flip 7027｜最大负墙 6950（-416M）｜估算现价 7028</figcaption>
+</figure>
+<figure class="gc-slide">
+<img src="gex-compare/muse-2026-12-15.png" alt="Muse 盘前 GEX（09:20 ET，SPX 链）" loading="lazy">
+<figcaption><b>Muse 盘前 GEX（09:20 ET，SPX 链）</b>｜净 -7.71B（旧口径偏大）｜最大正墙 7100｜Flip 7023｜最大负墙 7000｜评估中性 2:2（SPY 链评估 CALL，判错）</figcaption>
+</figure>
+</div>
+<p class="gc-hint">← 左右滑切换两张图 →</p>
+<div class="gc-text">
+<h3>早盘预测（据盘前 GEX）</h3><p>两边 Flip 只差 4 点（7027 vs 7023），现价 7028–7040 贴在 Flip 上沿：站稳 Flip 才有上攻 7050 正墙的资格，跌回 Flip 下方则下方全是负节点（7000 -280M、6975 -272M、6950 -416M），顺势看跌、不抄底。</p>
+<h3>全天验证：哪些点位符合、为什么</h3><ul>
+<li>Flip 7027 符合（全天最高点就是它）：开盘 7019.1、日高 7025.1，全天没站上 Flip——早盘那一下冲高就是拒绝，之后单边下行。两边 Flip 都准，Junk 的 7027 几乎贴着日高。</li>
+<li>7050 正墙未被测试：价格连 Flip 都没过，正墙的磁吸没机会兑现；Muse 的正墙 7100 更远、更没用——正墙取太远是 Muse 当天的主要误差。</li>
+<li>6950 最大负墙符合（加速核心）：跌破 7000、6975 后一路加速，15:50 穿守卫 6920，收 6893.8 贴日低 6893.5——负墙带全程是燃料，尾盘出 LOD。</li>
+<li>净值量级 Muse 错：-7.71B vs Junk -723M，差 10 倍（vendor gamma 近到期时间口径问题），当晚已改 BSM 重定价；方向评估 Muse 中性弃权、SPY 链 CALL 判错，Junk 的负 GEX 环境判读更干净。</li>
+</ul>
+</div></section>
 <section aria-label="K线与heatmap">
 <div class="section-head"><h2>5 分钟 K 线 × 0DTE heatmap</h2><div class="source">
 <p>0DTE，夜航社 78 档 5 分钟快照；白点为每档现货位置</p>
