@@ -169,6 +169,39 @@
   .chartbox img{width:100%; height:auto; display:block; border-radius:6px;}
   h2{font-size:16px; margin:6px 0 10px; color:var(--ink);}
   h2 span{color:var(--muted); font-size:12px; font-weight:400; margin-left:8px;}
+  .winline{background:var(--panel); border:1px solid var(--line);
+           border-radius:8px; padding:7px 12px; margin:0 0 12px;
+           font-size:14px; font-weight:700; font-variant-numeric:tabular-nums;}
+  .pulse{grid-column:1 / -1; background:var(--panel); border:1px solid var(--line);
+         border-radius:10px; padding:10px 12px;}
+  .pulse .pk{font-size:12px; color:var(--muted); margin-bottom:2px;}
+  .pulse .prow{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;}
+  .pulse .pscore{font-size:40px; font-weight:800; line-height:1.05;
+                 font-variant-numeric:tabular-nums;}
+  .pulse .pword{font-size:22px; font-weight:800;}
+  .pulse .pvotes{font-size:17px; font-weight:700; font-variant-numeric:tabular-nums;}
+  .pulse .ptrack{position:relative; height:10px; background:#0a1425;
+                 border:1px solid var(--line); border-radius:5px; margin:8px 0 4px;}
+  .pulse .pfill{position:absolute; top:0; bottom:0; border-radius:5px;}
+  .pulse .pmid{position:absolute; left:50%; top:-2px; bottom:-2px; width:2px;
+               background:#fff; opacity:.7;}
+  .pulse .pscale{display:flex; justify-content:space-between; font-size:11px;
+                 color:var(--muted);}
+  .pulse .pwhy{font-size:12.5px; color:var(--muted); line-height:1.6;
+               font-variant-numeric:tabular-nums;}
+  .feedrows{display:flex; flex-direction:column; gap:3px; margin-bottom:14px;}
+  .frow{display:flex; align-items:center; gap:8px; background:var(--panel);
+        border:1px solid var(--line); border-radius:7px; padding:5px 9px;
+        font-size:13.5px; font-variant-numeric:tabular-nums;}
+  .frow .ft{flex:0 0 62px; color:var(--muted); font-size:12px;}
+  .frow .fk{flex:0 0 74px; font-weight:700;}
+  .frow .fc{flex:0 0 62px; text-align:right; color:var(--muted);}
+  .frow .fp{flex:1 1 auto; text-align:right; font-weight:700;}
+  .frow .fd{flex:0 0 76px; text-align:right; font-size:12px; font-weight:700;}
+  .lrow .bar{position:relative;}
+  .lrow .bar .zero{position:absolute; left:50%; top:0; bottom:0; width:1px;
+                   background:#3a4a63;}
+  .lrow .bar i{position:absolute; top:0; bottom:0; height:auto;}
   .feed{display:flex; flex-direction:column; gap:8px;}
   .item{background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--blue);
         border-radius:8px; padding:9px 12px; font-size:14.5px; line-height:1.55;
@@ -187,6 +220,7 @@
     <div class="spot"><small>现价</small><span id="spot">—</span></div>
     <div class="upd">更新：<span id="updated">—</span>（每 5 分钟扫描；页面每 60 秒自动刷新）</div>
   </header>
+  <div class="winline" id="winline" style="display:none"></div>
 
   <div class="alert" id="alert"></div>
 
@@ -199,6 +233,7 @@
   <div class="closeb" id="closebanner"></div>
 
   <div class="cards">
+    <div class="pulse" id="pulse" style="display:none"></div>
     <div class="decline" id="decline" style="display:none"></div>
     <div class="decline" id="openzg" style="display:none"></div>
     <div class="decline" id="resonance" style="display:none"></div>
@@ -219,7 +254,7 @@
   <h2>重要节点<span>最新帧结构 · Δ = 最新完整 10 分钟切片的变化量</span></h2>
   <div class="lvgrid" id="nodesrow"><div class="empty">加载中…</div></div>
 
-  <h2>点位梯<span>最新完整帧 · 现价 ±40 点 · 每行一 strike：角色 / GEX 横条（√ 强度）/ 距现价</span></h2>
+  <h2>点位梯<span>最新完整帧 · 现价 ±40 点 · 每行一 strike：角色 / GEX 强度条（中心零轴，正金向右·负紫向左，√ 强度）/ 距现价</span></h2>
   <div class="lad" id="ladder"><div class="empty">加载中…</div></div>
 
   <h2>点位参考<span>按价位由高到低排列 · 深色 = 主要 · 浅色 = 次要 · 现价黄条定位 · 条上小字 = 今日触碰结局（撑住/穿过/被拒/上破）· 亚洲 / 前日 9:30 后锁定 · VWAP 动态 · EMA250 动态（5 分钟口径） · ≤1.5 点合并为合力位 · 到达 ±2 点发警报</span></h2>
@@ -230,6 +265,9 @@
   <div class="flnote" id="flowcum"></div>
   <div class="flnote" id="flowsigned"></div>
   <div class="flnote">仅显示 · 不改方向预判（看多簇 = call 主动买 + put 主动卖；看空簇 = put 主动买 + call 主动卖｜统计门槛：单笔 ≥$50k 且 ≥50 张｜中簇 ≥$60万 · 大簇 ≥$150万或单笔 ≥$80万）</div>
+
+  <h2>FEED 逐笔大单<span>SPXW 0DTE · 单笔 ≥$50k · ≥50 张 · 最近 20 笔（最新在前）</span></h2>
+  <div class="feedrows" id="flowfeed"><div class="empty">加载中…</div></div>
 
   <h2>区间位置<span>官方区间（昨晚 NW 预告 90%）描边 · 日报区间（9:30 简报）填充 · 白刻为中心 · 黄线为现价</span></h2>
   <div class="rngbox" id="rangebox"><div class="empty">加载中…</div></div>
@@ -258,6 +296,61 @@ function fmtPx(v){ return v==null ? "—" : Number(v).toLocaleString("en-US",{ma
 function load(){
   fetch("status.json?t="+Date.now()).then(function(r){ return r.json(); }).then(function(s){
     document.getElementById("updated").textContent = s.updated_et || "—";
+    // 窗口状态行（2026-12-18）：只显示时段/倒计时，尾盘桌独立不合并
+    var winEl = document.getElementById("winline");
+    if (winEl){
+      if (s.window && s.window.text){
+        winEl.textContent = "🕐 " + s.window.text;
+        winEl.style.display = "block";
+      } else { winEl.style.display = "none"; }
+    }
+    // FLOW PULSE 仪表（2026-12-18）：0–100 分 + 方向词 + 票数评级
+    var puEl = document.getElementById("pulse");
+    if (puEl){
+      var P = s.flow && s.flow.pulse;
+      if (P){
+        var pc = P.score >= 60 ? "#2fd48c" : (P.score <= 40 ? "#ff5c5c" : "#c8d4e6");
+        var lo = Math.min(50, P.score), hi = Math.max(50, P.score);
+        var bk = (P.buckets || []).map(function(b){
+          return b.slot + " 多" + fmtUSD(b.bull) + "/空" + fmtUSD(b.bear);
+        }).join(" · ");
+        puEl.innerHTML =
+          '<div class="pk">FLOW PULSE · 最近两个成熟 5 分钟桶（$50k+ 口径）· 截至 ' +
+            (P.as_of || "—") + ' · 阈值初始校准</div>' +
+          '<div class="prow"><span class="pscore" style="color:' + pc + '">' + P.score +
+            '</span><span class="pword" style="color:' + pc + '">' + P.word +
+            '</span><span class="pvotes">' + (P.votes || "—") + '</span></div>' +
+          '<div class="ptrack"><div class="pfill" style="left:' + lo + '%;width:' +
+            (hi - lo) + '%;background:' + pc + '"></div><div class="pmid"></div></div>' +
+          '<div class="pscale"><span>0 看空</span><span>50 中性</span><span>100 看多</span></div>' +
+          '<div class="pwhy">' + bk +
+            ((P.why && P.why.length) ? "｜" + P.why.join("＋") : "") + '</div>';
+        puEl.style.display = "block";
+      } else { puEl.style.display = "none"; }
+    }
+    // FEED 逐笔大单（2026-12-18）：最近 20 笔，无数据明写无
+    var ffEl = document.getElementById("flowfeed");
+    if (ffEl){
+      var rows = (s.flow && s.flow.feed) || null;
+      if (rows && rows.length){
+        ffEl.innerHTML = "";
+        rows.forEach(function(r){
+          var d = document.createElement("div"); d.className = "frow";
+          var dirTxt = r.dir === "bull" ? "看多" : (r.dir === "bear" ? "看空" : "中性");
+          var sideTxt = r.side === "ask" ? "主动买" : (r.side === "bid" ? "主动卖" : "mid");
+          var dc = r.dir === "bull" ? "#2fd48c" : (r.dir === "bear" ? "#ff5c5c" : "#8fa3bf");
+          d.innerHTML =
+            '<span class="ft">' + r.t + '</span>' +
+            '<span class="fk">' + fmtPx(r.strike) + (r.right || "") + '</span>' +
+            '<span class="fc">' + Number(r.contracts).toLocaleString("en-US") + ' 张</span>' +
+            '<span class="fp">' + fmtUSD(r.premium) + '</span>' +
+            '<span class="fd" style="color:' + dc + '">' + sideTxt + "·" + dirTxt + '</span>';
+          ffEl.appendChild(d);
+        });
+      } else {
+        ffEl.innerHTML = '<div class="empty">暂无大单成交（$50k+ · ≥50 张口径）</div>';
+      }
+    }
     var al = document.getElementById("alert");
     if (s.alert){ al.textContent = s.alert; al.style.display = "block"; }
     else { al.style.display = "none"; }
@@ -397,8 +490,13 @@ function load(){
           var rl = document.createElement("span"); rl.className = "rl";
           rl.textContent = (r.roles || []).join(" · ");
           var bar = document.createElement("span"); bar.className = "bar";
+          // 中心零轴发散条（2026-12-18）：正金向右 / 负紫向左，√ 强度
+          var zero = document.createElement("span"); zero.className = "zero";
+          bar.appendChild(zero);
           var fill = document.createElement("i");
-          fill.style.width = (lmax > 0 ? Math.sqrt(Math.abs(r.gex_m) / lmax) * 100 : 0).toFixed(1) + "%";
+          var bw = (lmax > 0 ? Math.sqrt(Math.abs(r.gex_m) / lmax) * 50 : 0);
+          fill.style.width = bw.toFixed(1) + "%";
+          fill.style.left = (r.gex_m >= 0 ? 50 : 50 - bw).toFixed(1) + "%";
           fill.style.background = r.gex_m >= 0 ? "#ffc400" : "#a855f7";
           bar.appendChild(fill);
           var gv = document.createElement("span"); gv.className = "gv";
