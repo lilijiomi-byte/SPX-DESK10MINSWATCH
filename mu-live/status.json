@@ -1,25 +1,25 @@
 {
- "updated_et": "2026-12-18 11:05 ET",
+ "updated_et": "2026-12-18 11:10 ET",
  "alert": null,
  "watch": null,
- "spot": 777.43,
- "total_gex_m": 50.3,
- "flip": 770.1,
- "call_wall": 780,
- "put_wall": 775,
+ "spot": 781.22,
+ "total_gex_m": 42.2,
+ "flip": 789.7,
+ "call_wall": 790,
+ "put_wall": 780,
  "king_strike": 780,
- "king_gex_m": 48.9,
+ "king_gex_m": 45.4,
  "regime": "正 Gamma",
  "targets": {
-  "up": 780,
+  "up": 790,
   "flat": 780,
-  "down": 775
+  "down": 780
  },
  "levels": [
   {
    "name": "昨日高·本周高·月高",
    "value": 877.0,
-   "dist": 99.6,
+   "dist": 95.8,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -30,7 +30,7 @@
   {
    "name": "盘前高",
    "value": 819.0,
-   "dist": 41.6,
+   "dist": 37.8,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -41,7 +41,7 @@
   {
    "name": "昨日低·前日高",
    "value": 811.67,
-   "dist": 34.2,
+   "dist": 30.4,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -51,8 +51,8 @@
   },
   {
    "name": "EMA250",
-   "value": 799.73,
-   "dist": 22.3,
+   "value": 799.59,
+   "dist": 18.4,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -65,7 +65,7 @@
   {
    "name": "盘前低",
    "value": 796.5,
-   "dist": 19.1,
+   "dist": 15.3,
    "side": "上方",
    "state": "crossed_down",
    "tier": "primary",
@@ -78,9 +78,9 @@
   {
    "name": "VWAP",
    "value": 780.77,
-   "dist": 3.3,
-   "side": "上方",
-   "state": "near",
+   "dist": -0.5,
+   "side": "下方",
+   "state": "at",
    "tier": "primary",
    "merged": false,
    "today_events": [
@@ -91,7 +91,7 @@
   {
    "name": "前周低·月低",
    "value": 653.88,
-   "dist": -123.6,
+   "dist": -127.3,
    "side": "下方",
    "state": "normal",
    "tier": "primary",
@@ -102,7 +102,7 @@
   {
    "name": "昨收",
    "value": 859.81,
-   "dist": 82.4,
+   "dist": 78.6,
    "side": "上方",
    "state": "normal",
    "tier": "secondary",
@@ -113,7 +113,7 @@
   {
    "name": "昨开",
    "value": 816.65,
-   "dist": 39.2,
+   "dist": 35.4,
    "side": "上方",
    "state": "normal",
    "tier": "secondary",
@@ -124,9 +124,9 @@
   {
    "name": "前日低·前周高",
    "value": 777.7,
-   "dist": 0.3,
-   "side": "上方",
-   "state": "at",
+   "dist": -3.5,
+   "side": "下方",
+   "state": "normal",
    "tier": "secondary",
    "merged": true,
    "today_events": [],
@@ -135,7 +135,7 @@
   {
    "name": "本周低",
    "value": 738.27,
-   "dist": -39.2,
+   "dist": -42.9,
    "side": "下方",
    "state": "normal",
    "tier": "secondary",
@@ -189,163 +189,157 @@
  "nodes": {
   "king": {
    "strike": 780,
-   "gex_m": 49,
+   "gex_m": 45,
    "delta_m": 18
   },
   "band_up": {
-   "lo": 780,
+   "lo": 785,
    "hi": 790,
-   "gex_m": 93,
-   "delta_m": 38
+   "gex_m": 44,
+   "delta_m": 20
   },
   "support": {
-   "strike": 775,
-   "gex_m": 16,
-   "delta_m": 10,
+   "strike": 780,
+   "gex_m": 45,
+   "delta_m": 18,
    "building": true,
    "overlap": [
-    "前周高"
+    "VWAP"
    ]
   },
   "neg_cluster": {
    "lo": 795,
    "hi": 800,
-   "gex_m": -32
+   "gex_m": -47
   }
  },
  "ladder": [
   {
+   "strike": 820,
+   "gex_m": -2.3,
+   "dist": 38.8,
+   "roles": []
+  },
+  {
    "strike": 815,
-   "gex_m": 3.6,
-   "dist": 37.6,
+   "gex_m": 4.7,
+   "dist": 33.8,
    "roles": []
   },
   {
    "strike": 810,
-   "gex_m": 2.7,
-   "dist": 32.6,
+   "gex_m": 3.2,
+   "dist": 28.8,
    "roles": []
   },
   {
    "strike": 805,
-   "gex_m": 8.8,
-   "dist": 27.6,
+   "gex_m": 9.9,
+   "dist": 23.8,
    "roles": []
   },
   {
    "strike": 800,
-   "gex_m": -27.1,
-   "dist": 22.6,
+   "gex_m": -40.8,
+   "dist": 18.8,
    "roles": [
     "⛽ 负曝光簇"
    ]
   },
   {
    "strike": 795,
-   "gex_m": -4.4,
-   "dist": 17.6,
+   "gex_m": -6.2,
+   "dist": 13.8,
    "roles": [
     "⛽ 负曝光簇"
    ]
   },
   {
    "strike": 790,
-   "gex_m": 34.9,
-   "dist": 12.6,
+   "gex_m": 35.8,
+   "dist": 8.8,
    "roles": [
-    "🧲 上方主带"
+    "🧲 上方主带",
+    "Call Wall",
+    "Flip 线"
    ]
   },
   {
    "strike": 785,
-   "gex_m": 9.7,
-   "dist": 7.6,
+   "gex_m": 8.1,
+   "dist": 3.8,
    "roles": [
     "🧲 上方主带"
    ]
   },
   {
    "strike": 780,
-   "gex_m": 48.9,
-   "dist": 2.6,
+   "gex_m": 45.4,
+   "dist": -1.2,
    "roles": [
     "👑 King",
-    "🧲 上方主带",
-    "Call Wall"
-   ]
-  },
-  {
-   "strike": 775,
-   "gex_m": 15.9,
-   "dist": -2.4,
-   "roles": [
     "🛡 下方承接",
     "Put Wall"
    ]
   },
   {
-   "strike": 770,
-   "gex_m": -22.9,
-   "dist": -7.4,
+   "strike": 775,
+   "gex_m": 12.6,
+   "dist": -6.2,
    "roles": [
-    "⚡ 负GEX",
-    "Flip 线"
+    "正节点"
    ]
   },
   {
-   "strike": 765,
-   "gex_m": 2.2,
-   "dist": -12.4,
-   "roles": []
-  },
-  {
-   "strike": 760,
-   "gex_m": 4.4,
-   "dist": -17.4,
-   "roles": []
-  },
-  {
-   "strike": 755,
-   "gex_m": -2.7,
-   "dist": -22.4,
-   "roles": []
-  },
-  {
-   "strike": 750,
-   "gex_m": -15.2,
-   "dist": -27.4,
+   "strike": 770,
+   "gex_m": -12.6,
+   "dist": -11.2,
    "roles": [
     "⚡ 负GEX"
    ]
   },
   {
-   "strike": 740,
-   "gex_m": -1.6,
-   "dist": -37.4,
+   "strike": 765,
+   "gex_m": 2.0,
+   "dist": -16.2,
    "roles": []
   },
   {
-   "strike": 737.5,
-   "gex_m": -3.0,
-   "dist": -39.9,
+   "strike": 760,
+   "gex_m": 2.7,
+   "dist": -21.2,
    "roles": []
+  },
+  {
+   "strike": 755,
+   "gex_m": -2.2,
+   "dist": -26.2,
+   "roles": []
+  },
+  {
+   "strike": 750,
+   "gex_m": -11.3,
+   "dist": -31.2,
+   "roles": [
+    "⚡ 负GEX"
+   ]
   }
  ],
- "ladder_max_m": 48.9,
+ "ladder_max_m": 45.4,
  "decision_line": {
-  "spot": 777.43,
+  "spot": 781.22,
   "king": 780,
-  "king_dist": 2.6,
-  "flip": 770.1,
-  "invalidation_text": "跌回 770.1 下方失效"
+  "king_dist": -1.2,
+  "flip": 789.7,
+  "invalidation_text": "站上 789.7 失效"
  },
  "range": {
   "brief": {
    "low": 739.1950073242188,
    "high": 856.4450073242188,
    "center": 797.82,
-   "pos_pct": 32.6,
-   "center_dist": -20.4,
+   "pos_pct": 35.8,
+   "center_dist": -16.6,
    "consumed_pct": 33.8
   },
   "official": null,
@@ -355,13 +349,29 @@
   }
  },
  "flow": {
-  "as_of": "11:10 ET",
+  "as_of": "11:14 ET",
   "bull": {
-   "premium": 0,
-   "count": 0,
-   "max_premium": 0,
-   "max_strike": null,
-   "top": []
+   "premium": 727595,
+   "count": 4,
+   "max_premium": 335000,
+   "max_strike": 770,
+   "top": [
+    [
+     770,
+     "P",
+     335000
+    ],
+    [
+     780,
+     "C",
+     157495
+    ],
+    [
+     770,
+     "C",
+     138600
+    ]
+   ]
   },
   "bear": {
    "premium": 188500,
@@ -381,7 +391,7 @@
     ]
    ]
   },
-  "level": "none"
+  "level": "big"
  },
  "surge": null,
  "delta": {
@@ -424,14 +434,66 @@
   "below_pos_d": 3,
   "neg_above_d": 4,
   "neg_below_d": 11,
-  "flip_dist": 6.0,
+  "flip_dist": -13.6,
   "read": "800 -10M 衰减（全场最大）；现价带 775–790 合计 +48M 垒厚；增厚最大 750 +22M、780 +18M；衰减最大 800 -10M、710 -5M；正 GEX 重心上移 11 点（771→782）；现价被正曝光包覆且在增厚，波动被对冲吸收。"
  },
  "frame_quality": {
-  "latest_complete_et": "11:05",
+  "latest_complete_et": "11:10",
   "degraded": false
  },
  "changes": [
+  {
+   "t": "11:10 ET",
+   "text": "图15 · 🌊 看多大簇：近10分钟主动成交 $727,595（4 笔，最大单笔 $335,000 @770）｜主腿 770P $335,000 · 780C $157,495 · 770C $138,600 → 仅显示，未改方向预判"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "图14 · 🌊 看多 flow 簇形成：近10min 主动 $727,595（4 笔）｜主腿 770P $335,000 · 780C $157,495 · 770C $138,600"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "🎯 现价 781.2 跌破 Flip 789.7"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "🎯 Gamma Flip 770.1→789.7（移动 +20 点）"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "⚡ 总 Gamma +50M→+42M（Δ-8M）"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "📍 800 30分钟累计 -25M（-16M→-41M）"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "📍 775 单帧 -3M（+16M→+13M）"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "📍 750 单帧 +4M（-15M→-11M）"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "📍 770 单帧 +10M（-23M→-13M）"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "📍 800 单帧 -14M（-27M→-41M）"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "🧲 最强正节点 780 GEX 49M→45M（-7%）"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "🧱 Put Wall 775→780 上移"
+  },
+  {
+   "t": "11:10 ET",
+   "text": "🧱 Call Wall 780→790 上移"
+  },
   {
    "t": "11:05 ET",
    "text": "⚡ 总 Gamma +43M→+50M（Δ+7M）"
@@ -880,8 +942,8 @@
  "max_pain": {
   "expiry": "2026-12-18",
   "value": 737.5,
-  "frame_spot": 778.28,
-  "dist": 40.8,
+  "frame_spot": 781.53,
+  "dist": 44.0,
   "oi_as_of": "2026-12-17T11:30:00.673Z"
  },
  "premarket": {
