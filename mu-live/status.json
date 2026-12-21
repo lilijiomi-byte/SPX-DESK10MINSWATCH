@@ -1,14 +1,14 @@
 {
- "updated_et": "2026-12-21 12:55 ET",
+ "updated_et": "2026-12-21 13:05 ET",
  "alert": null,
  "watch": null,
- "spot": 796.68,
- "total_gex_m": 109.4,
- "flip": 793.9,
+ "spot": 795.01,
+ "total_gex_m": 130.6,
+ "flip": 788.4,
  "call_wall": 800,
  "put_wall": 795,
  "king_strike": 800,
- "king_gex_m": 51.1,
+ "king_gex_m": 73.0,
  "regime": "正 Gamma",
  "targets": {
   "up": 800,
@@ -19,7 +19,7 @@
   {
    "name": "前日高·前周高·月高",
    "value": 877.0,
-   "dist": 80.3,
+   "dist": 82.0,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -30,7 +30,7 @@
   {
    "name": "盘前高",
    "value": 820.89,
-   "dist": 24.2,
+   "dist": 25.9,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -41,7 +41,7 @@
   {
    "name": "昨日高·前日低",
    "value": 812.74,
-   "dist": 16.1,
+   "dist": 17.7,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -52,9 +52,9 @@
   {
    "name": "盘前低·昨开·EMA250",
    "value": 798.5,
-   "dist": 1.8,
+   "dist": 3.5,
    "side": "上方",
-   "state": "at",
+   "state": "normal",
    "tier": "primary",
    "merged": true,
    "today_events": [],
@@ -62,10 +62,10 @@
   },
   {
    "name": "VWAP",
-   "value": 794.23,
-   "dist": -2.5,
+   "value": 794.24,
+   "dist": -0.8,
    "side": "下方",
-   "state": "crossed_up",
+   "state": "at",
    "tier": "primary",
    "merged": false,
    "today_events": [],
@@ -74,7 +74,7 @@
   {
    "name": "昨日低",
    "value": 764.38,
-   "dist": -32.3,
+   "dist": -30.6,
    "side": "下方",
    "state": "normal",
    "tier": "primary",
@@ -85,7 +85,7 @@
   {
    "name": "月低",
    "value": 653.88,
-   "dist": -142.8,
+   "dist": -141.1,
    "side": "下方",
    "state": "normal",
    "tier": "primary",
@@ -96,7 +96,7 @@
   {
    "name": "昨收",
    "value": 806.37,
-   "dist": 9.7,
+   "dist": 11.4,
    "side": "上方",
    "state": "normal",
    "tier": "secondary",
@@ -110,7 +110,7 @@
   {
    "name": "前周低",
    "value": 738.27,
-   "dist": -58.4,
+   "dist": -56.7,
    "side": "下方",
    "state": "normal",
    "tier": "secondary",
@@ -164,75 +164,69 @@
  "nodes": {
   "king": {
    "strike": 800,
-   "gex_m": 51,
-   "delta_m": 24
+   "gex_m": 73,
+   "delta_m": 48
   },
   "band_up": {
    "lo": 800,
    "hi": 810,
-   "gex_m": 95,
-   "delta_m": 25
+   "gex_m": 115,
+   "delta_m": 54
   },
   "support": {
-   "strike": 790,
+   "strike": 795,
    "gex_m": 23,
-   "delta_m": 8,
-   "building": true,
-   "overlap": []
+   "delta_m": -3,
+   "building": false,
+   "overlap": [
+    "VWAP"
+   ]
   },
   "neg_cluster": {
    "lo": 775,
    "hi": 785,
-   "gex_m": -32
+   "gex_m": -35
   }
  },
  "ladder": [
   {
-   "strike": 835,
-   "gex_m": 0.5,
-   "dist": 38.3,
-   "roles": []
-  },
-  {
    "strike": 830,
    "gex_m": -0.3,
-   "dist": 33.3,
+   "dist": 35.0,
    "roles": []
   },
   {
    "strike": 820,
-   "gex_m": 10.5,
-   "dist": 23.3,
-   "roles": [
-    "正节点"
-   ]
+   "gex_m": 8.8,
+   "dist": 25.0,
+   "roles": []
   },
   {
    "strike": 815,
-   "gex_m": -6.5,
-   "dist": 18.3,
+   "gex_m": -4.2,
+   "dist": 20.0,
    "roles": []
   },
   {
    "strike": 810,
    "gex_m": 10.8,
-   "dist": 13.3,
+   "dist": 15.0,
    "roles": [
     "🧲 上方主带"
    ]
   },
   {
    "strike": 805,
-   "gex_m": 32.7,
-   "dist": 8.3,
+   "gex_m": 31.0,
+   "dist": 10.0,
    "roles": [
     "🧲 上方主带"
    ]
   },
   {
    "strike": 800,
-   "gex_m": 51.1,
-   "dist": 3.3,
+   "gex_m": 73.0,
+   "dist": 5.0,
    "roles": [
     "👑 King",
     "🧲 上方主带",
@@ -241,41 +235,42 @@
   },
   {
    "strike": 795,
-   "gex_m": 19.3,
-   "dist": -1.7,
+   "gex_m": 23.2,
+   "dist": -0.0,
    "roles": [
-    "Put Wall",
-    "Flip 线"
+    "🛡 下方承接",
+    "Put Wall"
    ]
   },
   {
    "strike": 790,
-   "gex_m": 23.4,
-   "dist": -6.7,
+   "gex_m": 22.0,
+   "dist": -5.0,
    "roles": [
-    "🛡 下方承接"
+    "正节点",
+    "Flip 线"
    ]
   },
   {
    "strike": 785,
-   "gex_m": -19.1,
-   "dist": -11.7,
+   "gex_m": -20.5,
+   "dist": -10.0,
    "roles": [
     "⛽ 负曝光簇"
    ]
   },
   {
    "strike": 780,
-   "gex_m": -8.4,
-   "dist": -16.7,
+   "gex_m": -9.9,
+   "dist": -15.0,
    "roles": [
     "⛽ 负曝光簇"
    ]
   },
   {
    "strike": 775,
-   "gex_m": -4.8,
-   "dist": -21.7,
+   "gex_m": -4.7,
+   "dist": -20.0,
    "roles": [
     "⛽ 负曝光簇"
    ]
@@ -283,37 +278,37 @@
   {
    "strike": 770,
    "gex_m": -1.6,
-   "dist": -26.7,
+   "dist": -25.0,
    "roles": []
   },
   {
    "strike": 765,
-   "gex_m": 1.2,
-   "dist": -31.7,
+   "gex_m": 1.9,
+   "dist": -30.0,
    "roles": []
   },
   {
    "strike": 760,
    "gex_m": 0.6,
-   "dist": -36.7,
+   "dist": -35.0,
    "roles": []
   }
  ],
- "ladder_max_m": 51.1,
+ "ladder_max_m": 73.0,
  "decision_line": {
-  "spot": 796.68,
+  "spot": 795.01,
   "king": 800,
-  "king_dist": 3.3,
-  "flip": 793.9,
-  "invalidation_text": "跌回 793.9 下方失效"
+  "king_dist": 5.0,
+  "flip": 788.4,
+  "invalidation_text": "跌回 788.4 下方失效"
  },
  "range": {
   "brief": {
    "low": 775.1799926757812,
    "high": 831.9299926757812,
    "center": 803.55,
-   "pos_pct": 37.9,
-   "center_dist": -6.9,
+   "pos_pct": 34.9,
+   "center_dist": -8.5,
    "consumed_pct": 44.7
   },
   "official": null,
@@ -359,53 +354,69 @@
  },
  "surge": null,
  "delta": {
-  "slice": "12:00–12:30",
-  "total_m": 21,
+  "slice": "12:30–13:00",
+  "total_m": 56,
   "top_gain": [
    [
     800,
-    24
+    48
    ],
    [
     790,
-    8
+    9
    ],
    [
-    815,
-    3
+    805,
+    7
    ]
   ],
   "top_lose": [
    [
-    785,
-    -9
+    780,
+    -6
    ],
    [
     820,
-    -5
+    -3
    ],
    [
-    775,
-    -1
+    795,
+    -3
    ]
   ],
-  "com_now": 802.1,
-  "com_prev": 805.6,
-  "com_shift": -3.5,
-  "above_pos_m": 73,
-  "above_pos_d": 17,
-  "below_pos_m": 44,
-  "below_pos_d": 10,
-  "neg_above_d": 4,
-  "neg_below_d": -11,
-  "flip_dist": 1.8,
-  "read": "785 -9M 衰减（全场最大）；现价带 790–800 合计 +32M 垒厚；增厚最大 800 +24M、790 +8M；衰减最大 785 -9M、820 -5M；现价上下两边正曝光都在垒；正 GEX 重心基本不动（802）；现价被正曝光包覆且在增厚，波动被对冲吸收。"
+  "com_now": 800.3,
+  "com_prev": 802.1,
+  "com_shift": -1.8,
+  "above_pos_m": 123,
+  "above_pos_d": 50,
+  "below_pos_m": 51,
+  "below_pos_d": 7,
+  "neg_above_d": 2,
+  "neg_below_d": -3,
+  "flip_dist": 6.7,
+  "read": "800 +48M 新垒；增厚最大 800 +48M、790 +9M；衰减最大 780 -6M、820 -3M；现价上下两边正曝光都在垒；正 GEX 重心基本不动（800）；现价被正曝光包覆且在增厚，波动被对冲吸收。"
  },
  "frame_quality": {
-  "latest_complete_et": "12:55",
+  "latest_complete_et": "13:05",
   "degraded": false
  },
  "changes": [
+  {
+   "t": "13:05 ET",
+   "text": "⚡ 总 Gamma +109M→+131M（Δ+21M）"
+  },
+  {
+   "t": "13:05 ET",
+   "text": "📍 795 单帧 +4M（+19M→+23M）"
+  },
+  {
+   "t": "13:05 ET",
+   "text": "🧲 最强正节点 800 GEX 51M→73M（+43%）"
+  },
+  {
+   "t": "13:05 ET",
+   "text": "🧲 King@800 GEX +51M→+73M（+43%）"
+  },
   {
    "t": "12:55 ET",
    "text": "📍 790 单帧 +5M（+18M→+23M）"
@@ -1206,8 +1217,8 @@
  "max_pain": {
   "expiry": "2026-12-21",
   "value": 780,
-  "frame_spot": 796.1,
-  "dist": 16.1,
+  "frame_spot": 795.4,
+  "dist": 15.4,
   "oi_as_of": "2026-12-21T11:30:00.544Z"
  },
  "premarket": {
