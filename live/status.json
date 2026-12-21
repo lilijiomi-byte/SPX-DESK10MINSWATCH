@@ -445,10 +445,10 @@
   },
   {
    "name": "VWAP",
-   "value": 7349.22,
-   "dist": -0.7,
+   "value": 7339.83,
+   "dist": -10.0,
    "side": "下方",
-   "state": "at",
+   "state": "crossed_up",
    "tier": "primary",
    "merged": false,
    "today_events": [],
@@ -600,7 +600,9 @@
    "gex_m": 9412,
    "delta_m": -2001,
    "building": false,
-   "overlap": []
+   "overlap": [
+    "VWAP"
+   ]
   },
   "neg_cluster": {
    "lo": 7345,
@@ -646,9 +648,7 @@
    "roles": [
     "⛽ 负曝光簇",
     "Call Wall",
-    "🤝 共振铁壁",
-    "Put Wall",
-    "🤝 共振铁壁"
+    "Put Wall"
    ]
   },
   {
@@ -719,11 +719,11 @@
   "king_gex_m": 9412.1,
   "call_wall": 7350,
   "put_wall": 7350,
-  "call": true,
-  "put": true,
-  "fresh": true,
-  "note": "🤝 共振铁壁：大黄 7340 ≈ Call Wall 7350（差 0.1%） / Put Wall 7350（差 0.1%）",
-  "age_min": 10.7
+  "call": false,
+  "put": false,
+  "fresh": false,
+  "note": "dealer 快照过期、共振未判（dealer 快照 102 分钟前、已过期）",
+  "age_min": 102.3
  },
  "open_zg": {
   "ds": "2026-12-21",
@@ -993,15 +993,6 @@
     "premium": 76500,
     "side": "ask",
     "dir": "bear"
-   },
-   {
-    "t": "15:42:10",
-    "strike": 7360,
-    "right": "P",
-    "contracts": 52,
-    "premium": 72840,
-    "side": "bid",
-    "dir": "bull"
    }
   ]
  },
