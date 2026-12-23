@@ -52,7 +52,8 @@
 <h1 style="margin:0 0 4px">SPX 日内报告</h1>
 <p class="data-note">历史数据库：每日收盘后追加当日报告，历史日期永久保留。</p>
 <nav class="day-tabs" role="tablist" aria-label="日期">
-<a class="day-tab" role="tab" data-target="day-1222" aria-selected="true" href="#day-1222">12/22 周二 <span class="tab-solar">冬至</span> <span class="tab-move down">45.18</span></a>
+<a class="day-tab" role="tab" data-target="day-1223" aria-selected="true" href="#day-1223">12/23 周三 <span class="tab-move up">78.49</span></a>
+<a class="day-tab" role="tab" data-target="day-1222" aria-selected="false" href="#day-1222">12/22 周二 <span class="tab-solar">冬至</span> <span class="tab-move down">45.18</span></a>
 <a class="day-tab" role="tab" data-target="day-1221" aria-selected="false" href="#day-1221">12/21 周一 <span class="tab-move up">50.05</span></a>
 <a class="day-tab" role="tab" data-target="day-1218" aria-selected="false" href="#day-1218">12/18 周五 <span class="tab-event">OPEX</span> <span class="tab-move up">136.07</span></a>
 <a class="day-tab" role="tab" data-target="day-1217" aria-selected="false" href="#day-1217">12/17 周四 <span class="tab-move up">142.57</span></a>
@@ -161,10 +162,244 @@
 <a class="day-tab" role="tab" data-target="day-0723" aria-selected="false" href="#day-0723">7/23 周四 <span class="tab-move down">74.50</span></a>
 <a class="day-tab" role="tab" data-target="day-0722" aria-selected="false" href="#day-0722">7/22 周三 <span class="tab-solar">大暑</span> <span class="tab-move up">38.25</span></a>
 </nav>
-<button class="tabs-toggle" type="button">展开全部 108 个日期 ▾</button>
-<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=108;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
+<button class="tabs-toggle" type="button">展开全部 109 个日期 ▾</button>
+<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=109;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
 <script>(function(){var tabs=document.querySelectorAll('.day-tab');if(!tabs.length)return;function show(id){document.querySelectorAll('.day-panel').forEach(function(p){p.hidden=(p.id!==id);});tabs.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('data-target')===id?'true':'false');});var nav=document.querySelector('.day-tabs'),btn=document.querySelector('.tabs-toggle');if(nav)nav.classList.add('collapsed');if(btn)btn.innerHTML='展开全部 '+tabs.length+' 个日期 \u25be';var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'instant',block:'start'});}tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();show(t.getAttribute('data-target'));history.replaceState(null,'','#'+t.getAttribute('data-target'));});});var h=location.hash.slice(1);if(h&&document.getElementById(h))show(h);})();</script>
-<article class="day-panel" id="day-1222" role="tabpanel">
+<article class="day-panel" id="day-1223" role="tabpanel">
+<header class="mast"><div>
+<h1>SPX 日内报告</h1>
+<p class="date">2026年12月23日 · 周三 · 日内报告</p>
+</div><div class="tape">
+<strong>7,378.14 <span class="up">+0.39%</span></strong>
+<span>开 7,316.93 · 高 7,380.31 · 低 7,301.82</span>
+</div></header>
+<aside class="event">
+<div class="event-tag quiet">非事件日</div>
+<div>
+<h2>非事件日</h2>
+</div></aside>
+<section aria-label="K线与heatmap">
+<div class="section-head"><h2>5 分钟 K 线 × 0DTE heatmap</h2><div class="source">
+<p>0DTE，夜航社 78 档 5 分钟快照；白点为每档现货位置</p>
+</div></div>
+<figure class="chart-shell"><img src="charts/spx_2026-12-23.png" alt="SPX 2026-12-23 5分钟K线与0DTE dealer-GEX heatmap" loading="lazy"></figure>
+<div class="gex-intro">
+<h3>heatmap解读（0DTE，夜航社 78 档 5 分钟快照）</h3>
+<ul>
+<li>金色带在 7380(+0M)</li>
+<li>紫色带在 7375(-0M)</li>
+<li>白点轨迹: 开 7316.93→高 7380.31→低 7301.82→收 7378.14（0.39%）；收盘在 call wall 7350 上方，put wall 7315 上方</li>
+<li>尾盘节点变化: 前三节点迁移 [7350, 7360, 7370]→[7375, 7380]；7375 减弱 -100%（239M→-0M）；7380 增厚 +100%（-259M→0M）</li>
+</ul>
+</div>
+<div class="top5-wrap"><h3>全天最大节点 TOP5</h3><div class="top5">
+<article class="node purple">
+<span class="node-rank">① · 15:45</span>
+<strong>7370</strong>
+<span class="metric">-40307.2M</span>
+</article>
+<article class="node purple">
+<span class="node-rank">② · 15:50</span>
+<strong>7375</strong>
+<span class="metric">-21667.9M</span>
+</article>
+<article class="node purple">
+<span class="node-rank">③ · 15:35</span>
+<strong>7365</strong>
+<span class="metric">-12013.9M</span>
+</article>
+<article class="node purple">
+<span class="node-rank">④ · 15:40</span>
+<strong>7360</strong>
+<span class="metric">-8928.0M</span>
+</article>
+<article class="node">
+<span class="node-rank">⑤ · 14:45</span>
+<strong>7350</strong>
+<span class="metric">+4378.0M</span>
+</article>
+</div></div>
+<div class="method"><p>亮度口径：p99 截断；红框 = 全天该 strike 最大 |GEX| 时刻。</p></div>
+<div class="flow-summary">
+<h3>资金流（0DTE SPXW，全天155笔；premium≥$10万｜size≥50｜0DTE｜side=B/M/A）</h3>
+<div class="flow-table-wrap"><table class="flow-table">
+<thead><tr><th>时间</th><th>Strike</th><th>C/P</th><th>DTE</th><th>Fill</th><th>Bid/Ask</th><th>Side</th><th>Size</th><th>Prem</th><th>Vol</th><th>OI</th></tr></thead><tbody>
+<tr class="tr-call"><td>09:31:26</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$11.10</td><td>11.00 / 11.10</td><td><span class="side-pill">ASK</span></td><td>114</td><td><b>$0.127M</b></td><td>477</td><td>1644</td></tr>
+<tr class="tr-put"><td>09:31:30</td><td><b>7300.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$15.10</td><td>15.00 / 15.20</td><td><span class="side-pill">MID</span></td><td>119</td><td><b>$0.180M</b></td><td>962</td><td>2602</td></tr>
+<tr class="tr-put"><td>09:34:29</td><td><b>7310.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$12.99</td><td>12.90 / 13.00</td><td><span class="side-pill">BID</span></td><td>108</td><td><b>$0.140M</b></td><td>1246</td><td>1113</td></tr>
+<tr class="tr-call"><td>09:36:15</td><td><b>7290.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$34.70</td><td>34.70 / 34.90</td><td><span class="side-pill">BID</span></td><td>138</td><td><b>$0.479M</b></td><td>227</td><td>367</td></tr>
+<tr class="tr-call"><td>09:36:15</td><td><b>7290.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$34.70</td><td>34.70 / 34.80</td><td><span class="side-pill">BID</span></td><td>62</td><td><b>$0.215M</b></td><td>262</td><td>367</td></tr>
+<tr class="tr-call"><td>09:40:03</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$15.30</td><td>15.30 / 15.50</td><td><span class="side-pill">BID</span></td><td>84</td><td><b>$0.129M</b></td><td>4039</td><td>1644</td></tr>
+<tr class="tr-call"><td>09:40:22</td><td><b>7345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$7.25</td><td>7.20 / 7.30</td><td><span class="side-pill">ASK</span></td><td>408</td><td><b>$0.296M</b></td><td>3560</td><td>1045</td></tr>
+<tr class="tr-call"><td>09:42:08</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$29.80</td><td>29.80 / 30.10</td><td><span class="side-pill">BID</span></td><td>50</td><td><b>$0.149M</b></td><td>5376</td><td>1644</td></tr>
+<tr class="tr-call"><td>09:42:58</td><td><b>7350.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$10.50</td><td>10.50 / 10.70</td><td><span class="side-pill">BID</span></td><td>324</td><td><b>$0.340M</b></td><td>11333</td><td>2636</td></tr>
+<tr class="tr-call"><td>09:43:01</td><td><b>7290.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$52.00</td><td>52.00 / 52.50</td><td><span class="side-pill">BID</span></td><td>179</td><td><b>$0.931M</b></td><td>576</td><td>367</td></tr>
+<tr class="tr-call"><td>09:43:23</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$25.70</td><td>25.60 / 25.70</td><td><span class="side-pill">ASK</span></td><td>50</td><td><b>$0.129M</b></td><td>5594</td><td>1644</td></tr>
+<tr class="tr-call"><td>09:44:08</td><td><b>7350.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$12.50</td><td>12.40 / 12.60</td><td><span class="side-pill">MID</span></td><td>300</td><td><b>$0.375M</b></td><td>12619</td><td>2636</td></tr>
+<tr class="tr-call"><td>09:44:17</td><td><b>7300.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$48.00</td><td>47.90 / 48.00</td><td><span class="side-pill">ASK</span></td><td>50</td><td><b>$0.240M</b></td><td>1560</td><td>2324</td></tr>
+<tr class="tr-call"><td>09:44:20</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$18.20</td><td>18.20 / 18.30</td><td><span class="side-pill">BID</span></td><td>103</td><td><b>$0.187M</b></td><td>5902</td><td>1486</td></tr>
+<tr class="tr-call"><td>09:44:51</td><td><b>7345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$16.85</td><td>16.60 / 16.80</td><td><span class="side-pill">ASK</span></td><td>98</td><td><b>$0.165M</b></td><td>6755</td><td>1045</td></tr>
+<tr class="tr-call"><td>09:44:52</td><td><b>7350.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$14.73</td><td>14.40 / 14.80</td><td><span class="side-pill">ASK</span></td><td>92</td><td><b>$0.136M</b></td><td>13656</td><td>2636</td></tr>
+<tr class="tr-call"><td>09:45:19</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$21.00</td><td>21.00 / 21.10</td><td><span class="side-pill">BID</span></td><td>50</td><td><b>$0.105M</b></td><td>4710</td><td>817</td></tr>
+<tr class="tr-call"><td>09:45:43</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.30</td><td>17.30 / 17.50</td><td><span class="side-pill">BID</span></td><td>75</td><td><b>$0.130M</b></td><td>7044</td><td>1486</td></tr>
+<tr class="tr-put"><td>09:45:59</td><td><b>7340.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$17.60</td><td>17.50 / 17.90</td><td><span class="side-pill">BID</span></td><td>61</td><td><b>$0.107M</b></td><td>1651</td><td>167</td></tr>
+<tr class="tr-put"><td>09:46:23</td><td><b>7340.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$16.60</td><td>16.60 / 16.70</td><td><span class="side-pill">BID</span></td><td>87</td><td><b>$0.144M</b></td><td>2128</td><td>167</td></tr>
+<tr class="tr-call"><td>09:47:51</td><td><b>7355.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$9.90</td><td>9.90 / 10.00</td><td><span class="side-pill">BID</span></td><td>150</td><td><b>$0.148M</b></td><td>7412</td><td>1245</td></tr>
+<tr class="tr-put"><td>09:48:30</td><td><b>7345.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$14.80</td><td>14.80 / 14.90</td><td><span class="side-pill">BID</span></td><td>75</td><td><b>$0.111M</b></td><td>1347</td><td>204</td></tr>
+<tr class="tr-put"><td>09:52:39</td><td><b>7345.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$18.00</td><td>17.90 / 18.00</td><td><span class="side-pill">ASK</span></td><td>110</td><td><b>$0.198M</b></td><td>2257</td><td>204</td></tr>
+<tr class="tr-call"><td>09:56:19</td><td><b>7315.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$27.90</td><td>27.90 / 28.00</td><td><span class="side-pill">BID</span></td><td>50</td><td><b>$0.140M</b></td><td>3673</td><td>665</td></tr>
+<tr class="tr-call"><td>09:59:00</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$23.90</td><td>23.80 / 23.90</td><td><span class="side-pill">ASK</span></td><td>51</td><td><b>$0.122M</b></td><td>4978</td><td>1133</td></tr>
+<tr class="tr-call"><td>09:59:02</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$14.80</td><td>14.70 / 14.90</td><td><span class="side-pill">ASK</span></td><td>83</td><td><b>$0.123M</b></td><td>12410</td><td>1486</td></tr>
+<tr class="tr-call"><td>10:00:28</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$37.50</td><td>37.40 / 37.50</td><td><span class="side-pill">ASK</span></td><td>191</td><td><b>$0.716M</b></td><td>2513</td><td>1551</td></tr>
+<tr class="tr-call"><td>10:04:30</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$15.90</td><td>15.80 / 15.90</td><td><span class="side-pill">ASK</span></td><td>100</td><td><b>$0.159M</b></td><td>9052</td><td>817</td></tr>
+<tr class="tr-call"><td>10:12:02</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$14.10</td><td>14.00 / 14.10</td><td><span class="side-pill">ASK</span></td><td>76</td><td><b>$0.107M</b></td><td>11723</td><td>817</td></tr>
+<tr class="tr-call"><td>10:12:11</td><td><b>7300.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$40.00</td><td>40.00 / 40.10</td><td><span class="side-pill">BID</span></td><td>50</td><td><b>$0.200M</b></td><td>2215</td><td>2324</td></tr>
+<tr class="tr-call"><td>10:13:07</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$13.00</td><td>13.00 / 13.10</td><td><span class="side-pill">BID</span></td><td>102</td><td><b>$0.133M</b></td><td>12158</td><td>817</td></tr>
+<tr class="tr-call"><td>10:15:45</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$9.80</td><td>9.70 / 9.80</td><td><span class="side-pill">ASK</span></td><td>110</td><td><b>$0.108M</b></td><td>13070</td><td>817</td></tr>
+<tr class="tr-put"><td>10:15:59</td><td><b>7330.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$12.80</td><td>12.70 / 12.80</td><td><span class="side-pill">BID</span></td><td>202</td><td><b>$0.259M</b></td><td>10873</td><td>255</td></tr>
+<tr class="tr-put"><td>10:16:46</td><td><b>7300.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$4.50</td><td>4.40 / 4.50</td><td><span class="side-pill">ASK</span></td><td>228</td><td><b>$0.103M</b></td><td>21287</td><td>2602</td></tr>
+<tr class="tr-put"><td>10:17:22</td><td><b>7330.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$13.00</td><td>12.80 / 13.00</td><td><span class="side-pill">ASK</span></td><td>127</td><td><b>$0.165M</b></td><td>12059</td><td>255</td></tr>
+<tr class="tr-put"><td>10:17:31</td><td><b>7330.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$14.00</td><td>13.90 / 14.00</td><td><span class="side-pill">ASK</span></td><td>103</td><td><b>$0.144M</b></td><td>12341</td><td>255</td></tr>
+<tr class="tr-call"><td>10:17:35</td><td><b>7350.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$3.80</td><td>3.70 / 3.80</td><td><span class="side-pill">ASK</span></td><td>308</td><td><b>$0.117M</b></td><td>31888</td><td>2636</td></tr>
+<tr class="tr-put"><td>10:18:51</td><td><b>7320.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$10.70</td><td>10.70 / 10.80</td><td><span class="side-pill">BID</span></td><td>104</td><td><b>$0.111M</b></td><td>13825</td><td>426</td></tr>
+<tr class="tr-put"><td>10:19:09</td><td><b>7315.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$10.12</td><td>10.10 / 10.20</td><td><span class="side-pill">ASK</span></td><td>112</td><td><b>$0.113M</b></td><td>12216</td><td>828</td></tr>
+<tr class="tr-call"><td>10:19:17</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$19.09</td><td>19.20 / 19.40</td><td><span class="side-pill">BID</span></td><td>170</td><td><b>$0.325M</b></td><td>4167</td><td>1551</td></tr>
+<tr class="tr-put"><td>10:19:23</td><td><b>7320.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$13.00</td><td>12.90 / 13.00</td><td><span class="side-pill">ASK</span></td><td>81</td><td><b>$0.105M</b></td><td>14596</td><td>426</td></tr>
+<tr class="tr-call"><td>10:19:29</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.79</td><td>17.80 / 18.00</td><td><span class="side-pill">BID</span></td><td>155</td><td><b>$0.276M</b></td><td>4495</td><td>1551</td></tr>
+<tr class="tr-call"><td>10:19:54</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.61</td><td>17.50 / 17.70</td><td><span class="side-pill">ASK</span></td><td>69</td><td><b>$0.121M</b></td><td>4722</td><td>1551</td></tr>
+<tr class="tr-put"><td>10:19:59</td><td><b>7340.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$26.63</td><td>26.50 / 26.80</td><td><span class="side-pill">BID</span></td><td>56</td><td><b>$0.149M</b></td><td>11508</td><td>167</td></tr>
+<tr class="tr-put"><td>10:20:52</td><td><b>7310.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$12.00</td><td>11.90 / 12.00</td><td><span class="side-pill">ASK</span></td><td>215</td><td><b>$0.258M</b></td><td>16271</td><td>1113</td></tr>
+<tr class="tr-put"><td>10:21:32</td><td><b>7345.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$30.40</td><td>30.40 / 30.50</td><td><span class="side-pill">BID</span></td><td>72</td><td><b>$0.219M</b></td><td>6260</td><td>204</td></tr>
+<tr class="tr-call"><td>10:21:48</td><td><b>7315.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$14.70</td><td>14.50 / 14.70</td><td><span class="side-pill">ASK</span></td><td>75</td><td><b>$0.110M</b></td><td>5535</td><td>665</td></tr>
+<tr class="tr-put"><td>10:21:54</td><td><b>7320.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$13.66</td><td>13.50 / 13.70</td><td><span class="side-pill">ASK</span></td><td>97</td><td><b>$0.133M</b></td><td>16420</td><td>426</td></tr>
+<tr class="tr-put"><td>10:24:56</td><td><b>7355.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$39.50</td><td>39.40 / 39.50</td><td><span class="side-pill">ASK</span></td><td>75</td><td><b>$0.296M</b></td><td>1371</td><td>101</td></tr>
+<tr class="tr-call"><td>10:25:10</td><td><b>7315.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$16.00</td><td>15.90 / 16.00</td><td><span class="side-pill">ASK</span></td><td>83</td><td><b>$0.133M</b></td><td>6368</td><td>665</td></tr>
+<tr class="tr-call"><td>10:25:30</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$11.00</td><td>10.80 / 11.00</td><td><span class="side-pill">BID</span></td><td>104</td><td><b>$0.114M</b></td><td>13404</td><td>1644</td></tr>
+<tr class="tr-call"><td>10:25:52</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$12.00</td><td>11.90 / 12.00</td><td><span class="side-pill">ASK</span></td><td>92</td><td><b>$0.110M</b></td><td>13643</td><td>1644</td></tr>
+<tr class="tr-put"><td>10:36:50</td><td><b>7345.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$26.60</td><td>26.60 / 26.70</td><td><span class="side-pill">BID</span></td><td>196</td><td><b>$0.521M</b></td><td>6855</td><td>204</td></tr>
+<tr class="tr-call"><td>10:37:02</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$7.10</td><td>7.10 / 7.20</td><td><span class="side-pill">BID</span></td><td>164</td><td><b>$0.116M</b></td><td>22234</td><td>1279</td></tr>
+<tr class="tr-put"><td>10:37:47</td><td><b>7315.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$7.70</td><td>7.60 / 7.70</td><td><span class="side-pill">ASK</span></td><td>155</td><td><b>$0.119M</b></td><td>19676</td><td>828</td></tr>
+<tr class="tr-put"><td>10:40:58</td><td><b>7320.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$9.50</td><td>9.50 / 9.70</td><td><span class="side-pill">MID</span></td><td>133</td><td><b>$0.126M</b></td><td>25344</td><td>426</td></tr>
+<tr class="tr-call"><td>10:41:32</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$11.10</td><td>11.00 / 11.10</td><td><span class="side-pill">ASK</span></td><td>109</td><td><b>$0.121M</b></td><td>20305</td><td>1133</td></tr>
+<tr class="tr-put"><td>10:45:57</td><td><b>7345.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$19.42</td><td>19.20 / 19.60</td><td><span class="side-pill">BID</span></td><td>104</td><td><b>$0.202M</b></td><td>7322</td><td>204</td></tr>
+<tr class="tr-put"><td>10:45:57</td><td><b>7345.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$18.95</td><td>19.00 / 19.30</td><td><span class="side-pill">BID</span></td><td>81</td><td><b>$0.153M</b></td><td>7351</td><td>204</td></tr>
+<tr class="tr-call"><td>10:52:01</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$12.50</td><td>12.40 / 12.50</td><td><span class="side-pill">ASK</span></td><td>156</td><td><b>$0.195M</b></td><td>24535</td><td>1133</td></tr>
+<tr class="tr-call"><td>10:54:11</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$10.05</td><td>10.00 / 10.20</td><td><span class="side-pill">BID</span></td><td>120</td><td><b>$0.121M</b></td><td>25362</td><td>1133</td></tr>
+<tr class="tr-call"><td>10:55:25</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$6.90</td><td>6.90 / 7.00</td><td><span class="side-pill">BID</span></td><td>450</td><td><b>$0.310M</b></td><td>32182</td><td>1279</td></tr>
+<tr class="tr-put"><td>10:56:36</td><td><b>7350.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$29.50</td><td>29.50 / 29.60</td><td><span class="side-pill">BID</span></td><td>199</td><td><b>$0.587M</b></td><td>5194</td><td>396</td></tr>
+<tr class="tr-call"><td>10:57:10</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$6.20</td><td>6.10 / 6.20</td><td><span class="side-pill">ASK</span></td><td>450</td><td><b>$0.279M</b></td><td>33529</td><td>1279</td></tr>
+<tr class="tr-put"><td>10:57:18</td><td><b>7300.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$3.50</td><td>3.40 / 3.50</td><td><span class="side-pill">ASK</span></td><td>341</td><td><b>$0.119M</b></td><td>43133</td><td>2602</td></tr>
+<tr class="tr-put"><td>10:57:34</td><td><b>7350.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$30.00</td><td>29.60 / 29.90</td><td><span class="side-pill">ASK</span></td><td>201</td><td><b>$0.603M</b></td><td>5424</td><td>396</td></tr>
+<tr class="tr-call"><td>10:57:46</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$11.44</td><td>11.40 / 11.50</td><td><span class="side-pill">ASK</span></td><td>88</td><td><b>$0.101M</b></td><td>21787</td><td>1644</td></tr>
+<tr class="tr-call"><td>11:06:12</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$10.30</td><td>10.20 / 10.40</td><td><span class="side-pill">MID</span></td><td>173</td><td><b>$0.178M</b></td><td>31202</td><td>1133</td></tr>
+<tr class="tr-call"><td>11:07:35</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$8.70</td><td>8.60 / 8.70</td><td><span class="side-pill">ASK</span></td><td>190</td><td><b>$0.165M</b></td><td>32569</td><td>1133</td></tr>
+<tr class="tr-call"><td>11:12:09</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.10</td><td>17.10 / 17.20</td><td><span class="side-pill">BID</span></td><td>133</td><td><b>$0.227M</b></td><td>8714</td><td>1551</td></tr>
+<tr class="tr-call"><td>11:12:59</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$8.90</td><td>8.70 / 8.90</td><td><span class="side-pill">MID</span></td><td>125</td><td><b>$0.111M</b></td><td>34762</td><td>1133</td></tr>
+<tr class="tr-put"><td>11:13:45</td><td><b>7320.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$6.73</td><td>6.70 / 6.80</td><td><span class="side-pill">ASK</span></td><td>159</td><td><b>$0.107M</b></td><td>39706</td><td>426</td></tr>
+<tr class="tr-call"><td>11:16:33</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.00</td><td>5.00 / 5.10</td><td><span class="side-pill">BID</span></td><td>300</td><td><b>$0.150M</b></td><td>40915</td><td>1279</td></tr>
+<tr class="tr-put"><td>11:20:01</td><td><b>7320.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$6.44</td><td>6.40 / 6.70</td><td><span class="side-pill">BID</span></td><td>244</td><td><b>$0.157M</b></td><td>42616</td><td>426</td></tr>
+<tr class="tr-call"><td>11:21:23</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$20.00</td><td>19.90 / 20.00</td><td><span class="side-pill">ASK</span></td><td>83</td><td><b>$0.166M</b></td><td>9309</td><td>1551</td></tr>
+<tr class="tr-call"><td>11:21:23</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$20.00</td><td>19.90 / 20.10</td><td><span class="side-pill">MID</span></td><td>53</td><td><b>$0.106M</b></td><td>9396</td><td>1551</td></tr>
+<tr class="tr-call"><td>11:22:52</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$20.70</td><td>20.70 / 20.80</td><td><span class="side-pill">BID</span></td><td>99</td><td><b>$0.205M</b></td><td>9562</td><td>1551</td></tr>
+<tr class="tr-call"><td>11:22:52</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$20.70</td><td>20.70 / 20.90</td><td><span class="side-pill">MID</span></td><td>104</td><td><b>$0.215M</b></td><td>9675</td><td>1551</td></tr>
+<tr class="tr-call"><td>11:26:40</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$10.00</td><td>9.90 / 10.00</td><td><span class="side-pill">ASK</span></td><td>100</td><td><b>$0.100M</b></td><td>40221</td><td>1133</td></tr>
+<tr class="tr-call"><td>11:31:20</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$21.50</td><td>21.20 / 21.50</td><td><span class="side-pill">ASK</span></td><td>201</td><td><b>$0.432M</b></td><td>10215</td><td>1551</td></tr>
+<tr class="tr-call"><td>11:32:41</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$8.50</td><td>8.40 / 8.50</td><td><span class="side-pill">ASK</span></td><td>183</td><td><b>$0.156M</b></td><td>50339</td><td>1279</td></tr>
+<tr class="tr-call"><td>11:33:42</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$14.78</td><td>14.50 / 14.80</td><td><span class="side-pill">ASK</span></td><td>70</td><td><b>$0.103M</b></td><td>30683</td><td>1644</td></tr>
+<tr class="tr-call"><td>11:34:01</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$8.40</td><td>8.30 / 8.40</td><td><span class="side-pill">ASK</span></td><td>500</td><td><b>$0.420M</b></td><td>51742</td><td>1279</td></tr>
+<tr class="tr-call"><td>11:34:05</td><td><b>7295.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$36.20</td><td>36.20 / 36.60</td><td><span class="side-pill">BID</span></td><td>100</td><td><b>$0.362M</b></td><td>1369</td><td>635</td></tr>
+<tr class="tr-call"><td>11:40:12</td><td><b>7295.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$37.00</td><td>36.80 / 37.00</td><td><span class="side-pill">ASK</span></td><td>92</td><td><b>$0.340M</b></td><td>1488</td><td>635</td></tr>
+<tr class="tr-call"><td>11:51:08</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$7.80</td><td>7.70 / 7.80</td><td><span class="side-pill">ASK</span></td><td>160</td><td><b>$0.125M</b></td><td>46507</td><td>1133</td></tr>
+<tr class="tr-call"><td>11:51:57</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$9.90</td><td>9.90 / 10.00</td><td><span class="side-pill">ASK</span></td><td>183</td><td><b>$0.181M</b></td><td>47048</td><td>1133</td></tr>
+<tr class="tr-call"><td>11:52:22</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.08</td><td>5.00 / 5.10</td><td><span class="side-pill">BID</span></td><td>228</td><td><b>$0.116M</b></td><td>48763</td><td>817</td></tr>
+<tr class="tr-call"><td>11:59:59</td><td><b>7295.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$36.50</td><td>36.40 / 36.50</td><td><span class="side-pill">ASK</span></td><td>102</td><td><b>$0.372M</b></td><td>1890</td><td>635</td></tr>
+<tr class="tr-call"><td>12:00:00</td><td><b>7300.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$32.00</td><td>31.90 / 32.00</td><td><span class="side-pill">ASK</span></td><td>51</td><td><b>$0.163M</b></td><td>5606</td><td>2324</td></tr>
+<tr class="tr-call"><td>12:01:16</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$6.40</td><td>6.30 / 6.40</td><td><span class="side-pill">ASK</span></td><td>202</td><td><b>$0.129M</b></td><td>52062</td><td>817</td></tr>
+<tr class="tr-call"><td>12:01:58</td><td><b>7295.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$39.90</td><td>39.40 / 39.90</td><td><span class="side-pill">ASK</span></td><td>200</td><td><b>$0.798M</b></td><td>2097</td><td>635</td></tr>
+<tr class="tr-call"><td>12:02:40</td><td><b>7320.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.10</td><td>17.20 / 17.40</td><td><span class="side-pill">ASK</span></td><td>83</td><td><b>$0.142M</b></td><td>33948</td><td>1644</td></tr>
+<tr class="tr-call"><td>12:02:47</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$10.85</td><td>10.60 / 10.90</td><td><span class="side-pill">ASK</span></td><td>102</td><td><b>$0.111M</b></td><td>67555</td><td>1279</td></tr>
+<tr class="tr-call"><td>12:02:53</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$7.78</td><td>7.70 / 7.80</td><td><span class="side-pill">ASK</span></td><td>135</td><td><b>$0.105M</b></td><td>54669</td><td>817</td></tr>
+<tr class="tr-call"><td>12:03:40</td><td><b>7295.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$40.83</td><td>40.70 / 41.30</td><td><span class="side-pill">BID</span></td><td>83</td><td><b>$0.339M</b></td><td>2261</td><td>635</td></tr>
+<tr class="tr-call"><td>12:03:40</td><td><b>7295.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$40.62</td><td>40.70 / 41.10</td><td><span class="side-pill">BID</span></td><td>60</td><td><b>$0.244M</b></td><td>2325</td><td>635</td></tr>
+<tr class="tr-call"><td>12:07:40</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$24.70</td><td>24.70 / 24.80</td><td><span class="side-pill">BID</span></td><td>56</td><td><b>$0.138M</b></td><td>11320</td><td>1551</td></tr>
+<tr class="tr-call"><td>12:07:40</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$24.70</td><td>24.70 / 24.80</td><td><span class="side-pill">BID</span></td><td>135</td><td><b>$0.333M</b></td><td>11457</td><td>1551</td></tr>
+<tr class="tr-call"><td>12:11:16</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$25.50</td><td>25.30 / 25.70</td><td><span class="side-pill">ASK</span></td><td>194</td><td><b>$0.495M</b></td><td>11725</td><td>1551</td></tr>
+<tr class="tr-call"><td>12:11:53</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$13.30</td><td>13.20 / 13.30</td><td><span class="side-pill">ASK</span></td><td>119</td><td><b>$0.158M</b></td><td>51183</td><td>1133</td></tr>
+<tr class="tr-call"><td>12:12:59</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$28.00</td><td>28.00 / 28.10</td><td><span class="side-pill">BID</span></td><td>186</td><td><b>$0.521M</b></td><td>11829</td><td>1551</td></tr>
+<tr class="tr-call"><td>12:17:02</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$9.50</td><td>9.50 / 9.60</td><td><span class="side-pill">BID</span></td><td>122</td><td><b>$0.116M</b></td><td>74099</td><td>1279</td></tr>
+<tr class="tr-call"><td>12:19:08</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$25.10</td><td>24.80 / 25.10</td><td><span class="side-pill">BID</span></td><td>201</td><td><b>$0.504M</b></td><td>12323</td><td>1551</td></tr>
+<tr class="tr-call"><td>12:23:14</td><td><b>7325.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$13.40</td><td>13.30 / 13.40</td><td><span class="side-pill">ASK</span></td><td>80</td><td><b>$0.107M</b></td><td>52294</td><td>1133</td></tr>
+<tr class="tr-call"><td>12:23:17</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$27.00</td><td>26.90 / 27.00</td><td><span class="side-pill">ASK</span></td><td>96</td><td><b>$0.259M</b></td><td>12517</td><td>1551</td></tr>
+<tr class="tr-call"><td>12:23:17</td><td><b>7310.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$27.00</td><td>26.90 / 27.00</td><td><span class="side-pill">ASK</span></td><td>298</td><td><b>$0.805M</b></td><td>12618</td><td>1551</td></tr>
+<tr class="tr-call"><td>12:24:24</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.50</td><td>5.50 / 5.60</td><td><span class="side-pill">ASK</span></td><td>549</td><td><b>$0.302M</b></td><td>78563</td><td>1486</td></tr>
+<tr class="tr-call"><td>12:24:34</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$6.00</td><td>5.90 / 6.00</td><td><span class="side-pill">ASK</span></td><td>413</td><td><b>$0.248M</b></td><td>79158</td><td>1486</td></tr>
+<tr class="tr-call"><td>12:32:48</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$11.30</td><td>11.30 / 11.50</td><td><span class="side-pill">BID</span></td><td>500</td><td><b>$0.565M</b></td><td>79797</td><td>1279</td></tr>
+<tr class="tr-call"><td>12:43:18</td><td><b>7345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$7.60</td><td>7.50 / 7.60</td><td><span class="side-pill">ASK</span></td><td>160</td><td><b>$0.122M</b></td><td>71215</td><td>1045</td></tr>
+<tr class="tr-call"><td>12:43:32</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$15.91</td><td>15.90 / 16.10</td><td><span class="side-pill">BID</span></td><td>87</td><td><b>$0.138M</b></td><td>76204</td><td>817</td></tr>
+<tr class="tr-call"><td>12:50:53</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$16.22</td><td>16.30 / 16.60</td><td><span class="side-pill">BID</span></td><td>79</td><td><b>$0.128M</b></td><td>77936</td><td>817</td></tr>
+<tr class="tr-call"><td>12:57:12</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$9.90</td><td>9.90 / 10.00</td><td><span class="side-pill">BID</span></td><td>116</td><td><b>$0.115M</b></td><td>101244</td><td>1486</td></tr>
+<tr class="tr-call"><td>13:01:23</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$18.50</td><td>18.30 / 18.50</td><td><span class="side-pill">ASK</span></td><td>61</td><td><b>$0.113M</b></td><td>83972</td><td>1279</td></tr>
+<tr class="tr-call"><td>13:01:33</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$18.50</td><td>18.40 / 18.50</td><td><span class="side-pill">ASK</span></td><td>117</td><td><b>$0.216M</b></td><td>84114</td><td>1279</td></tr>
+<tr class="tr-call"><td>13:03:30</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$9.80</td><td>9.80 / 10.00</td><td><span class="side-pill">BID</span></td><td>106</td><td><b>$0.104M</b></td><td>102935</td><td>1486</td></tr>
+<tr class="tr-call"><td>13:15:44</td><td><b>7345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$11.21</td><td>11.30 / 11.40</td><td><span class="side-pill">BID</span></td><td>162</td><td><b>$0.182M</b></td><td>86709</td><td>1045</td></tr>
+<tr class="tr-call"><td>13:15:44</td><td><b>7345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$11.30</td><td>11.30 / 11.50</td><td><span class="side-pill">BID</span></td><td>129</td><td><b>$0.146M</b></td><td>86849</td><td>1045</td></tr>
+<tr class="tr-call"><td>13:17:26</td><td><b>7330.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$22.00</td><td>21.90 / 22.10</td><td><span class="side-pill">MID</span></td><td>50</td><td><b>$0.110M</b></td><td>84906</td><td>1279</td></tr>
+<tr class="tr-call"><td>13:18:00</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$12.03</td><td>12.00 / 12.10</td><td><span class="side-pill">ASK</span></td><td>116</td><td><b>$0.140M</b></td><td>106404</td><td>1486</td></tr>
+<tr class="tr-put"><td>13:19:39</td><td><b>7375.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$25.60</td><td>25.60 / 25.80</td><td><span class="side-pill">BID</span></td><td>100</td><td><b>$0.256M</b></td><td>876</td><td>153</td></tr>
+<tr class="tr-call"><td>13:21:27</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$14.10</td><td>14.00 / 14.10</td><td><span class="side-pill">ASK</span></td><td>121</td><td><b>$0.171M</b></td><td>106894</td><td>1486</td></tr>
+<tr class="tr-call"><td>13:23:19</td><td><b>7360.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$3.00</td><td>2.95 / 3.00</td><td><span class="side-pill">ASK</span></td><td>450</td><td><b>$0.135M</b></td><td>78130</td><td>1469</td></tr>
+<tr class="tr-call"><td>13:23:30</td><td><b>7345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$10.80</td><td>10.70 / 10.80</td><td><span class="side-pill">BID</span></td><td>103</td><td><b>$0.111M</b></td><td>89081</td><td>1045</td></tr>
+<tr class="tr-put"><td>13:25:44</td><td><b>7375.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$22.30</td><td>22.20 / 22.40</td><td><span class="side-pill">MID</span></td><td>67</td><td><b>$0.149M</b></td><td>1021</td><td>153</td></tr>
+<tr class="tr-call"><td>13:29:55</td><td><b>7350.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$9.99</td><td>9.90 / 10.00</td><td><span class="side-pill">ASK</span></td><td>148</td><td><b>$0.148M</b></td><td>152523</td><td>2636</td></tr>
+<tr class="tr-call"><td>13:30:45</td><td><b>7345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$12.61</td><td>12.70 / 12.90</td><td><span class="side-pill">BID</span></td><td>90</td><td><b>$0.113M</b></td><td>90736</td><td>1045</td></tr>
+<tr class="tr-call"><td>13:32:09</td><td><b>7345.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$13.71</td><td>13.40 / 13.70</td><td><span class="side-pill">ASK</span></td><td>98</td><td><b>$0.134M</b></td><td>91153</td><td>1045</td></tr>
+<tr class="tr-call"><td>13:43:52</td><td><b>7370.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$2.67</td><td>2.65 / 2.70</td><td><span class="side-pill">ASK</span></td><td>778</td><td><b>$0.208M</b></td><td>63868</td><td>1336</td></tr>
+<tr class="tr-call"><td>13:48:39</td><td><b>7355.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$10.00</td><td>9.90 / 10.00</td><td><span class="side-pill">BID</span></td><td>130</td><td><b>$0.130M</b></td><td>96618</td><td>1245</td></tr>
+<tr class="tr-call"><td>13:55:14</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$21.00</td><td>21.00 / 21.30</td><td><span class="side-pill">BID</span></td><td>50</td><td><b>$0.105M</b></td><td>109916</td><td>1486</td></tr>
+<tr class="tr-call"><td>13:56:33</td><td><b>7360.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$6.22</td><td>6.20 / 6.30</td><td><span class="side-pill">ASK</span></td><td>184</td><td><b>$0.115M</b></td><td>113033</td><td>1469</td></tr>
+<tr class="tr-call"><td>14:07:41</td><td><b>7350.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$11.60</td><td>11.50 / 11.60</td><td><span class="side-pill">ASK</span></td><td>178</td><td><b>$0.206M</b></td><td>164333</td><td>2636</td></tr>
+<tr class="tr-call"><td>14:16:37</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$22.00</td><td>22.00 / 22.20</td><td><span class="side-pill">BID</span></td><td>50</td><td><b>$0.110M</b></td><td>82515</td><td>817</td></tr>
+<tr class="tr-put"><td>14:17:31</td><td><b>7375.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$19.56</td><td>19.50 / 19.70</td><td><span class="side-pill">ASK</span></td><td>71</td><td><b>$0.139M</b></td><td>3105</td><td>153</td></tr>
+<tr class="tr-put"><td>14:17:32</td><td><b>7375.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$19.70</td><td>19.60 / 19.70</td><td><span class="side-pill">ASK</span></td><td>162</td><td><b>$0.319M</b></td><td>3267</td><td>153</td></tr>
+<tr class="tr-call"><td>14:27:11</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$23.30</td><td>23.20 / 23.40</td><td><span class="side-pill">MID</span></td><td>56</td><td><b>$0.130M</b></td><td>82740</td><td>817</td></tr>
+<tr class="tr-call"><td>14:33:42</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$24.30</td><td>24.20 / 24.30</td><td><span class="side-pill">ASK</span></td><td>51</td><td><b>$0.124M</b></td><td>83034</td><td>817</td></tr>
+<tr class="tr-call"><td>14:36:22</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$20.00</td><td>20.00 / 20.20</td><td><span class="side-pill">BID</span></td><td>50</td><td><b>$0.100M</b></td><td>111971</td><td>1486</td></tr>
+<tr class="tr-call"><td>14:40:53</td><td><b>7360.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$4.50</td><td>4.50 / 4.60</td><td><span class="side-pill">ASK</span></td><td>241</td><td><b>$0.109M</b></td><td>149581</td><td>1469</td></tr>
+<tr class="tr-call"><td>14:48:19</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$24.90</td><td>24.90 / 25.00</td><td><span class="side-pill">BID</span></td><td>51</td><td><b>$0.127M</b></td><td>83244</td><td>817</td></tr>
+<tr class="tr-call"><td>14:49:14</td><td><b>7335.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$23.00</td><td>23.00 / 23.40</td><td><span class="side-pill">BID</span></td><td>50</td><td><b>$0.115M</b></td><td>83317</td><td>817</td></tr>
+<tr class="tr-put"><td>15:01:58</td><td><b>7365.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$6.00</td><td>6.00 / 6.20</td><td><span class="side-pill">BID</span></td><td>200</td><td><b>$0.120M</b></td><td>14302</td><td>82</td></tr>
+<tr class="tr-put"><td>15:02:19</td><td><b>7365.0</b></td><td><b style="color:#c83c43">PUT</b></td><td>0</td><td>$6.10</td><td>6.00 / 6.10</td><td><span class="side-pill">ASK</span></td><td>200</td><td><b>$0.122M</b></td><td>14689</td><td>82</td></tr>
+<tr class="tr-call"><td>15:03:01</td><td><b>7340.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$21.30</td><td>21.20 / 21.30</td><td><span class="side-pill">ASK</span></td><td>150</td><td><b>$0.320M</b></td><td>112853</td><td>1486</td></tr>
+<tr class="tr-call"><td>15:12:15</td><td><b>7365.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$2.75</td><td>2.70 / 2.75</td><td><span class="side-pill">ASK</span></td><td>418</td><td><b>$0.115M</b></td><td>142298</td><td>1643</td></tr>
+<tr class="tr-call"><td>15:12:38</td><td><b>7360.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.16</td><td>5.00 / 5.20</td><td><span class="side-pill">BID</span></td><td>219</td><td><b>$0.113M</b></td><td>171939</td><td>1469</td></tr>
+<tr class="tr-call"><td>15:13:50</td><td><b>7355.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$9.80</td><td>9.70 / 9.80</td><td><span class="side-pill">ASK</span></td><td>116</td><td><b>$0.114M</b></td><td>118814</td><td>1245</td></tr>
+<tr class="tr-call"><td>15:45:06</td><td><b>7365.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$4.77</td><td>4.80 / 5.00</td><td><span class="side-pill">BID</span></td><td>406</td><td><b>$0.194M</b></td><td>195175</td><td>1643</td></tr>
+<tr class="tr-call"><td>15:47:45</td><td><b>7365.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.00</td><td>4.90 / 5.20</td><td><span class="side-pill">ASK</span></td><td>256</td><td><b>$0.128M</b></td><td>202624</td><td>1643</td></tr>
+<tr class="tr-call"><td>15:52:01</td><td><b>7370.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$2.73</td><td>2.65 / 2.80</td><td><span class="side-pill">BID</span></td><td>440</td><td><b>$0.120M</b></td><td>176665</td><td>1336</td></tr>
+<tr class="tr-call"><td>15:53:38</td><td><b>7370.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.00</td><td>4.90 / 5.10</td><td><span class="side-pill">ASK</span></td><td>263</td><td><b>$0.132M</b></td><td>182641</td><td>1336</td></tr>
+<tr class="tr-call"><td>15:54:40</td><td><b>7370.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$5.29</td><td>4.80 / 5.60</td><td><span class="side-pill">ASK</span></td><td>210</td><td><b>$0.111M</b></td><td>185257</td><td>1336</td></tr>
+<tr class="tr-call"><td>15:57:13</td><td><b>7360.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$17.00</td><td>16.80 / 17.00</td><td><span class="side-pill">ASK</span></td><td>67</td><td><b>$0.114M</b></td><td>198969</td><td>1469</td></tr>
+</tbody></table></div>
+<div class="footnote">筛选：09:30–16:00 ET ｜ premium ≥ $10万 ｜ size ≥ 50 ｜ 0DTE ｜ SPXW ｜ 单腿 ｜ side=B/M/A ｜ kind=order ｜ YHS /v1/flow/trades。ask=主动买（call买看多/put买看空），bid=主动卖（call卖看空/put卖看多）。mid 单独列示，不计入主动买卖。</div>
+<p class="verdict">主动资金0.127（中性）：主动买入 $12.89M，主动卖出 $9.99M，mid $2.48M（不计入主动买卖）。</p>
+</div>
+</section>
+<section aria-label="分析总结">
+<div class="section-head">
+<h2>分析总结</h2>
+<p>价格行为 × 0DTE GEX 结构复盘</p>
+</div>
+<div class="summary-list">
+<article class="summary-item"><p>①开盘 7316.93，相对 call wall 7350 位置：墙下；put wall 7315。</p></article>
+<article class="summary-item"><p>②白点轨迹: 开 7316.93→高 7380.31→低 7301.82→收 7378.14（0.39%）；收盘在 call wall 7350 上方，put wall 7315 上方</p></article>
+<article class="summary-item"><p>③尾盘节点变化: 前三节点迁移 [7350, 7360, 7370]→[7375, 7380]；7375 减弱 -100%（239M→-0M）；7380 增厚 +100%（-259M→0M）</p></article>
+<article class="summary-item"><p>④flow 印证：中性（bull 12.89M / bear 9.99M）；最大簇 7310C 5.31M（ATM，spot≈7330.3；ask 2.71M / bid 2.39M / mid 0.22M）。</p></article>
+<article class="summary-item"><p>⑤收盘 7378.14（0.39%），VWAP 7344.81，EMA250 7307.98；非事件日</p></article>
+</div></section>
+<p class="data-note">heatmap 亮度=平方根连续渐变（p99 裁剪）；K线=Yahoo ^GSPC 5分钟＋ES成交量动态basis换算VWAP；heatmap=夜航社 dealer-GEX 5分钟快照。</p>
+<p class="data-note">收盘后的静态快照；页面不在打开时更新行情。</p>
+</article>
+<article class="day-panel" hidden id="day-1222" role="tabpanel">
 <header class="mast"><div>
 <h1>SPX 日内报告</h1>
 <p class="date">2026年12月22日 · 周二 · 日内报告</p>
