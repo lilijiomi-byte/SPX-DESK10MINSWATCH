@@ -28,13 +28,13 @@
    },
    {
     "slot": "09:35",
-    "bull": 268010,
-    "bear": 117660
+    "bull": 492730,
+    "bear": 330850
    }
   ],
-  "bull_total": 593900,
-  "bear_total": 650790,
-  "net": -56890
+  "bull_total": 818620,
+  "bear_total": 863980,
+  "net": -45360
  },
  "data_status": {
   "frames": 1,
@@ -55,13 +55,24 @@
    "flip_role": null
   },
   {
-   "name": "亚洲高·VWAP",
+   "name": "VWAP",
+   "value": 7405.56,
+   "dist": 0.2,
+   "side": "上方",
+   "state": "at",
+   "tier": "primary",
+   "merged": false,
+   "today_events": [],
+   "flip_role": null
+  },
+  {
+   "name": "亚洲高",
    "value": 7403.15,
    "dist": -2.2,
    "side": "下方",
    "state": "normal",
    "tier": "primary",
-   "merged": true,
+   "merged": false,
    "today_events": [],
    "flip_role": null
   },
@@ -395,7 +406,7 @@
   "put": true,
   "fresh": true,
   "note": "🤝 共振铁壁：大黄 7380 ≈ Call Wall 7400（差 0.3%） / Put Wall 7390（差 0.1%）",
-  "age_min": 7.3
+  "age_min": 8.1
  },
  "open_zg": {
   "ds": "2026-12-24",
@@ -412,7 +423,7 @@
    "center": 7422.5,
    "pos_pct": 23.7,
    "center_dist": -17.1,
-   "consumed_pct": 24.4
+   "consumed_pct": 27.7
   },
   "official": {
    "low": 7318,
@@ -420,29 +431,29 @@
    "center": 7378.0,
    "pos_pct": 72.8,
    "center_dist": 27.4,
-   "consumed_pct": 13.2
+   "consumed_pct": 15.0
   },
   "realized": {
-   "high": 7409.71,
+   "high": 7411.87,
    "low": 7393.87
   }
  },
  "window": {
   "cur": "早盘",
-  "text": "早盘 · 窗口外 · 下一窗口 尾盘窗口 15:30 ET（还有 5小时53分）"
+  "text": "早盘 · 窗口外 · 下一窗口 尾盘窗口 15:30 ET（还有 5小时52分）"
  },
  "flow": {
   "as_of": "09:37 ET",
   "bull": {
-   "premium": 593900,
-   "count": 7,
+   "premium": 818620,
+   "count": 10,
    "max_premium": 117300,
    "max_strike": 7430,
    "top": [
     [
      7400,
      "C",
-     241650
+     346570
     ],
     [
      7430,
@@ -457,8 +468,8 @@
    ]
   },
   "bear": {
-   "premium": 650790,
-   "count": 8,
+   "premium": 863980,
+   "count": 10,
    "max_premium": 187500,
    "max_strike": 7360,
    "top": [
@@ -473,19 +484,19 @@
      187500
     ],
     [
-     7405,
+     7390,
      "C",
-     109970
+     139440
     ]
    ]
   },
   "level": "mid",
   "signed5m": {
-   "bull_prem": 431240,
-   "bear_prem": 294830,
-   "bull_n": 5,
-   "bear_n": 4,
-   "call_prem": 608770,
+   "bull_prem": 655960,
+   "bear_prem": 449020,
+   "bull_n": 8,
+   "bear_n": 5,
+   "call_prem": 1219980,
    "put_prem": 117300
   },
   "pulse": {
@@ -506,6 +517,60 @@
    "as_of": "09:37 ET"
   },
   "feed": [
+   {
+    "t": "09:37:59",
+    "strike": 7390,
+    "right": "C",
+    "contracts": 56,
+    "premium": 139440,
+    "side": "bid",
+    "dir": "bear"
+   },
+   {
+    "t": "09:37:57",
+    "strike": 7420,
+    "right": "C",
+    "contracts": 125,
+    "premium": 73750,
+    "side": "bid",
+    "dir": "bear"
+   },
+   {
+    "t": "09:37:47",
+    "strike": 7410,
+    "right": "C",
+    "contracts": 69,
+    "premium": 69000,
+    "side": "ask",
+    "dir": "bull"
+   },
+   {
+    "t": "09:37:47",
+    "strike": 7425,
+    "right": "C",
+    "contracts": 127,
+    "premium": 50800,
+    "side": "ask",
+    "dir": "bull"
+   },
+   {
+    "t": "09:37:40",
+    "strike": 7390,
+    "right": "C",
+    "contracts": 101,
+    "premium": 232300,
+    "side": null,
+    "dir": null
+   },
+   {
+    "t": "09:37:23",
+    "strike": 7400,
+    "right": "C",
+    "contracts": 72,
+    "premium": 104920,
+    "side": "ask",
+    "dir": "bull"
+   },
    {
     "t": "09:37:12",
     "strike": 7400,
@@ -631,15 +696,6 @@
     "premium": 54490,
     "side": "ask",
     "dir": "bear"
-   },
-   {
-    "t": "09:30:31",
-    "strike": 7360,
-    "right": "C",
-    "contracts": 50,
-    "premium": 187500,
-    "side": "bid",
-    "dir": "bear"
    }
   ]
  },
@@ -650,6 +706,10 @@
   "degraded": false
  },
  "changes": [
+  {
+   "t": "09:30 ET",
+   "text": "图2 · 🌊 看多 flow 簇形成：近10min 主动 $818,620（10 笔）｜主腿 7400C $346,570 · 7430P $117,300 · 7395C $103,660"
+  },
   {
    "t": "09:30 ET",
    "text": "图1 · 🌊 看空 flow 簇形成：近10min 主动 $650,790（8 笔）｜主腿 7400C $238,830 · 7360C $187,500 · 7405C $109,970"
