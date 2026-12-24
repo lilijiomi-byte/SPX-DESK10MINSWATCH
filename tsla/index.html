@@ -51,7 +51,8 @@
 <h1 style="margin:0 0 4px">TSLA 日内报告</h1>
 <p class="data-note">历史数据库：每日收盘后追加当日报告，历史日期永久保留。</p>
 <nav class="day-tabs" role="tablist" aria-label="日期">
-<a class="day-tab" role="tab" data-target="day-1223" aria-selected="true" href="#day-1223">12/23 周三 <span class="tab-move up">9.79</span></a>
+<a class="day-tab" role="tab" data-target="day-1224" aria-selected="true" href="#day-1224">12/24 周四 <span class="tab-move down">6.50</span></a>
+<a class="day-tab" role="tab" data-target="day-1223" aria-selected="false" href="#day-1223">12/23 周三 <span class="tab-move up">9.79</span></a>
 <a class="day-tab" role="tab" data-target="day-1222" aria-selected="false" href="#day-1222">12/22 周二 <span class="tab-solar">冬至</span> <span class="tab-move up">10.45</span></a>
 <a class="day-tab" role="tab" data-target="day-1221" aria-selected="false" href="#day-1221">12/21 周一 <span class="tab-move down">14.89</span></a>
 <a class="day-tab" role="tab" data-target="day-1218" aria-selected="false" href="#day-1218">12/18 周五 <span class="tab-event">OPEX</span> <span class="tab-move up">19.23</span></a>
@@ -152,10 +153,94 @@
 <a class="day-tab" role="tab" data-target="day-0804" aria-selected="false" href="#day-0804">8/4 周二 <span class="tab-move up">7.34</span></a>
 <a class="day-tab" role="tab" data-target="day-0803" aria-selected="false" href="#day-0803">8/3 周一 <span class="tab-move up">9.50</span></a>
 </nav>
-<button class="tabs-toggle" type="button">展开全部 100 个日期 ▾</button>
-<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=100;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
+<button class="tabs-toggle" type="button">展开全部 101 个日期 ▾</button>
+<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=101;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
 <script>(function(){var tabs=document.querySelectorAll('.day-tab');if(!tabs.length)return;function show(id){document.querySelectorAll('.day-panel').forEach(function(p){p.hidden=(p.id!==id);});tabs.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('data-target')===id?'true':'false');});var nav=document.querySelector('.day-tabs'),btn=document.querySelector('.tabs-toggle');if(nav)nav.classList.add('collapsed');if(btn)btn.innerHTML='展开全部 '+tabs.length+' 个日期 \u25be';var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'instant',block:'start'});}tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();show(t.getAttribute('data-target'));history.replaceState(null,'','#'+t.getAttribute('data-target'));});});var h=location.hash.slice(1);if(h&&document.getElementById(h))show(h);})();</script>
-<article class="day-panel" id="day-1223" role="tabpanel">
+<article class="day-panel" id="day-1224" role="tabpanel">
+<header class="mast"><div>
+<h1>TSLA 日内报告</h1>
+<p class="date">2026年12月24日 · 周四 · 日内报告</p>
+</div><div class="tape">
+<strong>393.52 <span class="down">-1.44%</span></strong>
+<span>开 399.25 · 高 399.50 · 低 393.00</span>
+</div></header>
+<aside class="event">
+<div class="event-tag quiet">非事件日</div>
+<div>
+<h2>非事件日</h2>
+</div></aside>
+<section aria-label="K线与heatmap">
+<div class="section-head"><h2>5 分钟 K 线 × 0DTE heatmap</h2><div class="source">
+<p>0DTE，夜航社 42 档 5 分钟快照；白点为每档现货位置</p>
+</div></div>
+<figure class="chart-shell"><img src="charts/tsla_2026-12-24.png" alt="TSLA 2026-12-24 5分钟K线与0DTE dealer-GEX heatmap" loading="lazy"></figure>
+<div class="gex-intro">
+<h3>heatmap解读（0DTE，夜航社 42 档 5 分钟快照）</h3>
+<p>0DTE全天42档5分钟快照（09:30–12:55 ET）。开盘 399.25，收 393.52（-1.44%），盘前高/低 399.48/395.08。</p>
+<ul>
+<li>早盘(09:30) 现价 395.72：上方强节点 397.5(+33.8M), 400(+53.7M)；下方强节点 395(+94.2M)；负gamma带 390(-20.2M)。</li>
+<li>节点强度大变化（首→末）：392.5 +19.2M→+270.0M（+1309%）；395 +94.2M→+39.3M（-58%）；397.5 +33.8M→-9.5M（-128%）；400 +53.7M→+10.4M（-81%）；402.5 -7.2M→+0.0M（+100%）；385 +0.9M→-1.8M（-314%）。</li>
+<li>尾盘(12:55) 现价 393.37：强正节点 392.5(+270.0M)；负gamma带 390(-19.9M)。</li>
+<li>大单流（premium≥200k/size≥50/DTE≤1，共1笔）：call主动买 0.00M / 主动卖 0.29M；put主动买 0.00M / 主动卖 0.00M。call买=看多、put买=看空/对冲、put卖=看多/收保费。</li>
+</ul>
+</div>
+<div class="top5-wrap"><h3>全天最大节点 TOP5</h3><div class="top5">
+<article class="node">
+<span class="node-rank">① · 12:50</span>
+<strong>395</strong>
+<span class="metric">+604.4M</span>
+<p class="node-analysis">一、395（正 gamma 墙/地板，峰值 +604.4M）：全天变化——从 +94.2M 到 +604.4M（约6倍）；影响时段——12:50 ET 达到峰值，当时现货约 394.23；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。</p>
+</article>
+<article class="node">
+<span class="node-rank">② · 12:55</span>
+<strong>392.5</strong>
+<span class="metric">+270.0M</span>
+<p class="node-analysis">二、392.5（正 gamma 墙/地板，峰值 +270.0M）：全天变化——从 +19.2M 到 +270.0M（约14倍）；影响时段——12:55 ET 达到峰值，当时现货约 393.37；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。</p>
+</article>
+<article class="node">
+<span class="node-rank">③ · 11:20</span>
+<strong>397.5</strong>
+<span class="metric">+159.9M</span>
+<p class="node-analysis">三、397.5（正 gamma 墙/地板，峰值 +159.9M）：全天变化——从 +33.8M 到 +159.9M（约5倍）；影响时段——11:20 ET 达到峰值，当时现货约 395.03；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。</p>
+</article>
+<article class="node">
+<span class="node-rank">④ · 10:10</span>
+<strong>400</strong>
+<span class="metric">+64.7M</span>
+<p class="node-analysis">四、400（正 gamma 墙/地板，峰值 +64.7M）：全天变化——从 +53.7M 到 +64.7M（约1倍）；影响时段——10:10 ET 达到峰值，当时现货约 395.71；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。</p>
+</article>
+<article class="node purple">
+<span class="node-rank">⑤ · 10:55</span>
+<strong>390</strong>
+<span class="metric">-43.3M</span>
+<p class="node-analysis">五、390（负 gamma 加速带，峰值 -43.3M）：全天变化——从 -20.2M 到 -43.3M（约43,274,841倍）；影响时段——10:55 ET 达到峰值，当时现货约 393.56；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。</p>
+</article>
+</div></div>
+<div class="method"><p>亮度口径：p99 截断 430.9M；红框 = 全天该 strike 最大 |GEX| 时刻。</p></div>
+<div class="flow-summary">
+<h3>资金流（0DTE，全天1笔；premium≥$20万｜size≥50｜DTE≤1｜side=B/M/A）</h3>
+<div class="flow-table-wrap"><table class="flow-table">
+<thead><tr><th>时间</th><th>Strike</th><th>C/P</th><th>DTE</th><th>Fill</th><th>Bid/Ask</th><th>Side</th><th>Size</th><th>Prem</th><th>Vol</th><th>OI</th></tr></thead><tbody>
+<tr class="tr-call"><td>09:38:37</td><td><b>360.0</b></td><td><b style="color:#158353">CALL</b></td><td>0</td><td>$34.62</td><td>34.60 / 35.00</td><td><span class="side-pill">BID</span></td><td>85</td><td><b>$0.294M</b></td><td>88</td><td>1624</td></tr>
+</tbody></table></div>
+<div class="footnote">筛选：09:30–16:00 ET ｜ premium ≥ $20万 ｜ size ≥ 50 ｜ DTE≤1 ｜ TSLA ｜ 单腿 ｜ side=B/M/A ｜ kind=order ｜ YHS /v1/flow/trades。ask=主动买（call买看多/put买看空），bid=主动卖（call卖看空/put卖看多）。mid 单独列示，不计入主动买卖。</div>
+<p class="verdict">全天1笔：call ask $0.00M / call bid $0.29M，put ask $0.00M / put bid $0.00M，mid $0.00M（不计入主动买卖）；主动资金偏空。 主动卖前列：09:38 call bid 360ITM $0.29M×85。</p>
+</div>
+</section>
+<section aria-label="分析总结">
+<div class="section-head">
+<h2>分析总结</h2>
+</div>
+<div class="summary-list">
+<article class="summary-item"><p>① ；全天 399.50–393.00，收 393.52（-1.44%）。</p></article>
+<article class="summary-item"><p>② 白点轨迹：开 399.25 → 高 399.50 → 低 393.00 → 收 393.52。</p></article>
+<article class="summary-item"><p>③ 早盘(09:30) 现价 395.72：上方强节点 397.5(+33.8M), 400(+53.7M)；下方强节点 395(+94.2M)；负gamma带 390(-20.2M)。</p></article>
+<article class="summary-item"><p>④ 资金流：全天1笔：call ask $0.00M / call bid $0.29M，put ask $0.00M / put bid $0.00M，mid $0.00M（不计入主动买卖）；主动资金偏空。 主动卖前列：09:38 call bid 360ITM $0.29M×85。</p></article>
+</div></section>
+<p class="data-note">heatmap 亮度=平方根连续渐变（p99 裁剪）；K线=Yahoo Finance 5分钟；heatmap=夜航社 dealer-GEX 5分钟快照；页面为收盘后静态快照，不实时更新行情。</p>
+<p class="data-note">收盘后的静态快照；页面不在打开时更新行情。</p>
+</article>
+<article class="day-panel" hidden id="day-1223" role="tabpanel">
 <header class="mast"><div>
 <h1>TSLA 日内报告</h1>
 <p class="date">2026年12月23日 · 周三 · 日内报告</p>
