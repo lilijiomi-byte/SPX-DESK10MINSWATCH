@@ -1,0 +1,153 @@
+{
+ "ticker": "MU",
+ "date": "2026-12-24",
+ "mmdd": "1224",
+ "weekday": "周四",
+ "date_str": "2026年12月24日 · 周四 · 日内报告",
+ "tape": {
+  "close": 760.19,
+  "chg_pct": -0.63,
+  "open": 765.02,
+  "high": 783.35,
+  "low": 755.28
+ },
+ "event": {
+  "is_event": false,
+  "tag": "非事件日",
+  "detail": "",
+  "bias": ""
+ },
+ "chart": {
+  "rel": "charts/mu_2026-12-24.png",
+  "alt": "MU 2026-12-24 5分钟K线与0DTE dealer-GEX heatmap",
+  "caption": "0DTE（2026-12-24到期），夜航社 42 档 5 分钟快照；白点为每档现货位置"
+ },
+ "chart_title": "5 分钟 K 线 × 0DTE heatmap",
+ "heatmap_title": "heatmap解读（0DTE，夜航社 42 档 5 分钟快照）",
+ "heatmap_intro": "GEX 地形图（0DTE，夜航社 42 档 5 分钟快照）：金色=正 gamma 区（做市商对冲减速带/墙），紫色=负 gamma 区（加速带）。白点为每档现货位置。put wall 765→750（下移）。",
+ "key_reads": [
+  "金色带（收盘档）：750(+15.4M)、775(+2.0M)、745(+1.5M)",
+  "紫色带（收盘档）：765(-21.4M)、780(-9.8M)、760(-8.3M)",
+  "全天最大节点：775(+129.3M@12:00)、770(+121.4M@11:55)、765(-117.9M@12:45)、780(+51.9M@11:00)、785(-24.5M@09:45)",
+  "尾盘节点变化：775 +1.4M→+2.0M；770 +1.0M→-4.3M；765 +15.7M→-21.4M"
+ ],
+ "top5": [
+  {
+   "rank": 1,
+   "strike": 775,
+   "gex_m": 129.3,
+   "et": "12:00",
+   "pos": true,
+   "analysis": "一、775（正 gamma 墙/地板）：全天变化——从 +1.4M 到 +129.3M；影响时段——12:00 ET 达到峰值，当时现货约 771.43；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。"
+  },
+  {
+   "rank": 2,
+   "strike": 770,
+   "gex_m": 121.4,
+   "et": "11:55",
+   "pos": true,
+   "analysis": "二、770（正 gamma 墙/地板）：全天变化——从 +1.0M 到 +121.4M；影响时段——11:55 ET 达到峰值，当时现货约 769.75；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。"
+  },
+  {
+   "rank": 3,
+   "strike": 765,
+   "gex_m": -117.9,
+   "et": "12:45",
+   "pos": false,
+   "analysis": "三、765（负 gamma 加速带）：全天变化——由 +15.7M 翻转为 -117.9M；影响时段——12:45 ET 达到峰值，当时现货约 766.11；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。"
+  },
+  {
+   "rank": 4,
+   "strike": 780,
+   "gex_m": 51.9,
+   "et": "11:00",
+   "pos": true,
+   "analysis": "四、780（正 gamma 墙/地板）：全天变化——从 +5.5M 到 +51.9M；影响时段——11:00 ET 达到峰值，当时现货约 774.92；影响方式（初稿）——价格在其附近获得支撑/减速，以实际 K 线为准。"
+  },
+  {
+   "rank": 5,
+   "strike": 785,
+   "gex_m": -24.5,
+   "et": "09:45",
+   "pos": false,
+   "analysis": "五、785（负 gamma 加速带）：全天变化——从 -16.3M 到 -24.5M；影响时段——09:45 ET 达到峰值，当时现货约 778.91；影响方式（初稿）——价格进入后波动放大、加速通过，以实际 K 线为准。"
+  }
+ ],
+ "top5_method": "亮度口径：p99 截断做上限；红框 = 全天该 strike 最大 |GEX| 时刻。",
+ "flow_title": "资金流（0DTE，全天3笔；premium≥$20万｜size≥50｜DTE≤1｜side=B/M/A）",
+ "flow_items": [],
+ "flow_trade_list": [
+  {
+   "t": "10:14:07",
+   "strike": 780.0,
+   "right": "Put",
+   "dte": 0,
+   "fill": 5.8,
+   "bid": 5.8,
+   "ask": 6.05,
+   "side": "BID",
+   "size": 408,
+   "prem_m": 0.237,
+   "net_m": null,
+   "vol": 5188,
+   "oi": 2292,
+   "spot": 776.4,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "10:19:02",
+   "strike": 780.0,
+   "right": "Put",
+   "dte": 0,
+   "fill": 6.1,
+   "bid": 5.75,
+   "ask": 6.1,
+   "side": "ASK",
+   "size": 507,
+   "prem_m": 0.309,
+   "net_m": null,
+   "vol": 6029,
+   "oi": 2292,
+   "spot": 776.0,
+   "sweep": false,
+   "moneyness": "ITM"
+  },
+  {
+   "t": "10:44:10",
+   "strike": 650.0,
+   "right": "Call",
+   "dte": 0,
+   "fill": 119.55,
+   "bid": 119.55,
+   "ask": 124.1,
+   "side": "BID",
+   "size": 200,
+   "prem_m": 2.391,
+   "net_m": null,
+   "vol": 391,
+   "oi": 567,
+   "spot": 772.2,
+   "sweep": false,
+   "moneyness": "ITM"
+  }
+ ],
+ "flow_verdict": "全天3笔：主动买入(call ask + put bid)$0.24M，主动卖出(put ask + call bid)$2.70M，mid $0.00M（不计入主动买卖）；主动资金偏空。",
+ "summary": [
+  "① 开盘 765.02 在双墙 765–780 之间；全天 783.35–755.28，收 760.19（-0.63%）。",
+  "② 白点轨迹：开 765.02 → 高 783.35 → 低 755.28 → 收 760.19。",
+  "③ 墙位：call 780 / put 765（heatmap首档算法口径）；heatmap 算法墙首→末：put wall 765→750（下移）。",
+  "④ 资金流：全天3笔：主动买入(call ask + put bid)$0.24M，主动卖出(put ask + call bid)$2.70M，mid $0.00M（不计入主动买卖）；主动资金偏空。",
+  "⑤ 收盘在 VWAP 下方（VWAP 770.92，EMA20 757.90）。"
+ ],
+ "summary_title": "分析总结",
+ "summary_sub": "价格行为 × 0DTE GEX 结构复盘",
+ "method_note": "heatmap 亮度=平方根连续渐变（p99 裁剪）；K线=Yahoo Finance 5分钟；heatmap=夜航社 dealer-GEX 5分钟快照。",
+ "data_note": "收盘后的静态快照；页面不在打开时更新行情。",
+ "gex": {
+  "status": "pending",
+  "meta": "",
+  "full_text": ""
+ },
+ "chart_file": "charts/mu_2026-12-24.png"
+}
