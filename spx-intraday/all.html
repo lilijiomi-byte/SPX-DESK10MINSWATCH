@@ -42,6 +42,18 @@
 .tabs-toggle:hover{background:var(--chip);color:var(--ink)}
 @media(max-width:560px){.day-tabs.collapsed{max-height:92px}}
 
+/* SPX 日期波幅标红 (2026-12-30 用户定: >100 深红 / >80 浅红, 高-低口径) */
+.day-tab.range80{background:#fdecec;color:#7f1d1d;}
+.day-tab.range80[aria-selected=true]{background:#f3b8b8;color:#7f1d1d;}
+.day-tab.range100{background:#f2a9a9;color:#6b1111;font-weight:900;}
+.day-tab.range100[aria-selected=true]{background:#d9534f;color:#fff;}
+.day-tab.range100 .tab-move,.day-tab.range80 .tab-move{color:inherit;}
+.range-legend{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:6px 0 10px;color:var(--muted);font-size:.82rem;}
+.range-legend .sw{display:inline-block;width:14px;height:14px;border:1px solid var(--line);border-radius:3px;margin-left:10px;}
+.range-legend .sw:first-child{margin-left:0;}
+.range-legend .sw.range100{background:#f2a9a9;}
+.range-legend .sw.range80{background:#fdecec;}
+
 </style>
 </head>
 <body>
@@ -51,6 +63,7 @@
 <nav class="branch-nav" style="display:flex;gap:14px;flex-wrap:wrap;margin:0 0 14px;font-weight:700"><a href="index.html">← 选择页</a> · <a href="all.html" class="on">全部报告</a> · <a href="fomc.html">FOMC 日报告</a> · <a href="opex.html">OPEX 日报告</a> · <a href="nfp.html">非农日报告</a></nav>
 <h1 style="margin:0 0 4px">SPX 日内报告</h1>
 <p class="data-note">历史数据库：每日收盘后追加当日报告，历史日期永久保留。</p>
+<p class="range-legend"><span class="sw range100"></span>单日波幅 &gt;100 点<span class="sw range80"></span>波幅 &gt;80 点（高−低）</p>
 <nav class="day-tabs" role="tablist" aria-label="日期">
 <a class="day-tab" role="tab" data-target="day-1229" aria-selected="true" href="#day-1229">12/29 周二 <span class="tab-move down">41.29</span></a>
 <a class="day-tab" role="tab" data-target="day-1228" aria-selected="false" href="#day-1228">12/28 周一 <span class="tab-move down">43.45</span></a>
@@ -58,41 +71,41 @@
 <a class="day-tab" role="tab" data-target="day-1223" aria-selected="false" href="#day-1223">12/23 周三 <span class="tab-move up">78.49</span></a>
 <a class="day-tab" role="tab" data-target="day-1222" aria-selected="false" href="#day-1222">12/22 周二 <span class="tab-solar">冬至</span> <span class="tab-move down">45.18</span></a>
 <a class="day-tab" role="tab" data-target="day-1221" aria-selected="false" href="#day-1221">12/21 周一 <span class="tab-move up">50.05</span></a>
-<a class="day-tab" role="tab" data-target="day-1218" aria-selected="false" href="#day-1218">12/18 周五 <span class="tab-event">OPEX</span> <span class="tab-move up">136.07</span></a>
-<a class="day-tab" role="tab" data-target="day-1217" aria-selected="false" href="#day-1217">12/17 周四 <span class="tab-move up">142.57</span></a>
-<a class="day-tab" role="tab" data-target="day-1216" aria-selected="false" href="#day-1216">12/16 周三 <span class="tab-move up">107.86</span></a>
-<a class="day-tab" role="tab" data-target="day-1215" aria-selected="false" href="#day-1215">12/15 周二 <span class="tab-move down">131.66</span></a>
-<a class="day-tab" role="tab" data-target="day-1214" aria-selected="false" href="#day-1214">12/14 周一 <span class="tab-move down">142.68</span></a>
-<a class="day-tab" role="tab" data-target="day-1211" aria-selected="false" href="#day-1211">12/11 周五 <span class="tab-move up">95.61</span></a>
-<a class="day-tab" role="tab" data-target="day-1210" aria-selected="false" href="#day-1210">12/10 周四 <span class="tab-move down">227.46</span></a>
-<a class="day-tab" role="tab" data-target="day-1209" aria-selected="false" href="#day-1209">12/9 周三 <span class="tab-move up">130.20</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1218" aria-selected="false" href="#day-1218">12/18 周五 <span class="tab-event">OPEX</span> <span class="tab-move up">136.07</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1217" aria-selected="false" href="#day-1217">12/17 周四 <span class="tab-move up">142.57</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1216" aria-selected="false" href="#day-1216">12/16 周三 <span class="tab-move up">107.86</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1215" aria-selected="false" href="#day-1215">12/15 周二 <span class="tab-move down">131.66</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1214" aria-selected="false" href="#day-1214">12/14 周一 <span class="tab-move down">142.68</span></a>
+<a class="day-tab range80" role="tab" data-target="day-1211" aria-selected="false" href="#day-1211">12/11 周五 <span class="tab-move up">95.61</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1210" aria-selected="false" href="#day-1210">12/10 周四 <span class="tab-move down">227.46</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1209" aria-selected="false" href="#day-1209">12/9 周三 <span class="tab-move up">130.20</span></a>
 <a class="day-tab" role="tab" data-target="day-1208" aria-selected="false" href="#day-1208">12/8 周二 <span class="tab-move up">65.21</span></a>
 <a class="day-tab" role="tab" data-target="day-1207" aria-selected="false" href="#day-1207">12/7 周一 <span class="tab-solar">大雪</span> <span class="tab-move down">64.96</span></a>
-<a class="day-tab" role="tab" data-target="day-1204" aria-selected="false" href="#day-1204">12/4 周五 <span class="tab-move down">102.94</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1204" aria-selected="false" href="#day-1204">12/4 周五 <span class="tab-move down">102.94</span></a>
 <a class="day-tab" role="tab" data-target="day-1203" aria-selected="false" href="#day-1203">12/3 周四 <span class="tab-move up">76.31</span></a>
 <a class="day-tab" role="tab" data-target="day-1202" aria-selected="false" href="#day-1202">12/2 周三 <span class="tab-move down">45.61</span></a>
 <a class="day-tab" role="tab" data-target="day-1201" aria-selected="false" href="#day-1201">12/1 周二 <span class="tab-move up">67.13</span></a>
 <a class="day-tab" role="tab" data-target="day-1130" aria-selected="false" href="#day-1130">11/30 周一 <span class="tab-move up">67.76</span></a>
-<a class="day-tab" role="tab" data-target="day-1127" aria-selected="false" href="#day-1127">11/27 周五 <span class="tab-move up">92.64</span></a>
-<a class="day-tab" role="tab" data-target="day-1125" aria-selected="false" href="#day-1125">11/25 周三 <span class="tab-move down">229.20</span></a>
-<a class="day-tab" role="tab" data-target="day-1124" aria-selected="false" href="#day-1124">11/24 周二 <span class="tab-move down">98.24</span></a>
-<a class="day-tab" role="tab" data-target="day-1123" aria-selected="false" href="#day-1123">11/23 周一 <span class="tab-move up">142.94</span></a>
-<a class="day-tab" role="tab" data-target="day-1120" aria-selected="false" href="#day-1120">11/20 周五 <span class="tab-event">OPEX</span> <span class="tab-move down">316.01</span></a>
-<a class="day-tab" role="tab" data-target="day-1119" aria-selected="false" href="#day-1119">11/19 周四 <span class="tab-move down">242.01</span></a>
-<a class="day-tab" role="tab" data-target="day-1118" aria-selected="false" href="#day-1118">11/18 周三 <span class="tab-move down">81.92</span></a>
-<a class="day-tab" role="tab" data-target="day-1117" aria-selected="false" href="#day-1117">11/17 周二 <span class="tab-move down">127.03</span></a>
-<a class="day-tab" role="tab" data-target="day-1116" aria-selected="false" href="#day-1116">11/16 周一 <span class="tab-move down">115.45</span></a>
-<a class="day-tab" role="tab" data-target="day-1113" aria-selected="false" href="#day-1113">11/13 周五 <span class="tab-move down">122.38</span></a>
-<a class="day-tab" role="tab" data-target="day-1112" aria-selected="false" href="#day-1112">11/12 周四 <span class="tab-move down">101.92</span></a>
+<a class="day-tab range80" role="tab" data-target="day-1127" aria-selected="false" href="#day-1127">11/27 周五 <span class="tab-move up">92.64</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1125" aria-selected="false" href="#day-1125">11/25 周三 <span class="tab-move down">229.20</span></a>
+<a class="day-tab range80" role="tab" data-target="day-1124" aria-selected="false" href="#day-1124">11/24 周二 <span class="tab-move down">98.24</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1123" aria-selected="false" href="#day-1123">11/23 周一 <span class="tab-move up">142.94</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1120" aria-selected="false" href="#day-1120">11/20 周五 <span class="tab-event">OPEX</span> <span class="tab-move down">316.01</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1119" aria-selected="false" href="#day-1119">11/19 周四 <span class="tab-move down">242.01</span></a>
+<a class="day-tab range80" role="tab" data-target="day-1118" aria-selected="false" href="#day-1118">11/18 周三 <span class="tab-move down">81.92</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1117" aria-selected="false" href="#day-1117">11/17 周二 <span class="tab-move down">127.03</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1116" aria-selected="false" href="#day-1116">11/16 周一 <span class="tab-move down">115.45</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1113" aria-selected="false" href="#day-1113">11/13 周五 <span class="tab-move down">122.38</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1112" aria-selected="false" href="#day-1112">11/12 周四 <span class="tab-move down">101.92</span></a>
 <a class="day-tab" role="tab" data-target="day-1111" aria-selected="false" href="#day-1111">11/11 周三 <span class="tab-move up">75.32</span></a>
 <a class="day-tab" role="tab" data-target="day-1110" aria-selected="false" href="#day-1110">11/10 周二 <span class="tab-move down">73.49</span></a>
-<a class="day-tab" role="tab" data-target="day-1109" aria-selected="false" href="#day-1109">11/9 周一 <span class="tab-move up">155.15</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1109" aria-selected="false" href="#day-1109">11/9 周一 <span class="tab-move up">155.15</span></a>
 <a class="day-tab" role="tab" data-target="day-1106" aria-selected="false" href="#day-1106">11/6 周五 <span class="tab-move up">74.65</span></a>
-<a class="day-tab" role="tab" data-target="day-1105" aria-selected="false" href="#day-1105">11/5 周四 <span class="tab-move down">330.34</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1105" aria-selected="false" href="#day-1105">11/5 周四 <span class="tab-move down">330.34</span></a>
 <a class="day-tab" role="tab" data-target="day-1104" aria-selected="false" href="#day-1104">11/4 周三 <span class="tab-move up">79.76</span></a>
 <a class="day-tab" role="tab" data-target="day-1103" aria-selected="false" href="#day-1103">11/3 周二 <span class="tab-move up">49.22</span></a>
-<a class="day-tab" role="tab" data-target="day-1102" aria-selected="false" href="#day-1102">11/2 周一 <span class="tab-move down">122.85</span></a>
-<a class="day-tab" role="tab" data-target="day-1030" aria-selected="false" href="#day-1030">10/30 周五 <span class="tab-move down">109.92</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1102" aria-selected="false" href="#day-1102">11/2 周一 <span class="tab-move down">122.85</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1030" aria-selected="false" href="#day-1030">10/30 周五 <span class="tab-move down">109.92</span></a>
 <a class="day-tab" role="tab" data-target="day-1029" aria-selected="false" href="#day-1029">10/29 周四 <span class="tab-move down">41.27</span></a>
 <a class="day-tab" role="tab" data-target="day-1028" aria-selected="false" href="#day-1028">10/28 周三 <span class="tab-event">FOMC</span> <span class="tab-move up">40.06</span></a>
 <a class="day-tab" role="tab" data-target="day-1027" aria-selected="false" href="#day-1027">10/27 周二 <span class="tab-move up">59.08</span></a>
@@ -100,11 +113,11 @@
 <a class="day-tab" role="tab" data-target="day-1023" aria-selected="false" href="#day-1023">10/23 周五 <span class="tab-solar">霜降</span> <span class="tab-move down">48.08</span></a>
 <a class="day-tab" role="tab" data-target="day-1022" aria-selected="false" href="#day-1022">10/22 周四 <span class="tab-move down">65.58</span></a>
 <a class="day-tab" role="tab" data-target="day-1021" aria-selected="false" href="#day-1021">10/21 周三 <span class="tab-move up">61.06</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-1020" aria-selected="false" href="#day-1020">10/20 周二 <span class="tab-move up">80.39</span></a>
+<a class="day-tab range80" role="tab" data-target="day-1020" aria-selected="false" href="#day-1020">10/20 周二 <span class="tab-move up">80.39</span></a>
 <a class="day-tab" role="tab" data-target="day-1019" aria-selected="false" href="#day-1019">10/19 周一 <span class="tab-move up">46.39</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-1016" aria-selected="false" href="#day-1016">10/16 周五 <span class="tab-event">OPEX</span> <span class="tab-move down">125.07</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-1015" aria-selected="false" href="#day-1015">10/15 周四 <span class="tab-move up">84.49</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-1014" aria-selected="false" href="#day-1014">10/14 周三 <span class="tab-move down">95.84</span></a>
+<a class="day-tab range100" role="tab" data-target="day-1016" aria-selected="false" href="#day-1016">10/16 周五 <span class="tab-event">OPEX</span> <span class="tab-move down">125.07</span></a>
+<a class="day-tab range80" role="tab" data-target="day-1015" aria-selected="false" href="#day-1015">10/15 周四 <span class="tab-move up">84.49</span></a>
+<a class="day-tab range80" role="tab" data-target="day-1014" aria-selected="false" href="#day-1014">10/14 周三 <span class="tab-move down">95.84</span></a>
 <a class="day-tab" role="tab" data-target="day-1013" aria-selected="false" href="#day-1013">10/13 周二 <span class="tab-move down">28.04</span></a>
 <a class="day-tab" role="tab" data-target="day-1012" aria-selected="false" href="#day-1012">10/12 周一 <span class="tab-move down">24.73</span></a>
 <a class="day-tab" role="tab" data-target="day-1009" aria-selected="false" href="#day-1009">10/9 周五 <span class="tab-move up">41.23</span></a>
@@ -121,10 +134,10 @@
 <a class="day-tab" role="tab" data-target="day-0924" aria-selected="false" href="#day-0924">9/24 周四 <span class="tab-move down">56.44</span></a>
 <a class="day-tab" role="tab" data-target="day-0923" aria-selected="false" href="#day-0923">9/23 周三 <span class="tab-solar">秋分</span> <span class="tab-move down">67.05</span></a>
 <a class="day-tab" role="tab" data-target="day-0922" aria-selected="false" href="#day-0922">9/22 周二 <span class="tab-move down">25.93</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-0921" aria-selected="false" href="#day-0921">9/21 周一 <span class="tab-move up">88.03</span></a>
+<a class="day-tab range80" role="tab" data-target="day-0921" aria-selected="false" href="#day-0921">9/21 周一 <span class="tab-move up">88.03</span></a>
 <a class="day-tab" role="tab" data-target="day-0918" aria-selected="false" href="#day-0918">9/18 周五 <span class="tab-event">OPEX</span> <span class="tab-move down">46.65</span></a>
 <a class="day-tab" role="tab" data-target="day-0917" aria-selected="false" href="#day-0917">9/17 周四 <span class="tab-move up">35.05</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-0916" aria-selected="false" href="#day-0916">9/16 周三 <span class="tab-event">FOMC</span> <span class="tab-move down">119.02</span></a>
+<a class="day-tab range100" role="tab" data-target="day-0916" aria-selected="false" href="#day-0916">9/16 周三 <span class="tab-event">FOMC</span> <span class="tab-move down">119.02</span></a>
 <a class="day-tab" role="tab" data-target="day-0915" aria-selected="false" href="#day-0915">9/15 周二 <span class="tab-move down">44.57</span></a>
 <a class="day-tab" role="tab" data-target="day-0914" aria-selected="false" href="#day-0914">9/14 周一 <span class="tab-move up">55.71</span></a>
 <a class="day-tab" role="tab" data-target="day-0911" aria-selected="false" href="#day-0911">9/11 周五 <span class="tab-move up">40.27</span></a>
@@ -154,13 +167,13 @@
 <a class="day-tab" role="tab" data-target="day-0807" aria-selected="false" href="#day-0807">8/7 周五 <span class="tab-solar">立秋</span> <span class="tab-move up">43.89</span></a>
 <a class="day-tab" role="tab" data-target="day-0806" aria-selected="false" href="#day-0806">8/6 周四 <span class="tab-move down">44.70</span></a>
 <a class="day-tab" role="tab" data-target="day-0805" aria-selected="false" href="#day-0805">8/5 周三 <span class="tab-move down">73.51</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-0804" aria-selected="false" href="#day-0804">8/4 周二 <span class="tab-move up">129.11</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-0803" aria-selected="false" href="#day-0803">8/3 周一 <span class="tab-move up">105.26</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-0731" aria-selected="false" href="#day-0731">7/31 周五 <span class="tab-move up">112.21</span></a>
+<a class="day-tab range100" role="tab" data-target="day-0804" aria-selected="false" href="#day-0804">8/4 周二 <span class="tab-move up">129.11</span></a>
+<a class="day-tab range100" role="tab" data-target="day-0803" aria-selected="false" href="#day-0803">8/3 周一 <span class="tab-move up">105.26</span></a>
+<a class="day-tab range100" role="tab" data-target="day-0731" aria-selected="false" href="#day-0731">7/31 周五 <span class="tab-move up">112.21</span></a>
 <a class="day-tab" role="tab" data-target="day-0730" aria-selected="false" href="#day-0730">7/30 周四 <span class="tab-move up">77.77</span></a>
-<a class="day-tab leg80" role="tab" data-target="day-0729" aria-selected="false" href="#day-0729">7/29 周三 <span class="tab-event">FOMC</span> <span class="tab-move down">136.92</span></a>
+<a class="day-tab range100" role="tab" data-target="day-0729" aria-selected="false" href="#day-0729">7/29 周三 <span class="tab-event">FOMC</span> <span class="tab-move down">136.92</span></a>
 <a class="day-tab" role="tab" data-target="day-0728" aria-selected="false" href="#day-0728">7/28 周二 <span class="tab-move up">69.14</span></a>
-<a class="day-tab" role="tab" data-target="day-0727" aria-selected="false" href="#day-0727">7/27 周一 <span class="tab-move down">97.75</span></a>
+<a class="day-tab range80" role="tab" data-target="day-0727" aria-selected="false" href="#day-0727">7/27 周一 <span class="tab-move down">97.75</span></a>
 <a class="day-tab" role="tab" data-target="day-0724" aria-selected="false" href="#day-0724">7/24 周五 <span class="tab-move up">65.00</span></a>
 <a class="day-tab" role="tab" data-target="day-0723" aria-selected="false" href="#day-0723">7/23 周四 <span class="tab-move down">74.50</span></a>
 <a class="day-tab" role="tab" data-target="day-0722" aria-selected="false" href="#day-0722">7/22 周三 <span class="tab-solar">大暑</span> <span class="tab-move up">38.25</span></a>
