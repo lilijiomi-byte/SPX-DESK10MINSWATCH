@@ -63,13 +63,18 @@
    },
    {
     "slot": "10:10",
-    "bull": 361710,
-    "bear": 50140
+    "bull": 628200,
+    "bear": 221330
+   },
+   {
+    "slot": "10:15",
+    "bull": 79040,
+    "bear": 0
    }
   ],
-  "bull_total": 5943930,
-  "bear_total": 3771800,
-  "net": 2172130
+  "bull_total": 6289460,
+  "bear_total": 3942990,
+  "net": 2346470
  },
  "data_status": {
   "frames": 8,
@@ -113,8 +118,8 @@
   },
   {
    "name": "EMA250",
-   "value": 7356.95,
-   "dist": 58.1,
+   "value": 7356.47,
+   "dist": 57.6,
    "side": "上方",
    "state": "normal",
    "tier": "primary",
@@ -137,8 +142,8 @@
   },
   {
    "name": "VWAP",
-   "value": 7295.19,
-   "dist": -3.6,
+   "value": 7295.37,
+   "dist": -3.5,
    "side": "下方",
    "state": "crossed_up",
    "tier": "primary",
@@ -372,7 +377,7 @@
   "put": false,
   "fresh": true,
   "note": null,
-  "age_min": 7.2
+  "age_min": 10.2
  },
  "open_zg": {
   "ds": "2026-12-31",
@@ -406,20 +411,20 @@
  },
  "window": {
   "cur": "早盘",
-  "text": "早盘 · 窗口外 · 下一窗口 尾盘窗口 15:30 ET（还有 5小时18分）"
+  "text": "早盘 · 窗口外 · 下一窗口 尾盘窗口 15:30 ET（还有 5小时15分）"
  },
  "flow": {
-  "as_of": "10:12 ET",
+  "as_of": "10:15 ET",
   "bull": {
-   "premium": 991220,
-   "count": 12,
+   "premium": 1066100,
+   "count": 13,
    "max_premium": 133500,
    "max_strike": 7295,
    "top": [
     [
-     7285,
+     7290,
      "P",
-     228500
+     283960
     ],
     [
      7295,
@@ -427,27 +432,27 @@
      228100
     ],
     [
-     7290,
+     7285,
      "P",
-     196010
+     165000
     ]
    ]
   },
   "bear": {
-   "premium": 213540,
-   "count": 3,
-   "max_premium": 84280,
-   "max_strike": 7280,
+   "premium": 305610,
+   "count": 4,
+   "max_premium": 98690,
+   "max_strike": 7290,
    "top": [
+    [
+     7290,
+     "P",
+     171190
+    ],
     [
      7280,
      "P",
      84280
-    ],
-    [
-     7320,
-     "C",
-     79120
     ],
     [
      7235,
@@ -458,38 +463,92 @@
   },
   "level": "mid",
   "signed5m": {
-   "bull_prem": 526710,
-   "bear_prem": 134420,
-   "bull_n": 6,
-   "bear_n": 2,
-   "call_prem": 0,
-   "put_prem": 661130
+   "bull_prem": 707240,
+   "bear_prem": 221330,
+   "bull_n": 8,
+   "bear_n": 3,
+   "call_prem": 125580,
+   "put_prem": 802990
   },
   "pulse": {
-   "score": 75,
+   "score": 76,
    "word": "看多",
    "dir": "bull",
-   "votes": "CALL 0:3",
+   "votes": "CALL 1:2",
    "why": [
     "两桶未达85%同向（反向票）",
-    "第二桶金额未放大（反向票）",
+    "第二桶金额放大",
     "现价未站 Flip 7303 同侧（反向票）"
    ],
    "buckets": [
     {
-     "slot": "10:00",
-     "bull": 1101910,
-     "bear": 396500
-    },
-    {
      "slot": "10:05",
      "bull": 358860,
      "bear": 84280
+    },
+    {
+     "slot": "10:10",
+     "bull": 628200,
+     "bear": 221330
     }
    ],
-   "as_of": "10:12 ET"
+   "as_of": "10:15 ET"
   },
   "feed": [
+   {
+    "t": "10:15:08",
+    "strike": 7290,
+    "right": "P",
+    "contracts": 51,
+    "premium": 79040,
+    "side": "bid",
+    "dir": "bull"
+   },
+   {
+    "t": "10:14:55",
+    "strike": 7290,
+    "right": "P",
+    "contracts": 50,
+    "premium": 72500,
+    "side": "ask",
+    "dir": "bear"
+   },
+   {
+    "t": "10:14:30",
+    "strike": 7300,
+    "right": "C",
+    "contracts": 78,
+    "premium": 125580,
+    "side": "ask",
+    "dir": "bull"
+   },
+   {
+    "t": "10:14:28",
+    "strike": 7290,
+    "right": "P",
+    "contracts": 51,
+    "premium": 71910,
+    "side": "bid",
+    "dir": "bull"
+   },
+   {
+    "t": "10:14:12",
+    "strike": 7290,
+    "right": "P",
+    "contracts": 50,
+    "premium": 69000,
+    "side": "bid",
+    "dir": "bull"
+   },
+   {
+    "t": "10:14:12",
+    "strike": 7290,
+    "right": "P",
+    "contracts": 71,
+    "premium": 98690,
+    "side": "ask",
+    "dir": "bear"
+   },
    {
     "t": "10:12:05",
     "strike": 7295,
@@ -615,60 +674,6 @@
     "premium": 75150,
     "side": "bid",
     "dir": "bull"
-   },
-   {
-    "t": "10:02:26",
-    "strike": 7285,
-    "right": "P",
-    "contracts": 50,
-    "premium": 63500,
-    "side": "bid",
-    "dir": "bull"
-   },
-   {
-    "t": "10:02:23",
-    "strike": 7290,
-    "right": "P",
-    "contracts": 88,
-    "premium": 132000,
-    "side": "bid",
-    "dir": "bull"
-   },
-   {
-    "t": "10:01:48",
-    "strike": 7315,
-    "right": "C",
-    "contracts": 174,
-    "premium": 198360,
-    "side": "ask",
-    "dir": "bull"
-   },
-   {
-    "t": "10:01:29",
-    "strike": 7305,
-    "right": "C",
-    "contracts": 67,
-    "premium": 109880,
-    "side": "bid",
-    "dir": "bear"
-   },
-   {
-    "t": "10:01:09",
-    "strike": 7320,
-    "right": "C",
-    "contracts": 77,
-    "premium": 77000,
-    "side": "bid",
-    "dir": "bear"
-   },
-   {
-    "t": "10:01:09",
-    "strike": 7315,
-    "right": "C",
-    "contracts": 52,
-    "premium": 62900,
-    "side": "bid",
-    "dir": "bear"
    }
   ]
  },
