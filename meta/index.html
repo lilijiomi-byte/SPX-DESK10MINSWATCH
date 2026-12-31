@@ -63,7 +63,8 @@
 <h1 style="margin:0 0 4px">META 日内报告</h1>
 <p class="data-note">历史数据库：每日收盘后追加当日报告，历史日期永久保留。</p>
 <nav class="day-tabs" role="tablist" aria-label="日期">
-<a class="day-tab" role="tab" data-target="day-1230" aria-selected="true" href="#day-1230">12/30 周三 <span class="tab-move down">22.20</span></a>
+<a class="day-tab" role="tab" data-target="day-1231" aria-selected="true" href="#day-1231">12/31 周四 <span class="tab-move down">11.75</span></a>
+<a class="day-tab" role="tab" data-target="day-1230" aria-selected="false" href="#day-1230">12/30 周三 <span class="tab-move down">22.20</span></a>
 <a class="day-tab" role="tab" data-target="day-1229" aria-selected="false" href="#day-1229">12/29 周二 <span class="tab-move down">8.84</span></a>
 <a class="day-tab" role="tab" data-target="day-1228" aria-selected="false" href="#day-1228">12/28 周一 <span class="tab-move down">11.00</span></a>
 <a class="day-tab" role="tab" data-target="day-1224" aria-selected="false" href="#day-1224">12/24 周四 <span class="tab-move up">15.13</span></a>
@@ -169,10 +170,65 @@
 <a class="day-tab" role="tab" data-target="day-0804" aria-selected="false" href="#day-0804">8/4 周二 <span class="tab-move up">11.75</span></a>
 <a class="day-tab" role="tab" data-target="day-0803" aria-selected="false" href="#day-0803">8/3 周一 <span class="tab-move up">23.61</span></a>
 </nav>
-<button class="tabs-toggle" type="button">展开全部 105 个日期 ▾</button>
-<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=105;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
+<button class="tabs-toggle" type="button">展开全部 106 个日期 ▾</button>
+<script>(function(){var nav=document.querySelector('.day-tabs');if(!nav)return;var btn=document.querySelector('.tabs-toggle');var n=106;nav.classList.add('collapsed');function setC(c){nav.classList.toggle('collapsed',c);btn.innerHTML=c?('展开全部 '+n+' 个日期 \u25be'):'收起 \u25b4';}btn.onclick=function(){setC(!nav.classList.contains('collapsed'));};})();</script>
 <script>(function(){var tabs=document.querySelectorAll('.day-tab');if(!tabs.length)return;function show(id){document.querySelectorAll('.day-panel').forEach(function(p){p.hidden=(p.id!==id);});tabs.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('data-target')===id?'true':'false');});var nav=document.querySelector('.day-tabs'),btn=document.querySelector('.tabs-toggle');if(nav)nav.classList.add('collapsed');if(btn)btn.innerHTML='展开全部 '+tabs.length+' 个日期 \u25be';var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'instant',block:'start'});}tabs.forEach(function(t){t.addEventListener('click',function(e){e.preventDefault();show(t.getAttribute('data-target'));history.replaceState(null,'','#'+t.getAttribute('data-target'));});});var h=location.hash.slice(1);if(h&&document.getElementById(h))show(h);})();</script>
-<article class="day-panel" id="day-1230" role="tabpanel">
+<article class="day-panel" id="day-1231" role="tabpanel">
+<header class="mast"><div>
+<h1>META 日内报告</h1>
+<p class="date">2026年12月31日 · 周四 · 日内报告</p>
+</div><div class="tape">
+<strong>703.13 <span class="down">-0.29%</span></strong>
+<span>开 704.09 · 高 705.00 · 低 693.25</span>
+</div></header>
+<aside class="event">
+<div class="event-tag quiet">正常日（年末/季度到期）</div>
+<div>
+<h2>正常日（年末/季度到期）</h2>
+<p>lib.EVENT_DAYS 无 2026-12-31 条目，非 META 财报日，按正常日处理；当日为年末最后一个交易日、季度期权到期，08:30 ET 有初请失业金，全天交易不提前收，圣诞周流动性偏薄。⚠️ 本日 YHS 配额已用完（盘后采集 heatmap/flow/dealer/straddle/官方开盘全部 429，多次退避重试均失败），本报告为价格层降级版：无 heatmap、无首帧算法墙、无大单 flow，不拿旧帧冒充；配额恢复后可回补全天结构。开盘参考 704.09（Yahoo 首根 5m bar 开盘，官方开盘因 429 未取到）较周三收 705.19 低开 -1.10，盘前高 704.09 / 低 697.00，全天高低差 11.75 点，是开盘冲 705 后逐级阴跌探 693.25、午后缓拉、尾盘最后两根急拉回收 703.13 的年末日。</p>
+</div></aside>
+<section aria-label="K线与heatmap">
+<div class="section-head"><h2>5 分钟 K 线（无 heatmap：YHS 配额 429）</h2><div class="source">
+<p>无 heatmap：YHS 配额用完（429），全天快照未取到；图表只画 5 分钟 K 线＋盘前高低/VWAP/EMA250/前日高低，Call/Put Wall 无（未取到，不硬凑）。</p>
+</div></div>
+<figure class="chart-shell"><img src="charts/meta_2026-12-31.png" alt="META 2026-12-31 5分钟K线（YHS配额429，无heatmap）" loading="lazy"></figure>
+<div class="gex-intro">
+<h3>heatmap解读（无全天 heatmap：YHS 配额用完 429）</h3>
+<p>⚠️ YHS 配额今日盘中已用完，盘后采集（16:26 ET 起）heatmap history / flow / dealer-gex / atm-chains / 日线官方开盘全部返回 429（Retry-After 60s 退避、每端点重试 3 次均失败），全天 78 档 5 分钟快照未取到，本节无 heatmap、TOP5、首帧算法墙与收盘帧。以下仅价格层判读，绝不拿昨日帧冒充今日；配额恢复（预计 1 月重置）后可用 history 回补 2026-12-31 全天结构并重发本页。昨日收盘 dealer 快照留作位置参照：Flip 702.55、King 705 负节点、702.5 正节点——今日收 703.13 回到 Flip 上方、贴 705 门槛下方。</p>
+<ul>
+<li>开盘参考 704.09（Yahoo 首根 5m bar 开盘；YHS 官方开盘因配额 429 未取到），较周三收 705.19 低开 -1.10；盘前高 704.09 / 低 697.00，09:25 盘前价 704.09（该 bar 量为 0，须谨慎）</li>
+<li>开盘冲高被拒：09:30 首根摸日高 705.00 后收 700.15，一根跌破 700；09:40 再探 696.56，705（昨日 dealer King 负节点/门槛）全天未再触及</li>
+<li>上午至午间阴跌：10:20 后逐级下行，11:40 收 694.88 跌破 695，12:40 探日低 693.25 后收 693.84，全天低点在午间、未破盘前低 697.00 之下太远（低 3.75 点）</li>
+<li>午后缓拉：13:30 收 696.46 站回 695 上方，14:50–15:15 逐级拉至 701.20，价格回到 VWAP 698.31 上方；15:35–15:45 一度回落 697.43</li>
+<li>尾盘急拉：15:50 收 700.12、15:55 最后一根量 134.96 万股（全天最大）冲 704.93 收 703.04，官方收 703.13（-0.29% vs 周三收；收开差 -0.96 / -0.14%），年末再平衡/季度到期尾盘买盘特征明显；收盘在 VWAP 698.31 上方 4.82 点、EMA250 703.23 下方 0.10 点</li>
+<li>收盘位置：703.13 回到昨日 Flip 702.55 上方 0.58 点、贴 EMA250 703.23；上方日高/705 门槛、前日高 721.40；下方 VWAP 698.31、盘前低 697.00、日低 693.25、前日低 699.20 已被今日跌破又收回</li>
+</ul>
+</div>
+<div class="top5-wrap"><h3>全天最大节点 TOP5</h3><div class="top5">
+</div></div>
+<div class="method"><p>无全天 heatmap：TOP5 缺失（YHS 配额 429）。不是无节点，是数据未取到。</p></div>
+<div class="flow-summary">
+<h3>资金流（YHS 配额 429，未取到；口径 premium≥$20万｜size≥50｜DTE≤1｜side=at_ask/at_bid；mid单列、绝不计入主动买卖）</h3>
+<p>（当日无符合筛子的 flow 记录，或数据未拉取到）</p>
+<p class="verdict">YHS 配额用完（429），flow/trades 端点未返回任何成交，本日资金流缺失——不是“无大单”，是数据未取到，不作偏多/偏空判断。配额恢复后可回补。</p>
+</div>
+</section>
+<section aria-label="分析总结">
+<div class="section-head">
+<h2>分析总结</h2>
+<p>价格行为复盘（heatmap/flow 因 YHS 配额 429 缺失）</p>
+</div>
+<div class="summary-list">
+<article class="summary-item"><p>① 开盘参考 704.09（Yahoo 首根 bar；官方开盘 429 未取到），全天 693.25–705.00，收 703.13（-0.29% vs 周三收 705.19；收开差 -0.96 / -0.14%），开盘冲 705 被拒、阴跌探 693.25、午后缓拉、尾盘急拉回收。盘前高 704.09 / 低 697.00；09:25 盘前价 704.09 该 bar 量为 0，须谨慎。年末/季度到期日，正常日口径。</p></article>
+<article class="summary-item"><p>② 白点轨迹（K 线）：09:30 摸 705.00 收 700.15 → 09:40 探 696.56 → 午间 12:40 日低 693.25 → 13:30 站回 695 → 15:15 拉至 701.20 → 15:45 回落 697.43 → 15:55 巨量急拉收 703.04、官方收 703.13（VWAP 上方 4.82、EMA250 下方 0.10）。</p></article>
+<article class="summary-item"><p>③ 结构缺失声明：YHS 配额 429，全天 heatmap/TOP5/首帧算法墙/dealer 快照均未取到，不以昨日帧冒充。仅昨日收盘参照：Flip 702.55、705 负节点门槛、702.5 正节点；今日价格开盘在 Flip 上方、盘中跌破至 693.25、收盘收回 Flip 上方，705 全天未被实体接受。</p></article>
+<article class="summary-item"><p>④ 过夜墙迁移无法判定：昨日同链（2026-12-31 链）收盘帧与今日首帧均因 429 未取到，不作迁移方向结论。昨日 straddle 预期今日 ±10.33，实际波幅 11.75 点、收盘仅 -2.06 点（vs 昨收），幅度略超预期、方向以尾盘拉回收窄。</p></article>
+<article class="summary-item"><p>⑤ 资金流缺失（429）：不是无大单，是未取到；尾盘最后一根巨量拉升的价格事实如实记录，不归因于未见的 flow。</p></article>
+</div></section>
+<p class="data-note">K线=Yahoo Finance 5分钟；heatmap=夜航社 dealer-GEX 5分钟快照（本日配额 429 缺失）。墙=heatmap 首档算法（本日未取到，记无）。</p>
+<p class="data-note">收盘后的静态快照；页面不在打开时更新行情。⚠️ YHS 配额 2026-12-31 盘中用完，盘后采集全部端点 429（退避重试均失败）：heatmap 0 档、flow 0 笔、dealer 快照空、straddle 空、官方开盘 None——均为未取到，不是真实零值。开盘 704.09 为 Yahoo 首根 5m bar 开盘（官方开盘待回补核对）；官方收 703.13 取 Yahoo regularMarketPrice（previousClose 705.19 与昨日官方收一致；最后一根常规 5m bar 收 703.04，差 0.09）。盘前高 704.09 与开盘同值、09:25 bar 量为 0，盘前价须谨慎。常规 bar 78 根（09:30–15:55 ET）。配额恢复后应回补 heatmap/flow/墙并重发本页，届时以回补版为准。</p>
+</article>
+<article class="day-panel" hidden id="day-1230" role="tabpanel">
 <header class="mast"><div>
 <h1>META 日内报告</h1>
 <p class="date">2026年12月30日 · 周三 · 日内报告</p>
